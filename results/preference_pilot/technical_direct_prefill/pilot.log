@@ -1,0 +1,5 @@
+Loading weights:   0%|          | 0/579 [00:00<?, ?it/s]Loading weights:  59%|█████▉    | 343/579 [00:00<00:00, 3402.82it/s]Loading weights: 100%|██████████| 579/579 [00:00<00:00, 4421.25it/s]
+Loaded model and placed split in 2.3s.
+Completed wrapper, placement and cached-decoding check.
+Remaining rows: 1024 of 1024
+p01 report: 16/1024 rows (70.4s for batch)

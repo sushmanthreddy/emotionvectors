@@ -1,0 +1,29 @@
+Loading weights:   0%|          | 0/579 [00:00<?, ?it/s]Loading weights: 100%|██████████| 579/579 [00:00<00:00, 6284.08it/s]
+Loaded model and placed split in 2.3s.
+Traceback (most recent call last):
+  File "/home/admin/emotionvectors/results/preference_pilot/run_pilot.py", line 531, in <module>
+    main()
+  File "/home/admin/emotionvectors/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 157, in inference_mode
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/admin/emotionvectors/results/preference_pilot/run_pilot.py", line 425, in main
+    run(args, config)
+  File "/home/admin/emotionvectors/results/preference_pilot/run_pilot.py", line 449, in run
+    checks["shared_prefix_cache"] = check_prefill_reuse(model, blocks[config["layer"]], tokenizer, axes)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/admin/emotionvectors/results/preference_pilot/run_pilot.py", line 394, in check_prefill_reuse
+    cached = emit_batch(model, block, tokenizer, rows, axes, {"report": 1})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/admin/emotionvectors/results/preference_pilot/run_pilot.py", line 311, in emit_batch
+    input_ids, mask, positions, past = prefill_reuse(model, tokenizer, rows)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/admin/emotionvectors/results/preference_pilot/run_pilot.py", line 289, in prefill_reuse
+    suffix = tokenizer.pad(
+             ^^^^^^^^^^^^^^
+  File "/home/admin/emotionvectors/.venv/lib/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2762, in pad
+    outputs = self._pad(
+              ^^^^^^^^^^
+  File "/home/admin/emotionvectors/.venv/lib/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2865, in _pad
+    encoded_inputs[self.model_input_names[0]] = [self.pad_token_id] * difference + required_input
+                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+TypeError: can only concatenate list (not "tuple") to list

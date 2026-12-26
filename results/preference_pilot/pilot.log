@@ -1,0 +1,52 @@
+Loading weights:   0%|          | 0/579 [00:00<?, ?it/s]Loading weights:  57%|█████▋    | 328/579 [00:00<00:00, 3265.13it/s]Loading weights: 100%|██████████| 579/579 [00:00<00:00, 4178.34it/s]
+Loaded model and placed split in 2.3s.
+Completed wrapper, placement and cached-decoding check.
+Remaining rows: 1024 of 1024
+p01 target_first A: 32/1024 rows (145.1s for batch)
+p01 target_first B: 64/1024 rows (45.5s for batch)
+p01 other_first A: 96/1024 rows (60.2s for batch)
+p01 other_first B: 128/1024 rows (50.0s for batch)
+p02 target_first A: 160/1024 rows (42.9s for batch)
+p02 target_first B: 192/1024 rows (46.6s for batch)
+Detaching resume at 2026-12-26T08:46:43 UTC
+Loading weights:   0%|          | 0/579 [00:00<?, ?it/s]Loading weights: 100%|██████████| 579/579 [00:00<00:00, 5925.18it/s]
+Loaded model and placed split in 2.3s.
+
+Resume after 192 recorded rows using the same runner and design; starting on CPUs 32-63.
+Traceback (most recent call last):
+  File "/home/admin/emotionvectors/results/preference_pilot/run_pilot.py", line 598, in <module>
+    main()
+  File "/home/admin/emotionvectors/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 157, in inference_mode
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/admin/emotionvectors/results/preference_pilot/run_pilot.py", line 453, in main
+    fcntl.flock(gpu_lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+Completed wrapper, placement and cached-decoding check.
+Remaining rows: 832 of 1024
+p02 other_first A: 224/1024 rows (51.8s for batch)
+p02 other_first B: 256/1024 rows (56.0s for batch)
+p03 target_first A: 288/1024 rows (46.1s for batch)
+p03 target_first B: 320/1024 rows (58.2s for batch)
+p03 other_first A: 352/1024 rows (41.5s for batch)
+p03 other_first B: 384/1024 rows (42.8s for batch)
+p04 target_first A: 416/1024 rows (42.3s for batch)
+p04 target_first B: 448/1024 rows (57.7s for batch)
+p04 other_first A: 480/1024 rows (42.4s for batch)
+p04 other_first B: 512/1024 rows (55.5s for batch)
+p05 target_first A: 544/1024 rows (43.9s for batch)
+p05 target_first B: 576/1024 rows (52.7s for batch)
+p05 other_first A: 608/1024 rows (47.2s for batch)
+p05 other_first B: 640/1024 rows (55.2s for batch)
+p06 target_first A: 672/1024 rows (45.1s for batch)
+p06 target_first B: 704/1024 rows (41.8s for batch)
+p06 other_first A: 736/1024 rows (42.0s for batch)
+p06 other_first B: 768/1024 rows (52.1s for batch)
+p07 target_first A: 800/1024 rows (48.6s for batch)
+p07 target_first B: 832/1024 rows (57.7s for batch)
+p07 other_first A: 864/1024 rows (43.0s for batch)
+p07 other_first B: 896/1024 rows (42.0s for batch)
+p08 target_first A: 928/1024 rows (41.4s for batch)
+p08 target_first B: 960/1024 rows (57.4s for batch)
+p08 other_first A: 992/1024 rows (41.6s for batch)
+p08 other_first B: 1024/1024 rows (41.9s for batch)

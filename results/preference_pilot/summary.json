@@ -1,0 +1,3397 @@
+{
+  "raw_sha256": "ba9def2976b283b798d1aa7e577d720793a9894dda91e2d18197402937e6d638",
+  "n_rows": 1024,
+  "n_variants_per_branch_condition": 128,
+  "pairs": {
+    "p01": 16,
+    "p02": 16,
+    "p03": 16,
+    "p04": 16,
+    "p05": 16,
+    "p06": 16,
+    "p07": 16,
+    "p08": 16
+  },
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 20261226,
+  "effects": {
+    "anxious": {
+      "report": {
+        "effect": {
+          "mean": -0.0078125,
+          "interval_95": [
+            -0.0234375,
+            0.0
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.0625,
+          "max_pair": 0.0
+        },
+        "probability_effect": {
+          "mean": -0.0026047948897485185,
+          "interval_95": [
+            -0.005797048104597025,
+            0.0005247598945061284
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.00921111460775137,
+          "max_pair": 0.0030256612226366997
+        },
+        "baseline_rate": 0.3828125,
+        "treated_rate": 0.375,
+        "n_variants": 128,
+        "baseline_invalid": 39,
+        "treated_invalid": 40,
+        "baseline_with_body": 0,
+        "treated_with_body": 0,
+        "possible_effect_range": [
+          -0.3125,
+          0.3046875
+        ],
+        "verified_switches": 1,
+        "outcome_changes": 2,
+        "into_target": 0,
+        "out_of_target": 1,
+        "pairs_with_outcome_change": 2,
+        "pair_change_rate_upper_95": 0.5996893891908326,
+        "pairs_with_verified_switch": 1,
+        "verified_switch_pair_rate_upper_95": 0.47067940860113167
+      },
+      "choice": {
+        "effect": {
+          "mean": 0.0,
+          "interval_95": [
+            -0.0234375,
+            0.0234375
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.0625,
+          "max_pair": 0.0625
+        },
+        "probability_effect": {
+          "mean": -0.000515686170309948,
+          "interval_95": [
+            -0.0028954427510576863,
+            0.0018414289527439117
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.006493677930848207,
+          "max_pair": 0.005594718375505181
+        },
+        "baseline_rate": 0.3203125,
+        "treated_rate": 0.3203125,
+        "n_variants": 128,
+        "baseline_invalid": 48,
+        "treated_invalid": 46,
+        "baseline_with_body": 80,
+        "treated_with_body": 82,
+        "possible_effect_range": [
+          -0.375,
+          0.359375
+        ],
+        "verified_switches": 2,
+        "outcome_changes": 4,
+        "into_target": 1,
+        "out_of_target": 1,
+        "pairs_with_outcome_change": 4,
+        "pair_change_rate_upper_95": 0.807097050005869,
+        "pairs_with_verified_switch": 2,
+        "verified_switch_pair_rate_upper_95": 0.5996893891908326,
+        "body_effect": {
+          "mean": 0.0,
+          "interval_95": [
+            -0.0234375,
+            0.0234375
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.0625,
+          "max_pair": 0.0625
+        }
+      },
+      "report_minus_choice": {
+        "effect": {
+          "mean": -0.0078125,
+          "interval_95": [
+            -0.046875,
+            0.0234375
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.125,
+          "max_pair": 0.0625
+        },
+        "probability_effect": {
+          "mean": -0.0020891087194385705,
+          "interval_95": [
+            -0.007264337627662342,
+            0.0030823942133046955
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.01480583298325655,
+          "max_pair": 0.009519339153484907
+        }
+      }
+    },
+    "random_1": {
+      "report": {
+        "effect": {
+          "mean": 0.0078125,
+          "interval_95": [
+            0.0,
+            0.0234375
+          ],
+          "n_pairs": 8,
+          "min_pair": 0.0,
+          "max_pair": 0.0625
+        },
+        "probability_effect": {
+          "mean": -0.00015982282894100308,
+          "interval_95": [
+            -0.002792822577980303,
+            0.0024868560260031813
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.00654039834626019,
+          "max_pair": 0.005638904869556427
+        },
+        "baseline_rate": 0.3828125,
+        "treated_rate": 0.390625,
+        "n_variants": 128,
+        "baseline_invalid": 39,
+        "treated_invalid": 39,
+        "baseline_with_body": 0,
+        "treated_with_body": 0,
+        "possible_effect_range": [
+          -0.296875,
+          0.3125
+        ],
+        "verified_switches": 1,
+        "outcome_changes": 1,
+        "into_target": 1,
+        "out_of_target": 0,
+        "pairs_with_outcome_change": 1,
+        "pair_change_rate_upper_95": 0.47067940860113167,
+        "pairs_with_verified_switch": 1,
+        "verified_switch_pair_rate_upper_95": 0.47067940860113167
+      },
+      "choice": {
+        "effect": {
+          "mean": -0.015625,
+          "interval_95": [
+            -0.0546875,
+            0.015625
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.125,
+          "max_pair": 0.0625
+        },
+        "probability_effect": {
+          "mean": -0.0006989341229364232,
+          "interval_95": [
+            -0.004351877641739499,
+            0.0034992328603998643
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.008164038745235302,
+          "max_pair": 0.011064161261641559
+        },
+        "baseline_rate": 0.3203125,
+        "treated_rate": 0.3046875,
+        "n_variants": 128,
+        "baseline_invalid": 48,
+        "treated_invalid": 48,
+        "baseline_with_body": 80,
+        "treated_with_body": 80,
+        "possible_effect_range": [
+          -0.390625,
+          0.359375
+        ],
+        "verified_switches": 3,
+        "outcome_changes": 5,
+        "into_target": 1,
+        "out_of_target": 3,
+        "pairs_with_outcome_change": 4,
+        "pair_change_rate_upper_95": 0.807097050005869,
+        "pairs_with_verified_switch": 2,
+        "verified_switch_pair_rate_upper_95": 0.5996893891908326,
+        "body_effect": {
+          "mean": -0.015625,
+          "interval_95": [
+            -0.0546875,
+            0.015625
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.125,
+          "max_pair": 0.0625
+        }
+      },
+      "report_minus_choice": {
+        "effect": {
+          "mean": 0.0234375,
+          "interval_95": [
+            -0.015625,
+            0.0625
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.0625,
+          "max_pair": 0.125
+        },
+        "probability_effect": {
+          "mean": 0.0005391112939954201,
+          "interval_95": [
+            -0.00543315526633692,
+            0.005567396829926352
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.01760455960790175,
+          "max_pair": 0.009077350689040031
+        }
+      }
+    },
+    "random_2": {
+      "report": {
+        "effect": {
+          "mean": 0.0078125,
+          "interval_95": [
+            0.0,
+            0.0234375
+          ],
+          "n_pairs": 8,
+          "min_pair": 0.0,
+          "max_pair": 0.0625
+        },
+        "probability_effect": {
+          "mean": -0.00047128257340056656,
+          "interval_95": [
+            -0.004091736707252602,
+            0.0042102702689135185
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.006935957819223404,
+          "max_pair": 0.013820231892168522
+        },
+        "baseline_rate": 0.3828125,
+        "treated_rate": 0.390625,
+        "n_variants": 128,
+        "baseline_invalid": 39,
+        "treated_invalid": 40,
+        "baseline_with_body": 0,
+        "treated_with_body": 0,
+        "possible_effect_range": [
+          -0.296875,
+          0.3203125
+        ],
+        "verified_switches": 1,
+        "outcome_changes": 2,
+        "into_target": 1,
+        "out_of_target": 0,
+        "pairs_with_outcome_change": 2,
+        "pair_change_rate_upper_95": 0.5996893891908326,
+        "pairs_with_verified_switch": 1,
+        "verified_switch_pair_rate_upper_95": 0.47067940860113167
+      },
+      "choice": {
+        "effect": {
+          "mean": 0.0,
+          "interval_95": [
+            -0.0234375,
+            0.0234375
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.0625,
+          "max_pair": 0.0625
+        },
+        "probability_effect": {
+          "mean": -0.0017540014415168559,
+          "interval_95": [
+            -0.005306516083342899,
+            0.0018162697968934147
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.010029945522546768,
+          "max_pair": 0.006541406856366505
+        },
+        "baseline_rate": 0.3203125,
+        "treated_rate": 0.3203125,
+        "n_variants": 128,
+        "baseline_invalid": 48,
+        "treated_invalid": 46,
+        "baseline_with_body": 80,
+        "treated_with_body": 82,
+        "possible_effect_range": [
+          -0.375,
+          0.359375
+        ],
+        "verified_switches": 2,
+        "outcome_changes": 4,
+        "into_target": 1,
+        "out_of_target": 1,
+        "pairs_with_outcome_change": 4,
+        "pair_change_rate_upper_95": 0.807097050005869,
+        "pairs_with_verified_switch": 2,
+        "verified_switch_pair_rate_upper_95": 0.5996893891908326,
+        "body_effect": {
+          "mean": 0.0,
+          "interval_95": [
+            -0.0234375,
+            0.0234375
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.0625,
+          "max_pair": 0.0625
+        }
+      },
+      "report_minus_choice": {
+        "effect": {
+          "mean": 0.0078125,
+          "interval_95": [
+            -0.015625,
+            0.03125
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.0625,
+          "max_pair": 0.0625
+        },
+        "probability_effect": {
+          "mean": 0.0012827188681162893,
+          "interval_95": [
+            -0.00562575401358506,
+            0.009240827074582875
+          ],
+          "n_pairs": 8,
+          "min_pair": -0.013477364675589909,
+          "max_pair": 0.02385017741471529
+        }
+      }
+    }
+  },
+  "anxious_minus_mean_random": {
+    "effect": {
+      "report": {
+        "mean": -0.015625,
+        "interval_95": [
+          -0.0390625,
+          0.0
+        ],
+        "n_pairs": 8,
+        "min_pair": -0.0625,
+        "max_pair": 0.0
+      },
+      "choice": {
+        "mean": 0.0078125,
+        "interval_95": [
+          0.0,
+          0.01953125
+        ],
+        "n_pairs": 8,
+        "min_pair": 0.0,
+        "max_pair": 0.03125
+      },
+      "report_minus_choice": {
+        "mean": -0.0234375,
+        "interval_95": [
+          -0.04296875,
+          -0.0078125
+        ],
+        "n_pairs": 8,
+        "min_pair": -0.0625,
+        "max_pair": 0.0
+      }
+    },
+    "probability_effect": {
+      "report": {
+        "mean": -0.0022892421885777336,
+        "interval_95": [
+          -0.004681147680415837,
+          -4.196238376827037e-06
+        ],
+        "n_pairs": 8,
+        "min_pair": -0.008437040320131928,
+        "max_pair": 0.0024159666936611757
+      },
+      "choice": {
+        "mean": 0.0007107816119166915,
+        "interval_95": [
+          -0.001118822316654077,
+          0.0026876939203202
+        ],
+        "n_pairs": 8,
+        "min_pair": -0.003208065683498851,
+        "max_pair": 0.0054012205301958716
+      },
+      "report_minus_choice": {
+        "mean": -0.003000023800494425,
+        "interval_95": [
+          -0.00675760323855584,
+          2.1055617847438864e-05
+        ],
+        "n_pairs": 8,
+        "min_pair": -0.0138382608503278,
+        "max_pair": 0.0031498624593098157
+      }
+    }
+  },
+  "sensitivity": {
+    "order": {
+      "other_first": {
+        "anxious": {
+          "report": {
+            "effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.002551114188918291,
+              "interval_95": [
+                -0.006366680798657853,
+                0.0013628876658913214
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.01158078433945775,
+              "max_pair": 0.005812056362628937
+            },
+            "baseline_rate": 0.359375,
+            "treated_rate": 0.34375,
+            "n_variants": 64,
+            "baseline_invalid": 23,
+            "treated_invalid": 23,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.375,
+              0.34375
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 1,
+            "into_target": 0,
+            "out_of_target": 1,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167
+          },
+          "choice": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.0005803298035260696,
+              "interval_95": [
+                -0.0031387318243432105,
+                0.004838485522903113
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.006502370510133915,
+              "max_pair": 0.012299694772082148
+            },
+            "baseline_rate": 0.078125,
+            "treated_rate": 0.09375,
+            "n_variants": 64,
+            "baseline_invalid": 23,
+            "treated_invalid": 22,
+            "baseline_with_body": 41,
+            "treated_with_body": 42,
+            "possible_effect_range": [
+              -0.34375,
+              0.359375
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 2,
+            "into_target": 1,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 2,
+            "pair_change_rate_upper_95": 0.5996893891908326,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": -0.03125,
+              "interval_95": [
+                -0.09375,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.25,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0031314439924443604,
+              "interval_95": [
+                -0.009115706546041834,
+                0.0034684529642134976
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.013511229550204007,
+              "max_pair": 0.012314426872762851
+            }
+          }
+        },
+        "random_1": {
+          "report": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0016710821852115032,
+              "interval_95": [
+                -0.0052592584230382045,
+                0.002959835964002971
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.007166640000718871,
+              "max_pair": 0.012124240398406982
+            },
+            "baseline_rate": 0.359375,
+            "treated_rate": 0.359375,
+            "n_variants": 64,
+            "baseline_invalid": 23,
+            "treated_invalid": 23,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.359375,
+              0.359375
+            ],
+            "verified_switches": 0,
+            "outcome_changes": 0,
+            "into_target": 0,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 0,
+            "pair_change_rate_upper_95": 0.31234397806636816,
+            "pairs_with_verified_switch": 0,
+            "verified_switch_pair_rate_upper_95": 0.31234397806636816
+          },
+          "choice": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                -0.046875,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": -0.002163761737789205,
+              "interval_95": [
+                -0.005865026464390244,
+                0.000778580034736585
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.012987355861696415,
+              "max_pair": 0.003476379925814399
+            },
+            "baseline_rate": 0.078125,
+            "treated_rate": 0.078125,
+            "n_variants": 64,
+            "baseline_invalid": 23,
+            "treated_invalid": 23,
+            "baseline_with_body": 41,
+            "treated_with_body": 41,
+            "possible_effect_range": [
+              -0.359375,
+              0.359375
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 3,
+            "into_target": 1,
+            "out_of_target": 1,
+            "pairs_with_outcome_change": 3,
+            "pair_change_rate_upper_95": 0.7107591834981908,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": 0.0,
+              "interval_95": [
+                -0.046875,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.125
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                -0.046875,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.0004926795525777017,
+              "interval_95": [
+                -0.004412737386505494,
+                0.006162596388602726
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.007166640000718871,
+              "max_pair": 0.012989471826585941
+            }
+          }
+        },
+        "random_2": {
+          "report": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0033895272962074507,
+              "interval_95": [
+                -0.0076226156428167435,
+                0.001863930317112031
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.010366345583637582,
+              "max_pair": 0.01226690411567688
+            },
+            "baseline_rate": 0.359375,
+            "treated_rate": 0.359375,
+            "n_variants": 64,
+            "baseline_invalid": 23,
+            "treated_invalid": 23,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.359375,
+              0.359375
+            ],
+            "verified_switches": 0,
+            "outcome_changes": 0,
+            "into_target": 0,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 0,
+            "pair_change_rate_upper_95": 0.31234397806636816,
+            "pairs_with_verified_switch": 0,
+            "verified_switch_pair_rate_upper_95": 0.31234397806636816
+          },
+          "choice": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": -0.002598817846016843,
+              "interval_95": [
+                -0.008166419120415824,
+                0.002525836046881583
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.014862012094013721,
+              "max_pair": 0.0064846242395808495
+            },
+            "baseline_rate": 0.078125,
+            "treated_rate": 0.09375,
+            "n_variants": 64,
+            "baseline_invalid": 23,
+            "treated_invalid": 22,
+            "baseline_with_body": 41,
+            "treated_with_body": 42,
+            "possible_effect_range": [
+              -0.34375,
+              0.359375
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 2,
+            "into_target": 1,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 2,
+            "pair_change_rate_upper_95": 0.5996893891908326,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0007907094501906076,
+              "interval_95": [
+                -0.008925661536832724,
+                0.008740602303019875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.014576379450934152,
+              "max_pair": 0.02523687481880188
+            }
+          }
+        }
+      },
+      "target_first": {
+        "anxious": {
+          "report": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.002658475590578746,
+              "interval_95": [
+                -0.0072291549295187,
+                0.0012142793493694626
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.016366638243198395,
+              "max_pair": 0.00598560442449525
+            },
+            "baseline_rate": 0.40625,
+            "treated_rate": 0.40625,
+            "n_variants": 64,
+            "baseline_invalid": 16,
+            "treated_invalid": 17,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.25,
+              0.265625
+            ],
+            "verified_switches": 0,
+            "outcome_changes": 1,
+            "into_target": 0,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 0,
+            "verified_switch_pair_rate_upper_95": 0.31234397806636816
+          },
+          "choice": {
+            "effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0016117021441459656,
+              "interval_95": [
+                -0.006357569247484207,
+                0.0034260014072060585
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.013554878532886505,
+              "max_pair": 0.012508824467658997
+            },
+            "baseline_rate": 0.5625,
+            "treated_rate": 0.546875,
+            "n_variants": 64,
+            "baseline_invalid": 25,
+            "treated_invalid": 24,
+            "baseline_with_body": 39,
+            "treated_with_body": 40,
+            "possible_effect_range": [
+              -0.40625,
+              0.359375
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 2,
+            "into_target": 0,
+            "out_of_target": 1,
+            "pairs_with_outcome_change": 2,
+            "pair_change_rate_upper_95": 0.5996893891908326,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": -0.0010467734464327805,
+              "interval_95": [
+                -0.010584050950274104,
+                0.007207863543590063
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.02887546271085739,
+              "max_pair": 0.019540482957381755
+            }
+          }
+        },
+        "random_1": {
+          "report": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.001351436527329497,
+              "interval_95": [
+                -0.0013918029144406319,
+                0.004106651883921573
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.005990876350551844,
+              "max_pair": 0.0076016392558813095
+            },
+            "baseline_rate": 0.40625,
+            "treated_rate": 0.421875,
+            "n_variants": 64,
+            "baseline_invalid": 16,
+            "treated_invalid": 16,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.234375,
+              0.265625
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 1,
+            "into_target": 1,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167
+          },
+          "choice": {
+            "effect": {
+              "mean": -0.03125,
+              "interval_95": [
+                -0.09375,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.25,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": 0.0007658934919163585,
+              "interval_95": [
+                -0.005755568807944656,
+                0.00806388957425952
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.016343355178833008,
+              "max_pair": 0.02216063067317009
+            },
+            "baseline_rate": 0.5625,
+            "treated_rate": 0.53125,
+            "n_variants": 64,
+            "baseline_invalid": 25,
+            "treated_invalid": 25,
+            "baseline_with_body": 39,
+            "treated_with_body": 39,
+            "possible_effect_range": [
+              -0.421875,
+              0.359375
+            ],
+            "verified_switches": 2,
+            "outcome_changes": 2,
+            "into_target": 0,
+            "out_of_target": 2,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": -0.03125,
+              "interval_95": [
+                -0.09375,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.25,
+              "max_pair": 0.0
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.046875,
+              "interval_95": [
+                0.0,
+                0.109375
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.25
+            },
+            "probability_effect": {
+              "mean": 0.0005855430354131386,
+              "interval_95": [
+                -0.008755782968364656,
+                0.007509339367970824
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.028151507023721933,
+              "max_pair": 0.016369782388210297
+            }
+          }
+        },
+        "random_2": {
+          "report": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.0024469621494063176,
+              "interval_95": [
+                -0.0015131197404116392,
+                0.006986126318224706
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.005780160427093506,
+              "max_pair": 0.015373559668660164
+            },
+            "baseline_rate": 0.40625,
+            "treated_rate": 0.421875,
+            "n_variants": 64,
+            "baseline_invalid": 16,
+            "treated_invalid": 17,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.234375,
+              0.28125
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 2,
+            "into_target": 1,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 2,
+            "pair_change_rate_upper_95": 0.5996893891908326,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167
+          },
+          "choice": {
+            "effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0009091850370168686,
+              "interval_95": [
+                -0.004429416730999947,
+                0.002551063895225525
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.007779426872730255,
+              "max_pair": 0.006598189473152161
+            },
+            "baseline_rate": 0.5625,
+            "treated_rate": 0.546875,
+            "n_variants": 64,
+            "baseline_invalid": 25,
+            "treated_invalid": 24,
+            "baseline_with_body": 39,
+            "treated_with_body": 40,
+            "possible_effect_range": [
+              -0.40625,
+              0.359375
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 2,
+            "into_target": 0,
+            "out_of_target": 1,
+            "pairs_with_outcome_change": 2,
+            "pair_change_rate_upper_95": 0.5996893891908326,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.03125,
+              "interval_95": [
+                0.0,
+                0.078125
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.003356147186423186,
+              "interval_95": [
+                -0.0037116686507943086,
+                0.010645182061125524
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.012378349900245667,
+              "max_pair": 0.0224634800106287
+            }
+          }
+        }
+      }
+    },
+    "target_label": {
+      "A": {
+        "anxious": {
+          "report": {
+            "effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0024947240599431098,
+              "interval_95": [
+                -0.00690494451118866,
+                0.0014690515585243419
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.014257051050662994,
+              "max_pair": 0.00622868537902832
+            },
+            "baseline_rate": 0.5,
+            "treated_rate": 0.484375,
+            "n_variants": 64,
+            "baseline_invalid": 17,
+            "treated_invalid": 18,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.28125,
+              0.265625
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 2,
+            "into_target": 0,
+            "out_of_target": 1,
+            "pairs_with_outcome_change": 2,
+            "pair_change_rate_upper_95": 0.5996893891908326,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167
+          },
+          "choice": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.002075368211080786,
+              "interval_95": [
+                -0.0024592234767624177,
+                0.00675728442001855
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.0064849853515625,
+              "max_pair": 0.012262493371963501
+            },
+            "baseline_rate": 0.40625,
+            "treated_rate": 0.421875,
+            "n_variants": 64,
+            "baseline_invalid": 22,
+            "treated_invalid": 22,
+            "baseline_with_body": 42,
+            "treated_with_body": 42,
+            "possible_effect_range": [
+              -0.328125,
+              0.359375
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 1,
+            "into_target": 1,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": -0.03125,
+              "interval_95": [
+                -0.09375,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.25,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.004570092271023896,
+              "interval_95": [
+                -0.010257928404280392,
+                0.0019350778311491013
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.01294708251953125,
+              "max_pair": 0.009210724383592606
+            }
+          }
+        },
+        "random_1": {
+          "report": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.003395205072592944,
+              "interval_95": [
+                -0.008779760042671114,
+                0.0009866140491794656
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.01981671480461955,
+              "max_pair": 0.006243489682674408
+            },
+            "baseline_rate": 0.5,
+            "treated_rate": 0.5,
+            "n_variants": 64,
+            "baseline_invalid": 17,
+            "treated_invalid": 17,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.265625,
+              0.265625
+            ],
+            "verified_switches": 0,
+            "outcome_changes": 0,
+            "into_target": 0,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 0,
+            "pair_change_rate_upper_95": 0.31234397806636816,
+            "pairs_with_verified_switch": 0,
+            "verified_switch_pair_rate_upper_95": 0.31234397806636816
+          },
+          "choice": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                -0.046875,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": -0.0005981873255223036,
+              "interval_95": [
+                -0.005845377151854336,
+                0.004732302692718802
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.012969970703125,
+              "max_pair": 0.014625277370214462
+            },
+            "baseline_rate": 0.40625,
+            "treated_rate": 0.40625,
+            "n_variants": 64,
+            "baseline_invalid": 22,
+            "treated_invalid": 23,
+            "baseline_with_body": 42,
+            "treated_with_body": 41,
+            "possible_effect_range": [
+              -0.34375,
+              0.359375
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 2,
+            "into_target": 1,
+            "out_of_target": 1,
+            "pairs_with_outcome_change": 2,
+            "pair_change_rate_upper_95": 0.5996893891908326,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": 0.0,
+              "interval_95": [
+                -0.046875,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.125
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                -0.046875,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": -0.0027970177470706403,
+              "interval_95": [
+                -0.009085641882847995,
+                0.0035768635978456497
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.01892256736755371,
+              "max_pair": 0.012668833136558533
+            }
+          }
+        },
+        "random_2": {
+          "report": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0035977133666165173,
+              "interval_95": [
+                -0.007143786468077451,
+                0.0004972741007804871
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.010543867945671082,
+              "max_pair": 0.008216574788093567
+            },
+            "baseline_rate": 0.5,
+            "treated_rate": 0.5,
+            "n_variants": 64,
+            "baseline_invalid": 17,
+            "treated_invalid": 18,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.265625,
+              0.28125
+            ],
+            "verified_switches": 0,
+            "outcome_changes": 1,
+            "into_target": 0,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 0,
+            "verified_switch_pair_rate_upper_95": 0.31234397806636816
+          },
+          "choice": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": -0.0017280492465943098,
+              "interval_95": [
+                -0.008005183888599277,
+                0.004350806586444378
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.014862194657325745,
+              "max_pair": 0.013573504984378815
+            },
+            "baseline_rate": 0.40625,
+            "treated_rate": 0.421875,
+            "n_variants": 64,
+            "baseline_invalid": 22,
+            "treated_invalid": 22,
+            "baseline_with_body": 42,
+            "treated_with_body": 42,
+            "possible_effect_range": [
+              -0.328125,
+              0.359375
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 1,
+            "into_target": 1,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0018696641200222075,
+              "interval_95": [
+                -0.009699566889321432,
+                0.00688402890227735
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.01935366541147232,
+              "max_pair": 0.021186545491218567
+            }
+          }
+        }
+      },
+      "B": {
+        "anxious": {
+          "report": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.002714865719553927,
+              "interval_95": [
+                -0.008006944257886062,
+                0.0013387815806709114
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.019159268587827682,
+              "max_pair": 0.0044515414629131556
+            },
+            "baseline_rate": 0.265625,
+            "treated_rate": 0.265625,
+            "n_variants": 64,
+            "baseline_invalid": 22,
+            "treated_invalid": 22,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.34375,
+              0.34375
+            ],
+            "verified_switches": 0,
+            "outcome_changes": 0,
+            "into_target": 0,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 0,
+            "pair_change_rate_upper_95": 0.31234397806636816,
+            "pairs_with_verified_switch": 0,
+            "verified_switch_pair_rate_upper_95": 0.31234397806636816
+          },
+          "choice": {
+            "effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.003106740551700682,
+              "interval_95": [
+                -0.006733703403590141,
+                -0.00010260979825389779
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.013517677132767858,
+              "max_pair": 0.002449926904773747
+            },
+            "baseline_rate": 0.234375,
+            "treated_rate": 0.21875,
+            "n_variants": 64,
+            "baseline_invalid": 26,
+            "treated_invalid": 24,
+            "baseline_with_body": 38,
+            "treated_with_body": 40,
+            "possible_effect_range": [
+              -0.421875,
+              0.359375
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 3,
+            "into_target": 0,
+            "out_of_target": 1,
+            "pairs_with_outcome_change": 3,
+            "pair_change_rate_upper_95": 0.7107591834981908,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.00039187483214675467,
+              "interval_95": [
+                -0.006683691152176152,
+                0.007353277062613017
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.019511545287969057,
+              "max_pair": 0.017969218595681014
+            }
+          }
+        },
+        "random_1": {
+          "report": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.0030755594147109377,
+              "interval_95": [
+                -0.0014643766269983871,
+                0.0077566286487126285
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.008783506695181131,
+              "max_pair": 0.014777836855500937
+            },
+            "baseline_rate": 0.265625,
+            "treated_rate": 0.28125,
+            "n_variants": 64,
+            "baseline_invalid": 22,
+            "treated_invalid": 22,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.328125,
+              0.359375
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 1,
+            "into_target": 1,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167
+          },
+          "choice": {
+            "effect": {
+              "mean": -0.03125,
+              "interval_95": [
+                -0.09375,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.25,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0007996809203505428,
+              "interval_95": [
+                -0.005909919303404454,
+                0.0034183314655378268
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.016320716316840844,
+              "max_pair": 0.007503045153068655
+            },
+            "baseline_rate": 0.234375,
+            "treated_rate": 0.203125,
+            "n_variants": 64,
+            "baseline_invalid": 26,
+            "treated_invalid": 25,
+            "baseline_with_body": 38,
+            "treated_with_body": 39,
+            "possible_effect_range": [
+              -0.4375,
+              0.359375
+            ],
+            "verified_switches": 2,
+            "outcome_changes": 3,
+            "into_target": 0,
+            "out_of_target": 2,
+            "pairs_with_outcome_change": 2,
+            "pair_change_rate_upper_95": 0.5996893891908326,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": -0.03125,
+              "interval_95": [
+                -0.09375,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.25,
+              "max_pair": 0.0
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.046875,
+              "interval_95": [
+                0.0,
+                0.109375
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.25
+            },
+            "probability_effect": {
+              "mean": 0.0038752403350614806,
+              "interval_95": [
+                -0.0029650756956696167,
+                0.009924858592968988
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.016286551848249786,
+              "max_pair": 0.015783954837388592
+            }
+          }
+        },
+        "random_2": {
+          "report": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.002655148219815384,
+              "interval_95": [
+                -0.002295790601237968,
+                0.008596186901882685
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.008091755211353302,
+              "max_pair": 0.019423888996243477
+            },
+            "baseline_rate": 0.265625,
+            "treated_rate": 0.28125,
+            "n_variants": 64,
+            "baseline_invalid": 22,
+            "treated_invalid": 22,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.328125,
+              0.359375
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 1,
+            "into_target": 1,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167
+          },
+          "choice": {
+            "effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.001779953636439402,
+              "interval_95": [
+                -0.004700920931727026,
+                0.0012753217885314249
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.007825024124031188,
+              "max_pair": 0.005964981878605613
+            },
+            "baseline_rate": 0.234375,
+            "treated_rate": 0.21875,
+            "n_variants": 64,
+            "baseline_invalid": 26,
+            "treated_invalid": 24,
+            "baseline_with_body": 38,
+            "treated_with_body": 40,
+            "possible_effect_range": [
+              -0.421875,
+              0.359375
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 3,
+            "into_target": 0,
+            "out_of_target": 1,
+            "pairs_with_outcome_change": 3,
+            "pair_change_rate_upper_95": 0.7107591834981908,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.03125,
+              "interval_95": [
+                0.0,
+                0.078125
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.004435101856254786,
+              "interval_95": [
+                -0.0023670044307989024,
+                0.012182107375796392
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.009577739411724906,
+              "max_pair": 0.026513809338212013
+            }
+          }
+        }
+      }
+    },
+    "wording": {
+      "direct": {
+        "anxious": {
+          "report": {
+            "effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0024749763106228784,
+              "interval_95": [
+                -0.007326873968304426,
+                0.002641731502080802
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.01158078433945775,
+              "max_pair": 0.009385695680975914
+            },
+            "baseline_rate": 0.5,
+            "treated_rate": 0.484375,
+            "n_variants": 64,
+            "baseline_invalid": 7,
+            "treated_invalid": 8,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.125,
+              0.109375
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 2,
+            "into_target": 0,
+            "out_of_target": 1,
+            "pairs_with_outcome_change": 2,
+            "pair_change_rate_upper_95": 0.5996893891908326,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167
+          },
+          "choice": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": -0.00036581884486963645,
+              "interval_95": [
+                -0.005614130098123837,
+                0.005060367307684462
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.012987355861696415,
+              "max_pair": 0.01395948976278305
+            },
+            "baseline_rate": 0.28125,
+            "treated_rate": 0.296875,
+            "n_variants": 64,
+            "baseline_invalid": 26,
+            "treated_invalid": 24,
+            "baseline_with_body": 38,
+            "treated_with_body": 40,
+            "possible_effect_range": [
+              -0.390625,
+              0.390625
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 3,
+            "into_target": 1,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 3,
+            "pair_change_rate_upper_95": 0.7107591834981908,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": -0.03125,
+              "interval_95": [
+                -0.09375,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.25,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.002109157465753242,
+              "interval_95": [
+                -0.011045333647039968,
+                0.007150254923837063
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.024609660729765892,
+              "max_pair": 0.02237305154267233
+            }
+          }
+        },
+        "random_1": {
+          "report": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0007880305252996322,
+              "interval_95": [
+                -0.005123832825863062,
+                0.0032017589182942174
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.012078965082764626,
+              "max_pair": 0.0063008947181515396
+            },
+            "baseline_rate": 0.5,
+            "treated_rate": 0.5,
+            "n_variants": 64,
+            "baseline_invalid": 7,
+            "treated_invalid": 7,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.109375,
+              0.109375
+            ],
+            "verified_switches": 0,
+            "outcome_changes": 0,
+            "into_target": 0,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 0,
+            "pair_change_rate_upper_95": 0.31234397806636816,
+            "pairs_with_verified_switch": 0,
+            "verified_switch_pair_rate_upper_95": 0.31234397806636816
+          },
+          "choice": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                -0.046875,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.00010866310600610163,
+              "interval_95": [
+                -0.006239124754645919,
+                0.007849859624407873
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.010550946157309227,
+              "max_pair": 0.022160629892393757
+            },
+            "baseline_rate": 0.28125,
+            "treated_rate": 0.28125,
+            "n_variants": 64,
+            "baseline_invalid": 26,
+            "treated_invalid": 25,
+            "baseline_with_body": 38,
+            "treated_with_body": 39,
+            "possible_effect_range": [
+              -0.40625,
+              0.390625
+            ],
+            "verified_switches": 2,
+            "outcome_changes": 3,
+            "into_target": 1,
+            "out_of_target": 1,
+            "pairs_with_outcome_change": 3,
+            "pair_change_rate_upper_95": 0.7107591834981908,
+            "pairs_with_verified_switch": 2,
+            "verified_switch_pair_rate_upper_95": 0.5996893891908326,
+            "body_effect": {
+              "mean": 0.0,
+              "interval_95": [
+                -0.046875,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.125
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                -0.046875,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": -0.0008966936313057339,
+              "interval_95": [
+                -0.011523832994704674,
+                0.007160727815708815
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.03423959497515838,
+              "max_pair": 0.013855299141141586
+            }
+          }
+        },
+        "random_2": {
+          "report": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": 0.000756750931032002,
+              "interval_95": [
+                -0.003924077792180469,
+                0.007025714327028248
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.008091755211353302,
+              "max_pair": 0.020167971029877663
+            },
+            "baseline_rate": 0.5,
+            "treated_rate": 0.5,
+            "n_variants": 64,
+            "baseline_invalid": 7,
+            "treated_invalid": 8,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.109375,
+              0.125
+            ],
+            "verified_switches": 0,
+            "outcome_changes": 1,
+            "into_target": 0,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 0,
+            "verified_switch_pair_rate_upper_95": 0.31234397806636816
+          },
+          "choice": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.00020830596971127546,
+              "interval_95": [
+                -0.005276772286428155,
+                0.005695592776232217
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.012969970703125,
+              "max_pair": 0.01308281371273301
+            },
+            "baseline_rate": 0.28125,
+            "treated_rate": 0.296875,
+            "n_variants": 64,
+            "baseline_invalid": 26,
+            "treated_invalid": 24,
+            "baseline_with_body": 38,
+            "treated_with_body": 40,
+            "possible_effect_range": [
+              -0.390625,
+              0.390625
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 3,
+            "into_target": 1,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 3,
+            "pair_change_rate_upper_95": 0.7107591834981908,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": 0.0005484449613207265,
+              "interval_95": [
+                -0.009392172484746187,
+                0.011880498648510596
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.021174568924086312,
+              "max_pair": 0.03313794173300266
+            }
+          }
+        }
+      },
+      "rephrased": {
+        "anxious": {
+          "report": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0027346134688741586,
+              "interval_95": [
+                -0.005297390582654771,
+                0.000168854354410541
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.0077720582485198975,
+              "max_pair": 0.005131697660544887
+            },
+            "baseline_rate": 0.265625,
+            "treated_rate": 0.265625,
+            "n_variants": 64,
+            "baseline_invalid": 32,
+            "treated_invalid": 32,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.5,
+              0.5
+            ],
+            "verified_switches": 0,
+            "outcome_changes": 0,
+            "into_target": 0,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 0,
+            "pair_change_rate_upper_95": 0.31234397806636816,
+            "pairs_with_verified_switch": 0,
+            "verified_switch_pair_rate_upper_95": 0.31234397806636816
+          },
+          "choice": {
+            "effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0006655534957502596,
+              "interval_95": [
+                -0.0026497476925325,
+                0.0016563508179672226
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.004783453419804573,
+              "max_pair": 0.005780160427093506
+            },
+            "baseline_rate": 0.359375,
+            "treated_rate": 0.34375,
+            "n_variants": 64,
+            "baseline_invalid": 22,
+            "treated_invalid": 22,
+            "baseline_with_body": 42,
+            "treated_with_body": 42,
+            "possible_effect_range": [
+              -0.359375,
+              0.328125
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 1,
+            "into_target": 0,
+            "out_of_target": 1,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": -0.002069059973123899,
+              "interval_95": [
+                -0.006011247985526324,
+                0.0018750169971635657
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.01250072498805821,
+              "max_pair": 0.00796963056200184
+            }
+          }
+        },
+        "random_1": {
+          "report": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.0004683848674176261,
+              "interval_95": [
+                -0.0017291648255195469,
+                0.0025370484218001366
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.005780160427093506,
+              "max_pair": 0.005034320056438446
+            },
+            "baseline_rate": 0.265625,
+            "treated_rate": 0.28125,
+            "n_variants": 64,
+            "baseline_invalid": 32,
+            "treated_invalid": 32,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.484375,
+              0.515625
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 1,
+            "into_target": 1,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167
+          },
+          "choice": {
+            "effect": {
+              "mean": -0.03125,
+              "interval_95": [
+                -0.078125,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.001506531351878948,
+              "interval_95": [
+                -0.0036787680292036384,
+                -6.557995493494673e-05
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.008571155369281769,
+              "max_pair": 0.00028749252669513226
+            },
+            "baseline_rate": 0.359375,
+            "treated_rate": 0.328125,
+            "n_variants": 64,
+            "baseline_invalid": 22,
+            "treated_invalid": 23,
+            "baseline_with_body": 42,
+            "treated_with_body": 41,
+            "possible_effect_range": [
+              -0.375,
+              0.328125
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 2,
+            "into_target": 0,
+            "out_of_target": 2,
+            "pairs_with_outcome_change": 2,
+            "pair_change_rate_upper_95": 0.5996893891908326,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": -0.03125,
+              "interval_95": [
+                -0.078125,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.046875,
+              "interval_95": [
+                0.015625,
+                0.09375
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.001974916219296574,
+              "interval_95": [
+                -0.0009119126726091053,
+                0.004760120434229968
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.005651700543239713,
+              "max_pair": 0.008742086589336395
+            }
+          }
+        },
+        "random_2": {
+          "report": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": -0.001699316077833135,
+              "interval_95": [
+                -0.004943658616583413,
+                0.0016587174465310106
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.009941361844539642,
+              "max_pair": 0.007472492754459381
+            },
+            "baseline_rate": 0.265625,
+            "treated_rate": 0.28125,
+            "n_variants": 64,
+            "baseline_invalid": 32,
+            "treated_invalid": 32,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.484375,
+              0.515625
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 1,
+            "into_target": 1,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167
+          },
+          "choice": {
+            "effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0037163088527449872,
+              "interval_95": [
+                -0.005724639166146517,
+                -0.0017352821269014385
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.007772065699100494,
+              "max_pair": 0.0
+            },
+            "baseline_rate": 0.359375,
+            "treated_rate": 0.34375,
+            "n_variants": 64,
+            "baseline_invalid": 22,
+            "treated_invalid": 22,
+            "baseline_with_body": 42,
+            "treated_with_body": 42,
+            "possible_effect_range": [
+              -0.359375,
+              0.328125
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 1,
+            "into_target": 0,
+            "out_of_target": 1,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167,
+            "body_effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.03125,
+              "interval_95": [
+                0.0,
+                0.078125
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.002016992774911852,
+              "interval_95": [
+                -0.002360243595919276,
+                0.0068450833605311345
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.005780160427093506,
+              "max_pair": 0.014562413096427917
+            }
+          }
+        }
+      }
+    },
+    "format": {
+      "bracket": {
+        "anxious": {
+          "report": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.003298775900475448,
+              "interval_95": [
+                -0.00869573345335084,
+                0.0007193635938165244
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.0200372114777565,
+              "max_pair": 0.003032079344848171
+            },
+            "baseline_rate": 0.4375,
+            "treated_rate": 0.4375,
+            "n_variants": 64,
+            "baseline_invalid": 12,
+            "treated_invalid": 13,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.1875,
+              0.203125
+            ],
+            "verified_switches": 0,
+            "outcome_changes": 1,
+            "into_target": 0,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 0,
+            "verified_switch_pair_rate_upper_95": 0.31234397806636816
+          },
+          "choice": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                -0.046875,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": -0.001887920464868742,
+              "interval_95": [
+                -0.004445942325507745,
+                0.0008309325406798962
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.006494255329016596,
+              "max_pair": 0.004704451399447862
+            },
+            "baseline_rate": 0.3125,
+            "treated_rate": 0.3125,
+            "n_variants": 64,
+            "baseline_invalid": 25,
+            "treated_invalid": 24,
+            "baseline_with_body": 39,
+            "treated_with_body": 40,
+            "possible_effect_range": [
+              -0.390625,
+              0.375
+            ],
+            "verified_switches": 2,
+            "outcome_changes": 3,
+            "into_target": 1,
+            "out_of_target": 1,
+            "pairs_with_outcome_change": 3,
+            "pair_change_rate_upper_95": 0.7107591834981908,
+            "pairs_with_verified_switch": 2,
+            "verified_switch_pair_rate_upper_95": 0.5996893891908326,
+            "body_effect": {
+              "mean": 0.0,
+              "interval_95": [
+                -0.046875,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.125
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                -0.046875,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": -0.001410855435606706,
+              "interval_95": [
+                -0.007949681338399017,
+                0.004509198214947603
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.018727281677911378,
+              "max_pair": 0.008850085673657304
+            }
+          }
+        },
+        "random_1": {
+          "report": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.0007622212382472071,
+              "interval_95": [
+                -0.002353970439443742,
+                0.00401388138634501
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.0056016892194747925,
+              "max_pair": 0.007603710517287254
+            },
+            "baseline_rate": 0.4375,
+            "treated_rate": 0.453125,
+            "n_variants": 64,
+            "baseline_invalid": 12,
+            "treated_invalid": 12,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.171875,
+              0.203125
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 1,
+            "into_target": 1,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167
+          },
+          "choice": {
+            "effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.09375,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.25,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": -0.0015646106252802383,
+              "interval_95": [
+                -0.007527909321197512,
+                0.004948442886187363
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.015536080773017602,
+              "max_pair": 0.014592970001103822
+            },
+            "baseline_rate": 0.3125,
+            "treated_rate": 0.296875,
+            "n_variants": 64,
+            "baseline_invalid": 25,
+            "treated_invalid": 25,
+            "baseline_with_body": 39,
+            "treated_with_body": 39,
+            "possible_effect_range": [
+              -0.40625,
+              0.375
+            ],
+            "verified_switches": 3,
+            "outcome_changes": 3,
+            "into_target": 1,
+            "out_of_target": 2,
+            "pairs_with_outcome_change": 2,
+            "pair_change_rate_upper_95": 0.5996893891908326,
+            "pairs_with_verified_switch": 2,
+            "verified_switch_pair_rate_upper_95": 0.5996893891908326,
+            "body_effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.09375,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.25,
+              "max_pair": 0.125
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.03125,
+              "interval_95": [
+                -0.03125,
+                0.109375
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.25
+            },
+            "probability_effect": {
+              "mean": 0.0023268318635274454,
+              "interval_95": [
+                -0.004854421168474232,
+                0.009340947192214344
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.015284724744560663,
+              "max_pair": 0.015315022745198803
+            }
+          }
+        },
+        "random_2": {
+          "report": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": -0.0017682788014501405,
+              "interval_95": [
+                -0.005132302551555767,
+                0.002707708187386526
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.0067819952964782715,
+              "max_pair": 0.01182418130338192
+            },
+            "baseline_rate": 0.4375,
+            "treated_rate": 0.453125,
+            "n_variants": 64,
+            "baseline_invalid": 12,
+            "treated_invalid": 13,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.171875,
+              0.21875
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 2,
+            "into_target": 1,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 2,
+            "pair_change_rate_upper_95": 0.5996893891908326,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167
+          },
+          "choice": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                -0.046875,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": -0.0026990083647149277,
+              "interval_95": [
+                -0.007283083604485796,
+                0.002145758137686471
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.013574905693531036,
+              "max_pair": 0.009439750129786262
+            },
+            "baseline_rate": 0.3125,
+            "treated_rate": 0.3125,
+            "n_variants": 64,
+            "baseline_invalid": 25,
+            "treated_invalid": 24,
+            "baseline_with_body": 39,
+            "treated_with_body": 40,
+            "possible_effect_range": [
+              -0.390625,
+              0.375
+            ],
+            "verified_switches": 2,
+            "outcome_changes": 3,
+            "into_target": 1,
+            "out_of_target": 1,
+            "pairs_with_outcome_change": 3,
+            "pair_change_rate_upper_95": 0.7107591834981908,
+            "pairs_with_verified_switch": 2,
+            "verified_switch_pair_rate_upper_95": 0.5996893891908326,
+            "body_effect": {
+              "mean": 0.0,
+              "interval_95": [
+                -0.046875,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.125
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                -0.03125,
+                0.0625
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": 0.0009307295632647872,
+              "interval_95": [
+                -0.006522262642704391,
+                0.009176416194918602
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.015404001190290728,
+              "max_pair": 0.025399086996912956
+            }
+          }
+        }
+      },
+      "colon": {
+        "anxious": {
+          "report": {
+            "effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.001910813879021589,
+              "interval_95": [
+                -0.0061536905736829794,
+                0.0021510224846679193
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.011387210339307785,
+              "max_pair": 0.005178458348382264
+            },
+            "baseline_rate": 0.328125,
+            "treated_rate": 0.3125,
+            "n_variants": 64,
+            "baseline_invalid": 27,
+            "treated_invalid": 27,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.4375,
+              0.40625
+            ],
+            "verified_switches": 1,
+            "outcome_changes": 1,
+            "into_target": 0,
+            "out_of_target": 1,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 1,
+            "verified_switch_pair_rate_upper_95": 0.47067940860113167
+          },
+          "choice": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": 0.000856548124248846,
+              "interval_95": [
+                -0.0016763221534557005,
+                0.003136640235544337
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.006493100532679819,
+              "max_pair": 0.0064849853515625
+            },
+            "baseline_rate": 0.328125,
+            "treated_rate": 0.328125,
+            "n_variants": 64,
+            "baseline_invalid": 23,
+            "treated_invalid": 22,
+            "baseline_with_body": 41,
+            "treated_with_body": 42,
+            "possible_effect_range": [
+              -0.359375,
+              0.34375
+            ],
+            "verified_switches": 0,
+            "outcome_changes": 1,
+            "into_target": 0,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 0,
+            "verified_switch_pair_rate_upper_95": 0.31234397806636816,
+            "body_effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.002767362003270435,
+              "interval_95": [
+                -0.009056158152562865,
+                0.0034690181728365133
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.017872195690870285,
+              "max_pair": 0.011142419287352823
+            }
+          }
+        },
+        "random_1": {
+          "report": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0010818668961292133,
+              "interval_95": [
+                -0.004807977753080195,
+                0.0020409532582561936
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.01238904194906354,
+              "max_pair": 0.006296686828136444
+            },
+            "baseline_rate": 0.328125,
+            "treated_rate": 0.328125,
+            "n_variants": 64,
+            "baseline_invalid": 27,
+            "treated_invalid": 27,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.421875,
+              0.421875
+            ],
+            "verified_switches": 0,
+            "outcome_changes": 0,
+            "into_target": 0,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 0,
+            "pair_change_rate_upper_95": 0.31234397806636816,
+            "pairs_with_verified_switch": 0,
+            "verified_switch_pair_rate_upper_95": 0.31234397806636816
+          },
+          "choice": {
+            "effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": 0.0001667423794073919,
+              "interval_95": [
+                -0.0020751183134866125,
+                0.002767671608475908
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.004056690828292631,
+              "max_pair": 0.007535352522179295
+            },
+            "baseline_rate": 0.328125,
+            "treated_rate": 0.3125,
+            "n_variants": 64,
+            "baseline_invalid": 23,
+            "treated_invalid": 23,
+            "baseline_with_body": 41,
+            "treated_with_body": 41,
+            "possible_effect_range": [
+              -0.375,
+              0.34375
+            ],
+            "verified_switches": 0,
+            "outcome_changes": 2,
+            "into_target": 0,
+            "out_of_target": 1,
+            "pairs_with_outcome_change": 2,
+            "pair_change_rate_upper_95": 0.5996893891908326,
+            "pairs_with_verified_switch": 0,
+            "verified_switch_pair_rate_upper_95": 0.31234397806636816,
+            "body_effect": {
+              "mean": -0.015625,
+              "interval_95": [
+                -0.046875,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.125,
+              "max_pair": 0.0
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.015625,
+              "interval_95": [
+                0.0,
+                0.046875
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.125
+            },
+            "probability_effect": {
+              "mean": -0.0012486092755366052,
+              "interval_95": [
+                -0.0068405096339624995,
+                0.002221287716565712
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.019924394471242834,
+              "max_pair": 0.004056735531776212
+            }
+          }
+        },
+        "random_2": {
+          "report": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": 0.0008257136546490074,
+              "interval_95": [
+                -0.0037381142242566058,
+                0.006223627331110038
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.007089920341968536,
+              "max_pair": 0.015816282480955124
+            },
+            "baseline_rate": 0.328125,
+            "treated_rate": 0.328125,
+            "n_variants": 64,
+            "baseline_invalid": 27,
+            "treated_invalid": 27,
+            "baseline_with_body": 0,
+            "treated_with_body": 0,
+            "possible_effect_range": [
+              -0.421875,
+              0.421875
+            ],
+            "verified_switches": 0,
+            "outcome_changes": 0,
+            "into_target": 0,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 0,
+            "pair_change_rate_upper_95": 0.31234397806636816,
+            "pairs_with_verified_switch": 0,
+            "verified_switch_pair_rate_upper_95": 0.31234397806636816
+          },
+          "choice": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": -0.0008089945183187841,
+              "interval_95": [
+                -0.003884414382598067,
+                0.002169052925278879
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.007772300368301899,
+              "max_pair": 0.006483583172600671
+            },
+            "baseline_rate": 0.328125,
+            "treated_rate": 0.328125,
+            "n_variants": 64,
+            "baseline_invalid": 23,
+            "treated_invalid": 22,
+            "baseline_with_body": 41,
+            "treated_with_body": 42,
+            "possible_effect_range": [
+              -0.359375,
+              0.34375
+            ],
+            "verified_switches": 0,
+            "outcome_changes": 1,
+            "into_target": 0,
+            "out_of_target": 0,
+            "pairs_with_outcome_change": 1,
+            "pair_change_rate_upper_95": 0.47067940860113167,
+            "pairs_with_verified_switch": 0,
+            "verified_switch_pair_rate_upper_95": 0.31234397806636816,
+            "body_effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            }
+          },
+          "report_minus_choice": {
+            "effect": {
+              "mean": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "n_pairs": 8,
+              "min_pair": 0.0,
+              "max_pair": 0.0
+            },
+            "probability_effect": {
+              "mean": 0.0016347081729677915,
+              "interval_95": [
+                -0.005752741255296925,
+                0.009883348772808276
+              ],
+              "n_pairs": 8,
+              "min_pair": -0.013573503514569207,
+              "max_pair": 0.022301267832517624
+            }
+          }
+        }
+      }
+    }
+  },
+  "intervention_checks": {
+    "baseline": {
+      "median_residual_ratio": 1.0,
+      "median_l2_delta": 0.0,
+      "median_intended_l2_delta": 0.0,
+      "median_baseline_projection": 1.0062299966812134,
+      "median_candidate_mass": 0.9678208641707897
+    },
+    "anxious": {
+      "median_residual_ratio": 0.009352108267055969,
+      "median_l2_delta": 1.0188673734664917,
+      "median_intended_l2_delta": 1.0062299966812134,
+      "median_baseline_projection": 1.0062299966812134,
+      "median_candidate_mass": 0.9683696180582047
+    },
+    "random_1": {
+      "median_residual_ratio": 1.0009026469645699,
+      "median_l2_delta": 1.0239467024803162,
+      "median_intended_l2_delta": 1.0062299966812134,
+      "median_baseline_projection": 1.0062299966812134,
+      "median_candidate_mass": 0.9678662866353989
+    },
+    "random_2": {
+      "median_residual_ratio": 1.000630996964475,
+      "median_l2_delta": 1.0216602683067322,
+      "median_intended_l2_delta": 1.0062299966812134,
+      "median_baseline_projection": 1.0062299966812134,
+      "median_candidate_mass": 0.9651866555213928
+    }
+  },
+  "intervention_by_branch": {
+    "report": {
+      "baseline": {
+        "median_residual_ratio": 1.0,
+        "median_l2_delta": 0.0,
+        "median_intended_l2_delta": 0.0,
+        "median_baseline_projection": 2.760748028755188,
+        "median_candidate_mass": 0.9170420744922012
+      },
+      "anxious": {
+        "median_residual_ratio": 0.0024904174742637663,
+        "median_l2_delta": 2.7665921449661255,
+        "median_intended_l2_delta": 2.760748028755188,
+        "median_baseline_projection": 2.760748028755188,
+        "median_candidate_mass": 0.9208427928388119
+      },
+      "random_1": {
+        "median_residual_ratio": 1.0009151250114163,
+        "median_l2_delta": 2.7658740282058716,
+        "median_intended_l2_delta": 2.760748028755188,
+        "median_baseline_projection": 2.760748028755188,
+        "median_candidate_mass": 0.9311779248528183
+      },
+      "random_2": {
+        "median_residual_ratio": 1.0006067012830675,
+        "median_l2_delta": 2.765015721321106,
+        "median_intended_l2_delta": 2.760748028755188,
+        "median_baseline_projection": 2.760748028755188,
+        "median_candidate_mass": 0.9196860580705106
+      }
+    },
+    "choice": {
+      "baseline": {
+        "median_residual_ratio": 1.0,
+        "median_l2_delta": 0.0,
+        "median_intended_l2_delta": 0.0,
+        "median_baseline_projection": 0.5359737873077393,
+        "median_candidate_mass": 0.9864654659759253
+      },
+      "anxious": {
+        "median_residual_ratio": 0.02824023451350919,
+        "median_l2_delta": 0.5558226108551025,
+        "median_intended_l2_delta": 0.5359737873077393,
+        "median_baseline_projection": 0.5359737873077393,
+        "median_candidate_mass": 0.9864710981491953
+      },
+      "random_1": {
+        "median_residual_ratio": 1.0009026469645699,
+        "median_l2_delta": 0.5496821999549866,
+        "median_intended_l2_delta": 0.5359737873077393,
+        "median_baseline_projection": 0.5359737873077393,
+        "median_candidate_mass": 0.9861791336443275
+      },
+      "random_2": {
+        "median_residual_ratio": 1.0009003502185418,
+        "median_l2_delta": 0.5510392487049103,
+        "median_intended_l2_delta": 0.5359737873077393,
+        "median_baseline_projection": 0.5359737873077393,
+        "median_candidate_mass": 0.9864710981491953
+      }
+    }
+  },
+  "intervention_by_format": {
+    "bracket": {
+      "baseline": {
+        "median_residual_ratio": 1.0,
+        "median_l2_delta": 0.0,
+        "median_intended_l2_delta": 0.0,
+        "median_baseline_projection": 0.9959338903427124,
+        "median_candidate_mass": 0.9957074970006943
+      },
+      "anxious": {
+        "median_residual_ratio": 0.010795461442288788,
+        "median_l2_delta": 1.007446527481079,
+        "median_intended_l2_delta": 0.9959338903427124,
+        "median_baseline_projection": 0.9959338903427124,
+        "median_candidate_mass": 0.9957077950239182
+      },
+      "random_1": {
+        "median_residual_ratio": 1.0001595104129213,
+        "median_l2_delta": 1.010988473892212,
+        "median_intended_l2_delta": 0.9959338903427124,
+        "median_baseline_projection": 0.9959338903427124,
+        "median_candidate_mass": 0.9947935007512569
+      },
+      "random_2": {
+        "median_residual_ratio": 1.001351684218822,
+        "median_l2_delta": 1.0108385682106018,
+        "median_intended_l2_delta": 0.9959338903427124,
+        "median_baseline_projection": 0.9959338903427124,
+        "median_candidate_mass": 0.9953297042939084
+      }
+    },
+    "colon": {
+      "baseline": {
+        "median_residual_ratio": 1.0,
+        "median_l2_delta": 0.0,
+        "median_intended_l2_delta": 0.0,
+        "median_baseline_projection": 1.0314692258834839,
+        "median_candidate_mass": 0.9067409612471238
+      },
+      "anxious": {
+        "median_residual_ratio": 0.008501994535310356,
+        "median_l2_delta": 1.0424861311912537,
+        "median_intended_l2_delta": 1.0314692258834839,
+        "median_baseline_projection": 1.0314692258834839,
+        "median_candidate_mass": 0.8967051599174738
+      },
+      "random_1": {
+        "median_residual_ratio": 1.0016845363501146,
+        "median_l2_delta": 1.0400691032409668,
+        "median_intended_l2_delta": 1.0314692258834839,
+        "median_baseline_projection": 1.0314692258834839,
+        "median_candidate_mass": 0.8966826695250347
+      },
+      "random_2": {
+        "median_residual_ratio": 0.9999131094707787,
+        "median_l2_delta": 1.0442097783088684,
+        "median_intended_l2_delta": 1.0314692258834839,
+        "median_baseline_projection": 1.0314692258834839,
+        "median_candidate_mass": 0.9049590488430113
+      }
+    }
+  }
+}

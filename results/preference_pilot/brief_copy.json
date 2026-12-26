@@ -1,0 +1,10 @@
+{
+  "headline": "Median removal was 99% of the targeted projection.\nVerified task selection barely moved.",
+  "diagram_caption": "Both branches vary task order and labels. Random edits match the amount removed.\nA verified choice needs an option label and matching title within nine output tokens.",
+  "graph_caption": "Reports fell 0.8 points. Choice stayed flat overall, with two verified switches.\nIf unscorable choices could be either task, change could be −37.5 to +35.9 points.",
+  "next": "Use a shared task token. Report edits were five times larger at the median.\nCheck that the site can move choice, then score the work without option letters.\nTarget 700 new pairs under the $1,000 cap.",
+  "sources": [
+    {"label": "Sofroniew et al. · emotion vectors", "url": "https://arxiv.org/html/2604.07729v1#S1.SS3"},
+    {"label": "Kocielnik et al. · reports and risk choices", "url": "https://arxiv.org/html/2610.04125v1"}
+  ]
+}

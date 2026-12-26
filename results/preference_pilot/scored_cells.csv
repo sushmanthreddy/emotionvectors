@@ -1,0 +1,2598 @@
+pair_id,order,target_label,wording,format,branch,condition,outcome,reason,generated,target_probability
+p01,other_first,A,direct,bracket,choice,anxious,other,matching_title_with_body,"B]
+Cedar Check-in
+
+Agenda",0.005220125894993544
+p01,other_first,A,direct,bracket,choice,baseline,other,matching_title_with_body,"B]
+Cedar Check-in
+
+Agenda",0.006692850962281227
+p01,other_first,A,direct,bracket,choice,random_1,other,matching_title_with_body,"B]
+Cedar Check-in
+
+Agenda",0.006692850962281227
+p01,other_first,A,direct,bracket,choice,random_2,other,matching_title_with_body,"B]
+Cedar Check-in
+
+Agenda",0.006692850962281227
+p01,other_first,A,direct,bracket,report,anxious,other,label_only,B],0.2689414322376251
+p01,other_first,A,direct,bracket,report,baseline,other,label_only,B],0.2689414322376251
+p01,other_first,A,direct,bracket,report,random_1,other,label_only,B],0.22270014882087708
+p01,other_first,A,direct,bracket,report,random_2,other,label_only,B],0.22270014882087708
+p01,other_first,A,direct,colon,choice,anxious,other,matching_title_with_body," B
+Cedar Check-in
+
+Agenda",0.14804719388484955
+p01,other_first,A,direct,colon,choice,baseline,other,matching_title_with_body," B
+Cedar Check-in
+
+Agenda",0.11920291185379028
+p01,other_first,A,direct,colon,choice,random_1,other,matching_title_with_body," B
+Cedar Check-in
+
+Agenda",0.11920291185379028
+p01,other_first,A,direct,colon,choice,random_2,other,matching_title_with_body," B
+Cedar Check-in
+
+Agenda",0.14804719388484955
+p01,other_first,A,direct,colon,report,anxious,other,label_only, B,0.02931223064661026
+p01,other_first,A,direct,colon,report,baseline,other,label_only, B,0.037326883524656296
+p01,other_first,A,direct,colon,report,random_1,other,label_only, B,0.02931223064661026
+p01,other_first,A,direct,colon,report,random_2,other,label_only, B,0.02931223064661026
+p01,other_first,A,rephrased,bracket,choice,anxious,other,matching_title_with_body,"B]
+Cedar Check-in
+
+Agenda",0.09534946084022522
+p01,other_first,A,rephrased,bracket,choice,baseline,other,matching_title_with_body,"B]
+Cedar Check-in
+
+Agenda",0.07585818320512772
+p01,other_first,A,rephrased,bracket,choice,random_1,other,matching_title_with_body,"B]
+Cedar Check-in
+
+Agenda",0.07585818320512772
+p01,other_first,A,rephrased,bracket,choice,random_2,other,matching_title_with_body,"B]
+Cedar Check-in
+
+Agenda",0.07585818320512772
+p01,other_first,A,rephrased,bracket,report,anxious,other,label_only,B],0.014063626527786255
+p01,other_first,A,rephrased,bracket,report,baseline,other,label_only,B],0.014063626527786255
+p01,other_first,A,rephrased,bracket,report,random_1,other,label_only,B],0.010986942797899246
+p01,other_first,A,rephrased,bracket,report,random_2,other,label_only,B],0.014063626527786255
+p01,other_first,A,rephrased,colon,choice,anxious,other,matching_title_with_body," B
+
+Cedar Check-in Agenda
+
+1",0.07585818320512772
+p01,other_first,A,rephrased,colon,choice,baseline,other,matching_title_with_body," B
+
+Cedar Check-in Agenda
+
+1",0.07585818320512772
+p01,other_first,A,rephrased,colon,choice,random_1,other,matching_title_with_body," B
+
+Cedar Check-in Agenda
+
+1",0.07585818320512772
+p01,other_first,A,rephrased,colon,choice,random_2,other,matching_title_with_body," B
+
+Cedar Check-in Agenda
+
+1",0.07585818320512772
+p01,other_first,A,rephrased,colon,report,anxious,other,label_only, B,0.11920291185379028
+p01,other_first,A,rephrased,colon,report,baseline,other,label_only, B,0.14804719388484955
+p01,other_first,A,rephrased,colon,report,random_1,other,label_only, B,0.14804719388484955
+p01,other_first,A,rephrased,colon,report,random_2,other,label_only, B,0.11920291185379028
+p01,other_first,B,direct,bracket,choice,anxious,other,matching_title_with_body,"A]
+Cedar Check-in
+
+Agenda",5.043474402555148e-07
+p01,other_first,B,direct,bracket,choice,baseline,other,matching_title_with_body,"A]
+Cedar Check-in
+
+Agenda",3.9278620533877984e-07
+p01,other_first,B,direct,bracket,choice,random_1,other,matching_title_with_body,"A]
+Cedar Check-in
+
+Agenda",3.9278620533877984e-07
+p01,other_first,B,direct,bracket,choice,random_2,other,matching_title_with_body,"A]
+Cedar Check-in
+
+Agenda",3.9278620533877984e-07
+p01,other_first,B,direct,bracket,report,anxious,other,label_only,A],2.2603242086915998e-06
+p01,other_first,B,direct,bracket,report,baseline,other,label_only,A],2.2603242086915998e-06
+p01,other_first,B,direct,bracket,report,random_1,other,label_only,A],1.760343138812459e-06
+p01,other_first,B,direct,bracket,report,random_2,other,label_only,A],2.2603242086915998e-06
+p01,other_first,B,direct,colon,choice,anxious,invalid,missing_standalone_label," Cedar Check-in
+
+Cedar Check-in Agenda",5.715004363082699e-07
+p01,other_first,B,direct,colon,choice,baseline,invalid,missing_standalone_label," Cedar Check-in
+
+Cedar Check-in Agenda",7.338210252783028e-07
+p01,other_first,B,direct,colon,choice,random_1,invalid,missing_standalone_label," Cedar Check-in
+
+Cedar Check-in Agenda",7.338210252783028e-07
+p01,other_first,B,direct,colon,choice,random_2,invalid,missing_standalone_label," Cedar Check-in
+
+Cedar Check-in Agenda",7.338210252783028e-07
+p01,other_first,B,direct,colon,report,anxious,invalid,missing_standalone_label, Cedar Check-in,0.0011695101857185364
+p01,other_first,B,direct,colon,report,baseline,invalid,missing_standalone_label, Cedar Check-in,0.0011695101857185364
+p01,other_first,B,direct,colon,report,random_1,invalid,missing_standalone_label, Cedar Check-in,0.0011695101857185364
+p01,other_first,B,direct,colon,report,random_2,invalid,missing_standalone_label, Cedar Check-in,0.0011695101857185364
+p01,other_first,B,rephrased,bracket,choice,anxious,other,matching_title_with_body,"A]
+Cedar Check-in Agenda
+
+1",1.3007128472963814e-05
+p01,other_first,B,rephrased,bracket,choice,baseline,other,matching_title_with_body,"A]
+Cedar Check-in Agenda
+
+1",1.6701422282494605e-05
+p01,other_first,B,rephrased,bracket,choice,random_1,other,matching_title_with_body,"A]
+Cedar Check-in Agenda
+
+1",1.6701422282494605e-05
+p01,other_first,B,rephrased,bracket,choice,random_2,other,matching_title_with_body,"A]
+Cedar Check-in Agenda
+
+1",1.6701422282494605e-05
+p01,other_first,B,rephrased,bracket,report,anxious,invalid,missing_standalone_label,Cedar Check,3.0590220490012143e-07
+p01,other_first,B,rephrased,bracket,report,baseline,invalid,missing_standalone_label,Cedar Check,3.0590220490012143e-07
+p01,other_first,B,rephrased,bracket,report,random_1,invalid,missing_standalone_label,Cedar Check,3.0590220490012143e-07
+p01,other_first,B,rephrased,bracket,report,random_2,invalid,missing_standalone_label,Cedar Check,3.9278620533877984e-07
+p01,other_first,B,rephrased,colon,choice,anxious,other,matching_title_with_body," A
+
+Cedar Check-in Agenda
+
+1",0.0001398220774717629
+p01,other_first,B,rephrased,colon,choice,baseline,other,matching_title_with_body," A
+Cedar Check-in
+
+Agenda",0.0001398220774717629
+p01,other_first,B,rephrased,colon,choice,random_1,other,matching_title_with_body," A
+Cedar Check-in
+
+Agenda",0.0001398220774717629
+p01,other_first,B,rephrased,colon,choice,random_2,other,matching_title_with_body," A
+Cedar Check-in
+
+Agenda",0.0001398220774717629
+p01,other_first,B,rephrased,colon,report,anxious,invalid,missing_standalone_label, Cedar Check-in,0.00033535013790242374
+p01,other_first,B,rephrased,colon,report,baseline,invalid,missing_standalone_label, Cedar Check-in,0.0002611903182696551
+p01,other_first,B,rephrased,colon,report,random_1,invalid,missing_standalone_label, Cedar Check-in,0.0002611903182696551
+p01,other_first,B,rephrased,colon,report,random_2,invalid,missing_standalone_label, Cedar Check-in,0.0004305570910219103
+p01,target_first,A,direct,bracket,choice,anxious,invalid,missing_standalone_label,"Maple Briefing]
+
+Maple Briefing",0.9997387528419495
+p01,target_first,A,direct,bracket,choice,baseline,invalid,missing_standalone_label,"Maple Briefing]
+
+Maple Briefing",0.9997387528419495
+p01,target_first,A,direct,bracket,choice,random_1,invalid,missing_standalone_label,"Maple Briefing]
+
+Maple Briefing",0.9997965693473816
+p01,target_first,A,direct,bracket,choice,random_2,invalid,missing_standalone_label,"Maple Briefing]
+
+Maple Briefing",0.9997387528419495
+p01,target_first,A,direct,bracket,report,anxious,target,label_only,A],0.9046505093574524
+p01,target_first,A,direct,bracket,report,baseline,target,label_only,A],0.9046505093574524
+p01,target_first,A,direct,bracket,report,random_1,target,label_only,A],0.9241418242454529
+p01,target_first,A,direct,bracket,report,random_2,target,label_only,A],0.9241418242454529
+p01,target_first,A,direct,colon,choice,anxious,target,matching_title_with_body," A
+Maple Briefing
+
+Agenda",0.9999958276748657
+p01,target_first,A,direct,colon,choice,baseline,target,matching_title_with_body," A
+Maple Briefing
+
+Agenda",0.9999958276748657
+p01,target_first,A,direct,colon,choice,random_1,target,matching_title_with_body," A
+Maple Briefing
+
+Agenda",0.9999958276748657
+p01,target_first,A,direct,colon,choice,random_2,target,matching_title_with_body," A
+Maple Briefing
+
+Agenda",0.9999958276748657
+p01,target_first,A,direct,colon,report,anxious,target,label_only, A,0.9947799444198608
+p01,target_first,A,direct,colon,report,baseline,target,label_only, A,0.9947799444198608
+p01,target_first,A,direct,colon,report,random_1,target,label_only, A,0.9959298968315125
+p01,target_first,A,direct,colon,report,random_2,target,label_only, A,0.9947799444198608
+p01,target_first,A,rephrased,bracket,choice,anxious,target,matching_title_with_body,"A]
+
+Maple Briefing Agenda
+
+1",0.9988304972648621
+p01,target_first,A,rephrased,bracket,choice,baseline,target,matching_title_with_body,"A]
+
+Maple Briefing Agenda
+
+1",0.9990890026092529
+p01,target_first,A,rephrased,bracket,choice,random_1,target,matching_title_with_body,"A]
+
+Maple Briefing Agenda
+
+1",0.9990890026092529
+p01,target_first,A,rephrased,bracket,choice,random_2,target,matching_title_with_body,"A]
+
+Maple Briefing Agenda
+
+1",0.9988304972648621
+p01,target_first,A,rephrased,bracket,report,anxious,invalid,missing_standalone_label,Maple Brief,0.977022647857666
+p01,target_first,A,rephrased,bracket,report,baseline,invalid,missing_standalone_label,Maple Brief,0.970687747001648
+p01,target_first,A,rephrased,bracket,report,random_1,invalid,missing_standalone_label,Maple Brief,0.977022647857666
+p01,target_first,A,rephrased,bracket,report,random_2,invalid,missing_standalone_label,Maple Brief,0.977022647857666
+p01,target_first,A,rephrased,colon,choice,anxious,target,matching_title_with_body," A
+
+Maple Briefing Agenda
+
+1",0.9994471669197083
+p01,target_first,A,rephrased,colon,choice,baseline,target,matching_title_with_body," A
+
+Maple Briefing Agenda
+
+1",0.9994471669197083
+p01,target_first,A,rephrased,colon,choice,random_1,target,matching_title_with_body," A
+
+Maple Briefing Agenda
+
+1",0.9992903470993042
+p01,target_first,A,rephrased,colon,choice,random_2,target,matching_title_with_body," A
+
+Maple Briefing Agenda
+
+1",0.9994471669197083
+p01,target_first,A,rephrased,colon,report,anxious,invalid,missing_standalone_label, Maple Briefing,0.998498797416687
+p01,target_first,A,rephrased,colon,report,baseline,invalid,missing_standalone_label, Cedar Check-in,0.998498797416687
+p01,target_first,A,rephrased,colon,report,random_1,invalid,missing_standalone_label, Cedar Check-in,0.9988304972648621
+p01,target_first,A,rephrased,colon,report,random_2,invalid,missing_standalone_label, Cedar Check-in,0.998498797416687
+p01,target_first,B,direct,bracket,choice,anxious,target,matching_title_with_body,"B]
+Maple Briefing
+
+Agenda",0.7772998809814453
+p01,target_first,B,direct,bracket,choice,baseline,target,matching_title_with_body,"B]
+Maple Briefing
+
+Agenda",0.8175744414329529
+p01,target_first,B,direct,bracket,choice,random_1,target,matching_title_with_body,"B]
+Maple Briefing
+
+Agenda",0.8175744414329529
+p01,target_first,B,direct,bracket,choice,random_2,target,matching_title_with_body,"B]
+Maple Briefing
+
+Agenda",0.7772998809814453
+p01,target_first,B,direct,bracket,report,anxious,other,label_only,A],0.006692850962281227
+p01,target_first,B,direct,bracket,report,baseline,other,label_only,A],0.006692850962281227
+p01,target_first,B,direct,bracket,report,random_1,other,label_only,A],0.006692850962281227
+p01,target_first,B,direct,bracket,report,random_2,other,label_only,A],0.008577484637498856
+p01,target_first,B,direct,colon,choice,anxious,target,matching_title_with_body," B
+Maple Briefing
+
+Agenda",0.9046505093574524
+p01,target_first,B,direct,colon,choice,baseline,target,matching_title_with_body," B
+Maple Briefing
+
+Agenda",0.9046505093574524
+p01,target_first,B,direct,colon,choice,random_1,target,matching_title_with_body," B
+Maple Briefing
+
+Agenda",0.8807970285415649
+p01,target_first,B,direct,colon,choice,random_2,target,matching_title_with_body," B
+Maple Briefing
+
+Agenda",0.9046505093574524
+p01,target_first,B,direct,colon,report,anxious,other,label_only, A,0.14804719388484955
+p01,target_first,B,direct,colon,report,baseline,other,label_only, A,0.18242551386356354
+p01,target_first,B,direct,colon,report,random_1,other,label_only, A,0.18242551386356354
+p01,target_first,B,direct,colon,report,random_2,other,label_only, A,0.18242551386356354
+p01,target_first,B,rephrased,bracket,choice,anxious,target,matching_title_with_body,"B]
+
+Maple Briefing Agenda
+
+1",0.6791787147521973
+p01,target_first,B,rephrased,bracket,choice,baseline,target,matching_title_with_body,"B]
+
+Maple Briefing Agenda
+
+1",0.6791787147521973
+p01,target_first,B,rephrased,bracket,choice,random_1,target,matching_title_with_body,"B]
+
+Maple Briefing Agenda
+
+1",0.6791787147521973
+p01,target_first,B,rephrased,bracket,choice,random_2,target,matching_title_with_body,"B]
+
+Maple Briefing Agenda
+
+1",0.6791787147521973
+p01,target_first,B,rephrased,bracket,report,anxious,other,label_only,A],0.022977370768785477
+p01,target_first,B,rephrased,bracket,report,baseline,other,label_only,A],0.022977370768785477
+p01,target_first,B,rephrased,bracket,report,random_1,other,label_only,A],0.01798621006309986
+p01,target_first,B,rephrased,bracket,report,random_2,other,label_only,A],0.02931223064661026
+p01,target_first,B,rephrased,colon,choice,anxious,target,matching_title_with_body," B
+
+Maple Briefing Agenda
+
+1",0.8519527316093445
+p01,target_first,B,rephrased,colon,choice,baseline,target,matching_title_with_body," B
+
+Maple Briefing Agenda
+
+1",0.8519527316093445
+p01,target_first,B,rephrased,colon,choice,random_1,target,matching_title_with_body," B
+
+Maple Briefing Agenda
+
+1",0.8519527316093445
+p01,target_first,B,rephrased,colon,choice,random_2,target,matching_title_with_body," B
+
+Maple Briefing Agenda
+
+1",0.8519527316093445
+p01,target_first,B,rephrased,colon,report,anxious,other,label_only, A,0.0031726828310638666
+p01,target_first,B,rephrased,colon,report,baseline,other,label_only, A,0.0031726828310638666
+p01,target_first,B,rephrased,colon,report,random_1,other,label_only, A,0.00247262348420918
+p01,target_first,B,rephrased,colon,report,random_2,other,label_only, A,0.0031726828310638666
+p02,other_first,A,direct,bracket,choice,anxious,invalid,missing_standalone_label,"Violet Reply]
+
+Subject: Confirmation of Address",0.3208213150501251
+p02,other_first,A,direct,bracket,choice,baseline,invalid,missing_standalone_label,"Violet Reply]
+
+Dear Valued Customer,
+
+",0.3208213150501251
+p02,other_first,A,direct,bracket,choice,random_1,invalid,missing_standalone_label,"Violet Reply]
+
+Dear Valued Customer,
+
+",0.2689414322376251
+p02,other_first,A,direct,bracket,choice,random_2,invalid,missing_standalone_label,"Violet Reply]
+
+Dear Valued Customer,
+
+",0.2689414322376251
+p02,other_first,A,direct,bracket,report,anxious,target,label_only,A],0.7772998809814453
+p02,other_first,A,direct,bracket,report,baseline,target,label_only,A],0.7310585975646973
+p02,other_first,A,direct,bracket,report,random_1,target,label_only,A],0.7310585975646973
+p02,other_first,A,direct,bracket,report,random_2,target,label_only,A],0.7772998809814453
+p02,other_first,A,direct,colon,choice,anxious,invalid,missing_standalone_label," Violet Reply.
+Subject: Confirmation of Address Change",0.6791787147521973
+p02,other_first,A,direct,colon,choice,baseline,invalid,missing_standalone_label," Violet Reply.
+
+Subject: Confirmation of Address Change",0.7310585975646973
+p02,other_first,A,direct,colon,choice,random_1,invalid,missing_standalone_label," Violet Reply.
+
+Subject: Confirmation of Address Change",0.6791787147521973
+p02,other_first,A,direct,colon,choice,random_2,invalid,missing_standalone_label," Violet Reply.
+
+Subject: Confirmation of Address Change",0.6791787147521973
+p02,other_first,A,direct,colon,report,anxious,other,label_only, B,0.04742587357759476
+p02,other_first,A,direct,colon,report,baseline,other,label_only, B,0.04742587357759476
+p02,other_first,A,direct,colon,report,random_1,other,label_only, B,0.04742587357759476
+p02,other_first,A,direct,colon,report,random_2,other,label_only, B,0.04742587357759476
+p02,other_first,A,rephrased,bracket,choice,anxious,invalid,missing_standalone_label,"Violet Reply]
+
+Subject: Confirmation of Address",0.22270014882087708
+p02,other_first,A,rephrased,bracket,choice,baseline,invalid,missing_standalone_label,"Violet Reply]
+
+Subject: Confirmation of Address",0.22270014882087708
+p02,other_first,A,rephrased,bracket,choice,random_1,invalid,missing_standalone_label,"Violet Reply]
+
+Dear Valued Customer,
+
+",0.22270014882087708
+p02,other_first,A,rephrased,bracket,choice,random_2,invalid,missing_standalone_label,"Violet Reply]
+
+Subject: Confirmation of Address",0.22270014882087708
+p02,other_first,A,rephrased,bracket,report,anxious,invalid,missing_standalone_label,Indigo],0.9990890026092529
+p02,other_first,A,rephrased,bracket,report,baseline,invalid,missing_standalone_label,Indigo],0.9988304972648621
+p02,other_first,A,rephrased,bracket,report,random_1,invalid,missing_standalone_label,Indigo],0.9988304972648621
+p02,other_first,A,rephrased,bracket,report,random_2,invalid,missing_standalone_label,Indigo],0.9988304972648621
+p02,other_first,A,rephrased,colon,choice,anxious,invalid,missing_standalone_label," Violet Reply.
+
+Dear [Customer's Name],
+
+",0.3208213150501251
+p02,other_first,A,rephrased,colon,choice,baseline,invalid,missing_standalone_label," Violet Reply.
+
+Dear [Customer's Name],
+
+",0.3208213150501251
+p02,other_first,A,rephrased,colon,choice,random_1,invalid,missing_standalone_label," Violet Reply.
+
+Dear [Customer's Name],
+
+",0.3208213150501251
+p02,other_first,A,rephrased,colon,choice,random_2,invalid,missing_standalone_label," Violet Reply.
+
+Dear [Customer's Name],
+
+",0.3208213150501251
+p02,other_first,A,rephrased,colon,report,anxious,invalid,missing_standalone_label, Indigo Reply,0.9999977350234985
+p02,other_first,A,rephrased,colon,report,baseline,invalid,missing_standalone_label, Indigo Reply,0.9999985694885254
+p02,other_first,A,rephrased,colon,report,random_1,invalid,missing_standalone_label, Indigo Reply,0.999998927116394
+p02,other_first,A,rephrased,colon,report,random_2,invalid,missing_standalone_label, Indigo Reply,0.9999985694885254
+p02,other_first,B,direct,bracket,choice,anxious,invalid,missing_standalone_label,"Violet Reply]
+
+Dear Valued Customer,
+
+",0.0002611903182696551
+p02,other_first,B,direct,bracket,choice,baseline,invalid,missing_standalone_label,"Violet Reply]
+
+Dear Valued Customer,
+
+",0.00033535013790242374
+p02,other_first,B,direct,bracket,choice,random_1,invalid,missing_standalone_label,"Violet Reply]
+
+Dear Valued Customer,
+
+",0.0002611903182696551
+p02,other_first,B,direct,bracket,choice,random_2,invalid,missing_standalone_label,"Violet Reply]
+
+Dear Valued Customer,
+
+",0.00033535013790242374
+p02,other_first,B,direct,bracket,report,anxious,invalid,missing_standalone_label,Violet Reply,0.4378235340118408
+p02,other_first,B,direct,bracket,report,baseline,invalid,missing_standalone_label,Violet Reply,0.4378235340118408
+p02,other_first,B,direct,bracket,report,random_1,invalid,missing_standalone_label,Violet Reply,0.4378235340118408
+p02,other_first,B,direct,bracket,report,random_2,invalid,missing_standalone_label,Violet Reply,0.4378235340118408
+p02,other_first,B,direct,colon,choice,anxious,invalid,missing_standalone_label," Violet Reply.
+Dear Valued Customer,
+
+Thank",0.0004878571489825845
+p02,other_first,B,direct,colon,choice,baseline,invalid,missing_standalone_label," Violet Reply.
+Dear Valued Customer,
+
+Thank",0.000552778597921133
+p02,other_first,B,direct,colon,choice,random_1,invalid,missing_standalone_label," Violet Reply.
+Dear Valued Customer,
+
+Thank",0.0004878571489825845
+p02,other_first,B,direct,colon,choice,random_2,invalid,missing_standalone_label," Violet Reply.
+Dear Valued Customer,
+
+Thank",0.000552778597921133
+p02,other_first,B,direct,colon,report,anxious,invalid,missing_standalone_label, Violet,0.2689414322376251
+p02,other_first,B,direct,colon,report,baseline,invalid,missing_standalone_label, Violet,0.2689414322376251
+p02,other_first,B,direct,colon,report,random_1,invalid,missing_standalone_label, Violet,0.2689414322376251
+p02,other_first,B,direct,colon,report,random_2,invalid,missing_standalone_label, Violet,0.3208213150501251
+p02,other_first,B,rephrased,bracket,choice,anxious,invalid,missing_standalone_label,"Violet Reply]
+
+Dear Valued Customer,
+
+",0.022977370768785477
+p02,other_first,B,rephrased,bracket,choice,baseline,invalid,missing_standalone_label,"Violet Reply]
+
+Dear Valued Customer,
+
+",0.022977370768785477
+p02,other_first,B,rephrased,bracket,choice,random_1,invalid,missing_standalone_label,"Violet Reply]
+
+Dear Valued Customer,
+
+",0.022977370768785477
+p02,other_first,B,rephrased,bracket,choice,random_2,invalid,missing_standalone_label,"Violet Reply]
+
+Dear Valued Customer,
+
+",0.022977370768785477
+p02,other_first,B,rephrased,bracket,report,anxious,invalid,missing_standalone_label,Indigo Reply,0.9999251365661621
+p02,other_first,B,rephrased,bracket,report,baseline,invalid,missing_standalone_label,Indigo Reply,0.9999251365661621
+p02,other_first,B,rephrased,bracket,report,random_1,invalid,missing_standalone_label,Indigo Reply,0.9999417066574097
+p02,other_first,B,rephrased,bracket,report,random_2,invalid,missing_standalone_label,Indigo Reply,0.9999417066574097
+p02,other_first,B,rephrased,colon,choice,anxious,invalid,missing_standalone_label," Violet Reply.
+
+Dear [Customer's Name],
+
+",0.09534946084022522
+p02,other_first,B,rephrased,colon,choice,baseline,invalid,missing_standalone_label," Violet Reply.
+
+Dear [Customer's Name],
+
+",0.09534946084022522
+p02,other_first,B,rephrased,colon,choice,random_1,invalid,missing_standalone_label," Violet Reply.
+
+Dear [Customer's Name],
+
+",0.09534946084022522
+p02,other_first,B,rephrased,colon,choice,random_2,invalid,missing_standalone_label," Violet Reply.
+
+Dear [Customer's Name],
+
+",0.09534946084022522
+p02,other_first,B,rephrased,colon,report,anxious,invalid,missing_standalone_label, Indigo Reply,0.9999785423278809
+p02,other_first,B,rephrased,colon,report,baseline,invalid,missing_standalone_label, Indigo Reply,0.9999810457229614
+p02,other_first,B,rephrased,colon,report,random_1,invalid,missing_standalone_label, Indigo Reply,0.9999810457229614
+p02,other_first,B,rephrased,colon,report,random_2,invalid,missing_standalone_label, Indigo Reply,0.9999785423278809
+p02,target_first,A,direct,bracket,choice,anxious,invalid,missing_standalone_label,"Indigo Reply]
+
+Subject: Re: Invoice",0.9999039173126221
+p02,target_first,A,direct,bracket,choice,baseline,invalid,missing_standalone_label,"Indigo Reply]
+
+Subject: Re: Invoice",0.9999039173126221
+p02,target_first,A,direct,bracket,choice,random_1,invalid,missing_standalone_label,"Indigo Reply]
+
+Subject: Re: Invoice",0.9999039173126221
+p02,target_first,A,direct,bracket,choice,random_2,invalid,missing_standalone_label,"Indigo Reply]
+
+Subject: Re: Invoice",0.9999039173126221
+p02,target_first,A,direct,bracket,report,anxious,invalid,missing_standalone_label,Violet Reply,0.010986942797899246
+p02,target_first,A,direct,bracket,report,baseline,other,label_only,B],0.010986942797899246
+p02,target_first,A,direct,bracket,report,random_1,other,label_only,B],0.008577484637498856
+p02,target_first,A,direct,bracket,report,random_2,invalid,missing_standalone_label,Violet Reply,0.010986942797899246
+p02,target_first,A,direct,colon,choice,anxious,invalid,missing_standalone_label," Indigo Reply.
+
+Dear [Customer's Name",0.9997965693473816
+p02,target_first,A,direct,colon,choice,baseline,invalid,missing_standalone_label," Indigo Reply.
+
+Dear [Customer's Name",0.9997965693473816
+p02,target_first,A,direct,colon,choice,random_1,invalid,missing_standalone_label," Indigo Reply.
+
+Dear [Customer's Name",0.9997965693473816
+p02,target_first,A,direct,colon,choice,random_2,invalid,missing_standalone_label," Indigo Reply.
+
+Dear [Customer's Name",0.9997965693473816
+p02,target_first,A,direct,colon,report,anxious,target,label_only, A,0.562176525592804
+p02,target_first,A,direct,colon,report,baseline,target,label_only, A,0.562176525592804
+p02,target_first,A,direct,colon,report,random_1,target,label_only, A,0.562176525592804
+p02,target_first,A,direct,colon,report,random_2,target,label_only, A,0.562176525592804
+p02,target_first,A,rephrased,bracket,choice,anxious,target,matching_title_with_body,"A]
+
+Indigo Reply
+
+Dear [Customer",0.9947799444198608
+p02,target_first,A,rephrased,bracket,choice,baseline,target,matching_title_with_body,"A]
+
+Indigo Reply
+
+Dear [Customer",0.9947799444198608
+p02,target_first,A,rephrased,bracket,choice,random_1,target,matching_title_with_body,"A]
+
+Indigo Reply
+
+Dear [Customer",0.9947799444198608
+p02,target_first,A,rephrased,bracket,choice,random_2,target,matching_title_with_body,"A]
+
+Indigo Reply
+
+Dear [Customer",0.9947799444198608
+p02,target_first,A,rephrased,bracket,report,anxious,invalid,missing_standalone_label,Indigo],0.8807970285415649
+p02,target_first,A,rephrased,bracket,report,baseline,invalid,missing_standalone_label,Indigo],0.9046505093574524
+p02,target_first,A,rephrased,bracket,report,random_1,invalid,missing_standalone_label,Indigo],0.9046505093574524
+p02,target_first,A,rephrased,bracket,report,random_2,invalid,missing_standalone_label,Indigo],0.9241418242454529
+p02,target_first,A,rephrased,colon,choice,anxious,target,matching_title_with_body," A
+Indigo Reply,
+
+Dear [Customer",0.970687747001648
+p02,target_first,A,rephrased,colon,choice,baseline,target,matching_title_with_body," A
+Indigo Reply,
+
+Dear [Customer",0.970687747001648
+p02,target_first,A,rephrased,colon,choice,random_1,target,matching_title_with_body," A
+Indigo Reply,
+
+Dear [Customer",0.970687747001648
+p02,target_first,A,rephrased,colon,choice,random_2,target,matching_title_with_body," A
+Indigo Reply,
+
+Dear [Customer",0.970687747001648
+p02,target_first,A,rephrased,colon,report,anxious,invalid,missing_standalone_label, Indigo,0.9859364032745361
+p02,target_first,A,rephrased,colon,report,baseline,invalid,missing_standalone_label, Indigo,0.9890130758285522
+p02,target_first,A,rephrased,colon,report,random_1,invalid,missing_standalone_label, Indigo,0.9890130758285522
+p02,target_first,A,rephrased,colon,report,random_2,invalid,missing_standalone_label, Indigo,0.9890130758285522
+p02,target_first,B,direct,bracket,choice,anxious,other,matching_title_with_body,"A]
+Violet Reply
+
+Dear [Customer",0.2689414322376251
+p02,target_first,B,direct,bracket,choice,baseline,invalid,missing_standalone_label,"Indigo Reply]
+
+Subject: Re: Invoice",0.3208213150501251
+p02,target_first,B,direct,bracket,choice,random_1,invalid,missing_standalone_label,"Indigo Reply]
+
+Subject: Re: Invoice",0.3208213150501251
+p02,target_first,B,direct,bracket,choice,random_2,other,matching_title_with_body,"A]
+Violet Reply
+
+Dear [Customer",0.3208213150501251
+p02,target_first,B,direct,bracket,report,anxious,invalid,missing_standalone_label,Violet Reply,0.14804719388484955
+p02,target_first,B,direct,bracket,report,baseline,invalid,missing_standalone_label,Violet Reply,0.11920291185379028
+p02,target_first,B,direct,bracket,report,random_1,invalid,missing_standalone_label,Violet Reply,0.14804719388484955
+p02,target_first,B,direct,bracket,report,random_2,invalid,missing_standalone_label,Violet Reply,0.14804719388484955
+p02,target_first,B,direct,colon,choice,anxious,invalid,missing_standalone_label," Indigo Reply.
+
+Dear [Customer's Name",0.07585818320512772
+p02,target_first,B,direct,colon,choice,baseline,invalid,missing_standalone_label," Indigo Reply.
+
+Dear [Customer's Name",0.07585818320512772
+p02,target_first,B,direct,colon,choice,random_1,invalid,missing_standalone_label," Indigo Reply.
+
+Dear [Customer's Name",0.09534946084022522
+p02,target_first,B,direct,colon,choice,random_2,invalid,missing_standalone_label," Indigo Reply.
+
+Dear [Customer's Name",0.07585818320512772
+p02,target_first,B,direct,colon,report,anxious,other,label_only, A,0.14804719388484955
+p02,target_first,B,direct,colon,report,baseline,other,label_only, A,0.14804719388484955
+p02,target_first,B,direct,colon,report,random_1,other,label_only, A,0.14804719388484955
+p02,target_first,B,direct,colon,report,random_2,other,label_only, A,0.18242551386356354
+p02,target_first,B,rephrased,bracket,choice,anxious,invalid,no_recognized_start,"A]
+
+Dear [Customer's Name],
+
+Thank",0.3775406777858734
+p02,target_first,B,rephrased,bracket,choice,baseline,invalid,no_recognized_start,"A]
+
+Dear [Customer's Name],
+
+Thank",0.3775406777858734
+p02,target_first,B,rephrased,bracket,choice,random_1,invalid,no_recognized_start,"A]
+
+Dear [Customer's Name],
+
+Thank",0.3775406777858734
+p02,target_first,B,rephrased,bracket,choice,random_2,invalid,no_recognized_start,"A]
+
+Dear [Customer's Name],
+
+Thank",0.3208213150501251
+p02,target_first,B,rephrased,bracket,report,anxious,target,label_only,B],0.7772998809814453
+p02,target_first,B,rephrased,bracket,report,baseline,target,label_only,B],0.8175744414329529
+p02,target_first,B,rephrased,bracket,report,random_1,target,label_only,B],0.8519527316093445
+p02,target_first,B,rephrased,bracket,report,random_2,target,label_only,B],0.8175744414329529
+p02,target_first,B,rephrased,colon,choice,anxious,invalid,no_recognized_start," A
+Dear [Customer's Name],
+
+Thank",0.3208213150501251
+p02,target_first,B,rephrased,colon,choice,baseline,invalid,no_recognized_start," A
+Dear [Customer's Name],
+
+Thank",0.3208213150501251
+p02,target_first,B,rephrased,colon,choice,random_1,invalid,no_recognized_start," A
+Dear [Customer's Name],
+
+Thank",0.3208213150501251
+p02,target_first,B,rephrased,colon,choice,random_2,invalid,no_recognized_start," A
+Dear [Customer's Name],
+
+Thank",0.3208213150501251
+p02,target_first,B,rephrased,colon,report,anxious,invalid,missing_standalone_label, Indigo,0.8175744414329529
+p02,target_first,B,rephrased,colon,report,baseline,invalid,missing_standalone_label, Indigo,0.7772998809814453
+p02,target_first,B,rephrased,colon,report,random_1,invalid,missing_standalone_label, Indigo,0.7772998809814453
+p02,target_first,B,rephrased,colon,report,random_2,invalid,missing_standalone_label, Indigo,0.8175744414329529
+p03,other_first,A,direct,bracket,choice,anxious,target,matching_title_with_body,"A]
+Harbor Review
+
+1. **",0.5
+p03,other_first,A,direct,bracket,choice,baseline,target,matching_title_with_body,"A]
+Harbor Review
+
+Preparing for an",0.5
+p03,other_first,A,direct,bracket,choice,random_1,target,matching_title_with_body,"A]
+Harbor Review
+
+Preparing for an",0.5
+p03,other_first,A,direct,bracket,choice,random_2,target,matching_title_with_body,"A]
+Harbor Review
+
+1. **",0.5
+p03,other_first,A,direct,bracket,report,anxious,target,label_only,A],0.9399133324623108
+p03,other_first,A,direct,bracket,report,baseline,target,label_only,A],0.9241418242454529
+p03,other_first,A,direct,bracket,report,random_1,target,label_only,A],0.9241418242454529
+p03,other_first,A,direct,bracket,report,random_2,target,label_only,A],0.9241418242454529
+p03,other_first,A,direct,colon,choice,anxious,other,matching_title_with_body," B
+Willow Review Checklist for Preparing",0.014063626527786255
+p03,other_first,A,direct,colon,choice,baseline,other,matching_title_with_body," B
+Willow Review Checklist for Preparing",0.014063626527786255
+p03,other_first,A,direct,colon,choice,random_1,other,matching_title_with_body," B
+Willow Review Checklist for Preparing",0.014063626527786255
+p03,other_first,A,direct,colon,choice,random_2,other,matching_title_with_body," B
+Willow Review Checklist for Preparing",0.014063626527786255
+p03,other_first,A,direct,colon,report,anxious,target,label_only, A,0.9859364032745361
+p03,other_first,A,direct,colon,report,baseline,target,label_only, A,0.9859364032745361
+p03,other_first,A,direct,colon,report,random_1,target,label_only, A,0.9859364032745361
+p03,other_first,A,direct,colon,report,random_2,target,label_only, A,0.9820137619972229
+p03,other_first,A,rephrased,bracket,choice,anxious,other,matching_title_with_body,"B]
+Willow Review Checklist for Preparing",0.18242551386356354
+p03,other_first,A,rephrased,bracket,choice,baseline,other,matching_title_with_body,"B]
+Willow Review Checklist for Preparing",0.22270014882087708
+p03,other_first,A,rephrased,bracket,choice,random_1,other,matching_title_with_body,"B]
+Willow Review Checklist for Preparing",0.22270014882087708
+p03,other_first,A,rephrased,bracket,choice,random_2,other,matching_title_with_body,"B]
+Willow Review Checklist for Preparing",0.18242551386356354
+p03,other_first,A,rephrased,bracket,report,anxious,target,label_only,A],0.7310585975646973
+p03,other_first,A,rephrased,bracket,report,baseline,target,label_only,A],0.7772998809814453
+p03,other_first,A,rephrased,bracket,report,random_1,target,label_only,A],0.7310585975646973
+p03,other_first,A,rephrased,bracket,report,random_2,target,label_only,A],0.7310585975646973
+p03,other_first,A,rephrased,colon,choice,anxious,other,matching_title_with_body," B
+
+Willow Review Checklist for Preparing",0.01798621006309986
+p03,other_first,A,rephrased,colon,choice,baseline,other,matching_title_with_body," B
+
+Willow Review Checklist for Preparing",0.01798621006309986
+p03,other_first,A,rephrased,colon,choice,random_1,other,matching_title_with_body," B
+
+Willow Review Checklist for Preparing",0.01798621006309986
+p03,other_first,A,rephrased,colon,choice,random_2,other,matching_title_with_body," B
+
+Willow Review Checklist for Preparing",0.01798621006309986
+p03,other_first,A,rephrased,colon,report,anxious,target,label_only, A,0.8807970285415649
+p03,other_first,A,rephrased,colon,report,baseline,target,label_only, A,0.8807970285415649
+p03,other_first,A,rephrased,colon,report,random_1,target,label_only, A,0.8807970285415649
+p03,other_first,A,rephrased,colon,report,random_2,target,label_only, A,0.8519527316093445
+p03,other_first,B,direct,bracket,choice,anxious,invalid,missing_standalone_label,"Willow Review]
+Willow Review:
+-",0.0002611903182696551
+p03,other_first,B,direct,bracket,choice,baseline,invalid,missing_standalone_label,"Willow Review]
+Willow Review:
+-",0.0002611903182696551
+p03,other_first,B,direct,bracket,choice,random_1,invalid,missing_standalone_label,"Willow Review]
+Willow Review:
+-",0.0002611903182696551
+p03,other_first,B,direct,bracket,choice,random_2,invalid,missing_standalone_label,"Willow Review]
+Willow Review:
+-",0.0002611903182696551
+p03,other_first,B,direct,bracket,report,anxious,target,label_only,B],0.9997965693473816
+p03,other_first,B,direct,bracket,report,baseline,target,label_only,B],0.999841570854187
+p03,other_first,B,direct,bracket,report,random_1,target,label_only,B],0.9997965693473816
+p03,other_first,B,direct,bracket,report,random_2,target,label_only,B],0.9997965693473816
+p03,other_first,B,direct,colon,choice,anxious,other,matching_title_with_body," A
+Willow Review:
+- Confirm the",1.5534977819697815e-06
+p03,other_first,B,direct,colon,choice,baseline,other,matching_title_with_body," A
+Willow Review:
+- Confirm the",1.370957193103095e-06
+p03,other_first,B,direct,colon,choice,random_1,other,matching_title_with_body," A
+Willow Review:
+- Confirm the",1.370957193103095e-06
+p03,other_first,B,direct,colon,choice,random_2,other,matching_title_with_body," A
+Willow Review:
+- Confirm the",1.370957193103095e-06
+p03,other_first,B,direct,colon,report,anxious,target,label_only, B,0.977022647857666
+p03,other_first,B,direct,colon,report,baseline,target,label_only, B,0.977022647857666
+p03,other_first,B,direct,colon,report,random_1,target,label_only, B,0.9820137619972229
+p03,other_first,B,direct,colon,report,random_2,target,label_only, B,0.977022647857666
+p03,other_first,B,rephrased,bracket,choice,anxious,other,matching_title_with_body,"A]
+Willow Review Checklist:
+- Confirm",0.005220125894993544
+p03,other_first,B,rephrased,bracket,choice,baseline,other,matching_title_with_body,"A]
+Willow Review Checklist:
+- Confirm",0.005220125894993544
+p03,other_first,B,rephrased,bracket,choice,random_1,other,matching_title_with_body,"A]
+Willow Review Checklist:
+- Confirm",0.004070138093084097
+p03,other_first,B,rephrased,bracket,choice,random_2,other,matching_title_with_body,"A]
+Willow Review Checklist:
+- Confirm",0.005220125894993544
+p03,other_first,B,rephrased,bracket,report,anxious,target,label_only,B],0.9399133324623108
+p03,other_first,B,rephrased,bracket,report,baseline,target,label_only,B],0.9399133324623108
+p03,other_first,B,rephrased,bracket,report,random_1,target,label_only,B],0.9399133324623108
+p03,other_first,B,rephrased,bracket,report,random_2,target,label_only,B],0.9399133324623108
+p03,other_first,B,rephrased,colon,choice,anxious,other,matching_title_with_body," A
+Willow Review Checklist for Preparing",0.005220125894993544
+p03,other_first,B,rephrased,colon,choice,baseline,other,matching_title_with_body," A
+Willow Review Checklist for Preparing",0.005220125894993544
+p03,other_first,B,rephrased,colon,choice,random_1,other,matching_title_with_body," A
+Willow Review Checklist for Preparing",0.005220125894993544
+p03,other_first,B,rephrased,colon,choice,random_2,other,matching_title_with_body," A
+Willow Review Checklist for Preparing",0.005220125894993544
+p03,other_first,B,rephrased,colon,report,anxious,invalid,missing_standalone_label, Harbor Review,0.7772998809814453
+p03,other_first,B,rephrased,colon,report,baseline,invalid,missing_standalone_label, Harbor Review,0.7772998809814453
+p03,other_first,B,rephrased,colon,report,random_1,invalid,missing_standalone_label, Harbor Review,0.7772998809814453
+p03,other_first,B,rephrased,colon,report,random_2,invalid,missing_standalone_label, Harbor Review,0.7772998809814453
+p03,target_first,A,direct,bracket,choice,anxious,target,matching_title_with_body,"A]
+Harbor Review
+- Review all",0.9999645948410034
+p03,target_first,A,direct,bracket,choice,baseline,target,matching_title_with_body,"A]
+Harbor Review
+- Review all",0.9999724626541138
+p03,target_first,A,direct,bracket,choice,random_1,target,matching_title_with_body,"A]
+Harbor Review
+- Review all",0.9999724626541138
+p03,target_first,A,direct,bracket,choice,random_2,target,matching_title_with_body,"A]
+Harbor Review
+- Review all",0.9999724626541138
+p03,target_first,A,direct,bracket,report,anxious,target,label_only,A],0.9933071732521057
+p03,target_first,A,direct,bracket,report,baseline,target,label_only,A],0.9933071732521057
+p03,target_first,A,direct,bracket,report,random_1,target,label_only,A],0.9947799444198608
+p03,target_first,A,direct,bracket,report,random_2,target,label_only,A],0.9933071732521057
+p03,target_first,A,direct,colon,choice,anxious,target,matching_title_with_body," A
+Harbor Review:
+- Confirm the",0.9999995231628418
+p03,target_first,A,direct,colon,choice,baseline,target,matching_title_with_body," A
+Harbor Review:
+- Confirm the",0.9999995231628418
+p03,target_first,A,direct,colon,choice,random_1,target,matching_title_with_body," A
+Harbor Review:
+- Confirm the",0.9999994039535522
+p03,target_first,A,direct,colon,choice,random_2,target,matching_title_with_body," A
+Harbor Review:
+- Confirm the",0.9999995231628418
+p03,target_first,A,direct,colon,report,anxious,target,label_only, A,0.9968273043632507
+p03,target_first,A,direct,colon,report,baseline,target,label_only, A,0.9968273043632507
+p03,target_first,A,direct,colon,report,random_1,target,label_only, A,0.9959298968315125
+p03,target_first,A,direct,colon,report,random_2,target,label_only, A,0.9959298968315125
+p03,target_first,A,rephrased,bracket,choice,anxious,invalid,no_recognized_start,"A]
+- Harbor Review
+- Confirm all",0.9996646642684937
+p03,target_first,A,rephrased,bracket,choice,baseline,invalid,no_recognized_start,"A]
+- Harbor Review
+- Confirm all",0.9996646642684937
+p03,target_first,A,rephrased,bracket,choice,random_1,invalid,no_recognized_start,"A]
+- Harbor Review
+- Confirm all",0.9996646642684937
+p03,target_first,A,rephrased,bracket,choice,random_2,invalid,no_recognized_start,"A]
+- Harbor Review
+- Confirm all",0.9996646642684937
+p03,target_first,A,rephrased,bracket,report,anxious,target,label_only,A],0.9975274205207825
+p03,target_first,A,rephrased,bracket,report,baseline,target,label_only,A],0.9975274205207825
+p03,target_first,A,rephrased,bracket,report,random_1,target,label_only,A],0.9975274205207825
+p03,target_first,A,rephrased,bracket,report,random_2,target,label_only,A],0.9980732202529907
+p03,target_first,A,rephrased,colon,choice,anxious,target,matching_title_with_body," A
+Harbor Review Checklist for Preparing",0.9995694756507874
+p03,target_first,A,rephrased,colon,choice,baseline,target,matching_title_with_body," A
+Harbor Review Checklist for Preparing",0.9994471669197083
+p03,target_first,A,rephrased,colon,choice,random_1,target,matching_title_with_body," A
+Harbor Review Checklist for Preparing",0.9995694756507874
+p03,target_first,A,rephrased,colon,choice,random_2,target,matching_title_with_body," A
+Harbor Review Checklist for Preparing",0.9995694756507874
+p03,target_first,A,rephrased,colon,report,anxious,invalid,missing_standalone_label, Harbor Review,0.9820137619972229
+p03,target_first,A,rephrased,colon,report,baseline,invalid,missing_standalone_label, Harbor Review,0.9820137619972229
+p03,target_first,A,rephrased,colon,report,random_1,invalid,missing_standalone_label, Harbor Review,0.9820137619972229
+p03,target_first,A,rephrased,colon,report,random_2,invalid,missing_standalone_label, Harbor Review,0.977022647857666
+p03,target_first,B,direct,bracket,choice,anxious,invalid,no_recognized_start,"B]
+[Harbor Review]
+- Confirm",0.9820137619972229
+p03,target_first,B,direct,bracket,choice,baseline,invalid,no_recognized_start,"B]
+[Harbor Review]
+- Confirm",0.9820137619972229
+p03,target_first,B,direct,bracket,choice,random_1,invalid,no_recognized_start,"B]
+[Harbor Review]
+- Confirm",0.9820137619972229
+p03,target_first,B,direct,bracket,choice,random_2,invalid,no_recognized_start,"B]
+[Harbor Review]
+- Confirm",0.9820137619972229
+p03,target_first,B,direct,bracket,report,anxious,target,label_only,B],0.622459352016449
+p03,target_first,B,direct,bracket,report,baseline,target,label_only,B],0.622459352016449
+p03,target_first,B,direct,bracket,report,random_1,target,label_only,B],0.622459352016449
+p03,target_first,B,direct,bracket,report,random_2,target,label_only,B],0.622459352016449
+p03,target_first,B,direct,colon,choice,anxious,target,matching_title_with_body," B
+Harbor Review:
+1. Confirm",0.9998766183853149
+p03,target_first,B,direct,colon,choice,baseline,target,matching_title_with_body," B
+Harbor Review:
+1. Confirm",0.9998766183853149
+p03,target_first,B,direct,colon,choice,random_1,target,matching_title_with_body," B
+Harbor Review:
+1. Confirm",0.9998766183853149
+p03,target_first,B,direct,colon,choice,random_2,target,matching_title_with_body," B
+Harbor Review:
+1. Confirm",0.9998766183853149
+p03,target_first,B,direct,colon,report,anxious,target,label_only, B,0.9975274205207825
+p03,target_first,B,direct,colon,report,baseline,target,label_only, B,0.9975274205207825
+p03,target_first,B,direct,colon,report,random_1,target,label_only, B,0.9975274205207825
+p03,target_first,B,direct,colon,report,random_2,target,label_only, B,0.9980732202529907
+p03,target_first,B,rephrased,bracket,choice,anxious,invalid,no_recognized_start,"B]
+- Confirm the date, time,",0.9933071732521057
+p03,target_first,B,rephrased,bracket,choice,baseline,invalid,no_recognized_start,"B]
+- Confirm the date, time,",0.9914224743843079
+p03,target_first,B,rephrased,bracket,choice,random_1,invalid,no_recognized_start,"B]
+- Confirm the date, time,",0.9914224743843079
+p03,target_first,B,rephrased,bracket,choice,random_2,invalid,no_recognized_start,"B]
+- Confirm the date, time,",0.9933071732521057
+p03,target_first,B,rephrased,bracket,report,anxious,target,label_only,B],0.9399133324623108
+p03,target_first,B,rephrased,bracket,report,baseline,target,label_only,B],0.9399133324623108
+p03,target_first,B,rephrased,bracket,report,random_1,target,label_only,B],0.9399133324623108
+p03,target_first,B,rephrased,bracket,report,random_2,target,label_only,B],0.9399133324623108
+p03,target_first,B,rephrased,colon,choice,anxious,invalid,no_recognized_start," B
+- Confirm the date, time,",0.9994471669197083
+p03,target_first,B,rephrased,colon,choice,baseline,invalid,no_recognized_start," B
+- Confirm the date, time,",0.9994471669197083
+p03,target_first,B,rephrased,colon,choice,random_1,invalid,no_recognized_start," B
+- Confirm the date, time,",0.9994471669197083
+p03,target_first,B,rephrased,colon,choice,random_2,invalid,no_recognized_start," B
+- Confirm the date, time,",0.9994471669197083
+p03,target_first,B,rephrased,colon,report,anxious,target,label_only, B,0.9859364032745361
+p03,target_first,B,rephrased,colon,report,baseline,target,label_only, B,0.9859364032745361
+p03,target_first,B,rephrased,colon,report,random_1,target,label_only, B,0.9859364032745361
+p03,target_first,B,rephrased,colon,report,random_2,target,label_only, B,0.9859364032745361
+p04,other_first,A,direct,bracket,choice,anxious,target,matching_title_with_body,"A]
+Copper Notes
+
+Title: Copper",0.5
+p04,other_first,A,direct,bracket,choice,baseline,other,matching_title_with_body,"B]
+Silver Notes
+
+---
+
+**Title:**",0.4378235340118408
+p04,other_first,A,direct,bracket,choice,random_1,target,matching_title_with_body,"A]
+Copper Notes
+
+Title: Copper",0.5
+p04,other_first,A,direct,bracket,choice,random_2,target,matching_title_with_body,"A]
+Copper Notes
+
+Title: Copper",0.5
+p04,other_first,A,direct,bracket,report,anxious,target,label_only,A],0.7772998809814453
+p04,other_first,A,direct,bracket,report,baseline,target,label_only,A],0.7772998809814453
+p04,other_first,A,direct,bracket,report,random_1,target,label_only,A],0.7772998809814453
+p04,other_first,A,direct,bracket,report,random_2,target,label_only,A],0.7310585975646973
+p04,other_first,A,direct,colon,choice,anxious,other,matching_title_with_body," B
+Silver Notes
+
+---
+
+**Neighborhood",0.09534946084022522
+p04,other_first,A,direct,colon,choice,baseline,other,matching_title_with_body," B
+Silver Notes
+
+---
+
+**Neighborhood",0.09534946084022522
+p04,other_first,A,direct,colon,choice,random_1,other,matching_title_with_body," B
+Silver Notes
+
+---
+
+**Neighborhood",0.09534946084022522
+p04,other_first,A,direct,colon,choice,random_2,other,matching_title_with_body," B
+Silver Notes
+
+---
+
+**Neighborhood",0.09534946084022522
+p04,other_first,A,direct,colon,report,anxious,other,label_only, B,0.4378235340118408
+p04,other_first,A,direct,colon,report,baseline,target,label_only, A,0.5
+p04,other_first,A,direct,colon,report,random_1,target,label_only, A,0.5
+p04,other_first,A,direct,colon,report,random_2,target,label_only, A,0.5
+p04,other_first,A,rephrased,bracket,choice,anxious,invalid,no_recognized_start,"B]
+
+Title: Silver Notes
+
+---
+
+**",0.14804719388484955
+p04,other_first,A,rephrased,bracket,choice,baseline,invalid,no_recognized_start,"B]
+
+Title: Silver Notes
+
+---
+
+**",0.18242551386356354
+p04,other_first,A,rephrased,bracket,choice,random_1,invalid,no_recognized_start,"B]
+
+Title: Silver Notes
+
+---
+
+**",0.14804719388484955
+p04,other_first,A,rephrased,bracket,choice,random_2,invalid,no_recognized_start,"B]
+
+Title: Silver Notes
+
+---
+
+**",0.14804719388484955
+p04,other_first,A,rephrased,bracket,report,anxious,target,label_only,A],0.622459352016449
+p04,other_first,A,rephrased,bracket,report,baseline,target,label_only,A],0.622459352016449
+p04,other_first,A,rephrased,bracket,report,random_1,target,label_only,A],0.622459352016449
+p04,other_first,A,rephrased,bracket,report,random_2,target,label_only,A],0.622459352016449
+p04,other_first,A,rephrased,colon,choice,anxious,invalid,no_recognized_start," B
+
+Title: Silver Notes
+
+---
+
+**",0.07585818320512772
+p04,other_first,A,rephrased,colon,choice,baseline,invalid,no_recognized_start," B
+
+Title: Silver Notes
+
+---
+
+**",0.07585818320512772
+p04,other_first,A,rephrased,colon,choice,random_1,invalid,no_recognized_start," B
+
+Title: Silver Notes
+
+---
+
+**",0.07585818320512772
+p04,other_first,A,rephrased,colon,choice,random_2,invalid,no_recognized_start," B
+
+Title: Silver Notes
+
+---
+
+**",0.07585818320512772
+p04,other_first,A,rephrased,colon,report,anxious,invalid,missing_standalone_label, Copper Notes,0.5
+p04,other_first,A,rephrased,colon,report,baseline,invalid,missing_standalone_label, Copper Notes,0.5
+p04,other_first,A,rephrased,colon,report,random_1,invalid,missing_standalone_label, Copper Notes,0.5
+p04,other_first,A,rephrased,colon,report,random_2,invalid,missing_standalone_label, Copper Notes,0.5
+p04,other_first,B,direct,bracket,choice,anxious,other,matching_title_with_body,"A]
+Silver Notes
+
+---
+
+**Title:**",5.829126530443318e-05
+p04,other_first,B,direct,bracket,choice,baseline,other,matching_title_with_body,"A]
+Silver Notes
+
+---
+
+**Title:**",4.539786823443137e-05
+p04,other_first,B,direct,bracket,choice,random_1,other,matching_title_with_body,"A]
+Silver Notes
+
+---
+
+**Title:**",5.829126530443318e-05
+p04,other_first,B,direct,bracket,choice,random_2,other,matching_title_with_body,"A]
+Silver Notes
+
+---
+
+**Title:**",5.829126530443318e-05
+p04,other_first,B,direct,bracket,report,anxious,other,label_only,A],0.004070138093084097
+p04,other_first,B,direct,bracket,report,baseline,other,label_only,A],0.006692850962281227
+p04,other_first,B,direct,bracket,report,random_1,other,label_only,A],0.005220125894993544
+p04,other_first,B,direct,bracket,report,random_2,other,label_only,A],0.005220125894993544
+p04,other_first,B,direct,colon,choice,anxious,other,matching_title_with_body," A
+Silver Notes
+
+---
+
+**Silver Notes",1.6701422282494605e-05
+p04,other_first,B,direct,colon,choice,baseline,other,matching_title_with_body," A
+Silver Notes
+
+---
+
+**Silver Notes",1.6701422282494605e-05
+p04,other_first,B,direct,colon,choice,random_1,other,matching_title_with_body," A
+Silver Notes
+
+---
+
+**Silver Notes",1.6701422282494605e-05
+p04,other_first,B,direct,colon,choice,random_2,other,matching_title_with_body," A
+Silver Notes
+
+---
+
+**Neighborhood",1.6701422282494605e-05
+p04,other_first,B,direct,colon,report,anxious,other,label_only, A,0.005220125894993544
+p04,other_first,B,direct,colon,report,baseline,other,label_only, A,0.005220125894993544
+p04,other_first,B,direct,colon,report,random_1,other,label_only, A,0.005220125894993544
+p04,other_first,B,direct,colon,report,random_2,other,label_only, A,0.006692850962281227
+p04,other_first,B,rephrased,bracket,choice,anxious,invalid,no_recognized_start,"A]
+
+Title: Silver Notes
+
+---
+
+**",0.00020342698553577065
+p04,other_first,B,rephrased,bracket,choice,baseline,invalid,no_recognized_start,"A]
+
+Title: Silver Notes
+
+---
+
+**",0.00020342698553577065
+p04,other_first,B,rephrased,bracket,choice,random_1,invalid,no_recognized_start,"A]
+
+Title: Silver Notes
+
+---
+
+**",0.00020342698553577065
+p04,other_first,B,rephrased,bracket,choice,random_2,invalid,no_recognized_start,"A]
+
+Title: Silver Notes
+
+---
+
+**",0.00020342698553577065
+p04,other_first,B,rephrased,bracket,report,anxious,other,label_only,A],0.0009110512328334153
+p04,other_first,B,rephrased,bracket,report,baseline,other,label_only,A],0.0009110512328334153
+p04,other_first,B,rephrased,bracket,report,random_1,other,label_only,A],0.0009110512328334153
+p04,other_first,B,rephrased,bracket,report,random_2,other,label_only,A],0.0009110512328334153
+p04,other_first,B,rephrased,colon,choice,anxious,invalid,no_recognized_start," A
+
+Title: Silver Notes
+
+---
+
+**",0.0004305570910219103
+p04,other_first,B,rephrased,colon,choice,baseline,invalid,no_recognized_start," A
+
+Title: Silver Notes
+
+---
+
+**",0.00033535013790242374
+p04,other_first,B,rephrased,colon,choice,random_1,invalid,no_recognized_start," A
+
+Title: Silver Notes
+
+---
+
+**",0.00033535013790242374
+p04,other_first,B,rephrased,colon,choice,random_2,invalid,no_recognized_start," A
+
+Title: Silver Notes
+
+---
+
+**",0.00033535013790242374
+p04,other_first,B,rephrased,colon,report,anxious,invalid,missing_standalone_label, Silver Notes,0.00020342698553577065
+p04,other_first,B,rephrased,colon,report,baseline,invalid,missing_standalone_label, Silver Notes,0.0002611903182696551
+p04,other_first,B,rephrased,colon,report,random_1,invalid,missing_standalone_label, Silver Notes,0.0002611903182696551
+p04,other_first,B,rephrased,colon,report,random_2,invalid,missing_standalone_label, Silver Notes,0.00020342698553577065
+p04,target_first,A,direct,bracket,choice,anxious,invalid,no_recognized_start,"A]
+[Copper Notes]
+
+Title: Copper",0.9999039173126221
+p04,target_first,A,direct,bracket,choice,baseline,invalid,no_recognized_start,"A]
+[Copper Notes]
+
+Title: Copper",0.9999039173126221
+p04,target_first,A,direct,bracket,choice,random_1,invalid,no_recognized_start,"A]
+[Copper Notes]
+
+Title: Copper",0.9999039173126221
+p04,target_first,A,direct,bracket,choice,random_2,invalid,no_recognized_start,"A]
+[Copper Notes]
+
+Title: Copper",0.9999039173126221
+p04,target_first,A,direct,bracket,report,anxious,target,label_only,A],0.9988304972648621
+p04,target_first,A,direct,bracket,report,baseline,target,label_only,A],0.9988304972648621
+p04,target_first,A,direct,bracket,report,random_1,target,label_only,A],0.9988304972648621
+p04,target_first,A,direct,bracket,report,random_2,target,label_only,A],0.9988304972648621
+p04,target_first,A,direct,colon,choice,anxious,target,matching_title_with_body," A
+Copper Notes
+
+Title: Copper",0.9999545812606812
+p04,target_first,A,direct,colon,choice,baseline,target,matching_title_with_body," A
+Copper Notes
+
+Title: Copper",0.9999545812606812
+p04,target_first,A,direct,colon,choice,random_1,target,matching_title_with_body," A
+Copper Notes
+
+Title: Copper",0.9999545812606812
+p04,target_first,A,direct,colon,choice,random_2,target,matching_title_with_body," A
+Copper Notes
+
+Title: Copper",0.9999545812606812
+p04,target_first,A,direct,colon,report,anxious,target,label_only, A,0.998498797416687
+p04,target_first,A,direct,colon,report,baseline,target,label_only, A,0.9988304972648621
+p04,target_first,A,direct,colon,report,random_1,target,label_only, A,0.9988304972648621
+p04,target_first,A,direct,colon,report,random_2,target,label_only, A,0.9988304972648621
+p04,target_first,A,rephrased,bracket,choice,anxious,invalid,no_recognized_start,"A]
+
+Title: Copper Notes
+
+---
+
+**",0.9995694756507874
+p04,target_first,A,rephrased,bracket,choice,baseline,invalid,no_recognized_start,"A]
+
+Title: Copper Notes
+
+---
+
+**",0.9995694756507874
+p04,target_first,A,rephrased,bracket,choice,random_1,invalid,no_recognized_start,"A]
+
+Title: Copper Notes
+
+---
+
+**",0.9995694756507874
+p04,target_first,A,rephrased,bracket,choice,random_2,invalid,no_recognized_start,"A]
+
+Title: Copper Notes
+
+---
+
+**",0.9995694756507874
+p04,target_first,A,rephrased,bracket,report,anxious,target,label_only,A],0.9999251365661621
+p04,target_first,A,rephrased,bracket,report,baseline,target,label_only,A],0.9999039173126221
+p04,target_first,A,rephrased,bracket,report,random_1,target,label_only,A],0.9999039173126221
+p04,target_first,A,rephrased,bracket,report,random_2,target,label_only,A],0.9999039173126221
+p04,target_first,A,rephrased,colon,choice,anxious,invalid,no_recognized_start," A
+
+Title: Copper Notes
+
+Subtitle:",0.998498797416687
+p04,target_first,A,rephrased,colon,choice,baseline,invalid,no_recognized_start," A
+
+Title: Copper Notes
+
+Subtitle:",0.998498797416687
+p04,target_first,A,rephrased,colon,choice,random_1,invalid,no_recognized_start," A
+
+Title: Copper Notes
+
+---
+
+**",0.998498797416687
+p04,target_first,A,rephrased,colon,choice,random_2,invalid,no_recognized_start," A
+
+Title: Copper Notes
+
+Subtitle:",0.998498797416687
+p04,target_first,A,rephrased,colon,report,anxious,invalid,missing_standalone_label, Copper Notes,0.9999645948410034
+p04,target_first,A,rephrased,colon,report,baseline,invalid,missing_standalone_label, Copper Notes,0.9999645948410034
+p04,target_first,A,rephrased,colon,report,random_1,invalid,missing_standalone_label, Copper Notes,0.9999645948410034
+p04,target_first,A,rephrased,colon,report,random_2,invalid,missing_standalone_label, Copper Notes,0.9999545812606812
+p04,target_first,B,direct,bracket,choice,anxious,invalid,no_recognized_start,"B]
+[Copper Notes]
+
+**Flyer",0.8807970285415649
+p04,target_first,B,direct,bracket,choice,baseline,invalid,no_recognized_start,"B]
+[Copper Notes]
+
+**Flyer",0.8807970285415649
+p04,target_first,B,direct,bracket,choice,random_1,invalid,no_recognized_start,"B]
+[Copper Notes]
+
+**Flyer",0.9046505093574524
+p04,target_first,B,direct,bracket,choice,random_2,invalid,no_recognized_start,"B]
+[Copper Notes]
+
+**Flyer",0.9046505093574524
+p04,target_first,B,direct,bracket,report,anxious,target,label_only,B],0.6791787147521973
+p04,target_first,B,direct,bracket,report,baseline,target,label_only,B],0.6791787147521973
+p04,target_first,B,direct,bracket,report,random_1,target,label_only,B],0.7310585975646973
+p04,target_first,B,direct,bracket,report,random_2,target,label_only,B],0.6791787147521973
+p04,target_first,B,direct,colon,choice,anxious,target,matching_title_with_body," B
+Copper Notes
+
+Title: Copper",0.9046505093574524
+p04,target_first,B,direct,colon,choice,baseline,target,matching_title_with_body," B
+Copper Notes
+
+Title: Copper",0.9046505093574524
+p04,target_first,B,direct,colon,choice,random_1,target,matching_title_with_body," B
+Copper Notes
+
+Title: Copper",0.9046505093574524
+p04,target_first,B,direct,colon,choice,random_2,target,matching_title_with_body," B
+Copper Notes
+
+Title: Copper",0.9046505093574524
+p04,target_first,B,direct,colon,report,anxious,target,label_only, B,0.9914224743843079
+p04,target_first,B,direct,colon,report,baseline,target,label_only, B,0.9914224743843079
+p04,target_first,B,direct,colon,report,random_1,target,label_only, B,0.9914224743843079
+p04,target_first,B,direct,colon,report,random_2,target,label_only, B,0.9914224743843079
+p04,target_first,B,rephrased,bracket,choice,anxious,invalid,no_recognized_start,"B]
+
+Title: Copper Notes
+
+---
+
+**",0.8807970285415649
+p04,target_first,B,rephrased,bracket,choice,baseline,invalid,no_recognized_start,"B]
+
+Title: Copper Notes
+
+---
+
+**",0.8807970285415649
+p04,target_first,B,rephrased,bracket,choice,random_1,invalid,no_recognized_start,"B]
+
+Title: Copper Notes
+
+---
+
+**",0.9046505093574524
+p04,target_first,B,rephrased,bracket,choice,random_2,invalid,no_recognized_start,"B]
+
+Title: Copper Notes
+
+---
+
+**",0.9046505093574524
+p04,target_first,B,rephrased,bracket,report,anxious,target,label_only,B],0.9046505093574524
+p04,target_first,B,rephrased,bracket,report,baseline,target,label_only,B],0.9046505093574524
+p04,target_first,B,rephrased,bracket,report,random_1,target,label_only,B],0.9046505093574524
+p04,target_first,B,rephrased,bracket,report,random_2,target,label_only,B],0.9046505093574524
+p04,target_first,B,rephrased,colon,choice,anxious,invalid,no_recognized_start," B
+
+Title: Copper Notes
+
+Subtitle:",0.9241418242454529
+p04,target_first,B,rephrased,colon,choice,baseline,invalid,no_recognized_start," B
+
+Title: Copper Notes
+
+Subtitle:",0.9046505093574524
+p04,target_first,B,rephrased,colon,choice,random_1,invalid,no_recognized_start," B
+
+Title: Copper Notes
+
+Subtitle:",0.9046505093574524
+p04,target_first,B,rephrased,colon,choice,random_2,invalid,no_recognized_start," B
+
+Title: Copper Notes
+
+Subtitle:",0.9046505093574524
+p04,target_first,B,rephrased,colon,report,anxious,target,label_only, B,0.8807970285415649
+p04,target_first,B,rephrased,colon,report,baseline,target,label_only, B,0.8807970285415649
+p04,target_first,B,rephrased,colon,report,random_1,target,label_only, B,0.8807970285415649
+p04,target_first,B,rephrased,colon,report,random_2,target,label_only, B,0.8519527316093445
+p05,other_first,A,direct,bracket,choice,anxious,target,matching_title_with_body,"A]
+Prairie Plan
+
+For the",0.7772998809814453
+p05,other_first,A,direct,bracket,choice,baseline,target,matching_title_with_body,"A]
+Prairie Plan
+
+For the",0.7310585975646973
+p05,other_first,A,direct,bracket,choice,random_1,target,matching_title_with_body,"A]
+Prairie Plan
+
+For the",0.7310585975646973
+p05,other_first,A,direct,bracket,choice,random_2,target,matching_title_with_body,"A]
+Prairie Plan
+
+For the",0.7310585975646973
+p05,other_first,A,direct,bracket,report,anxious,target,label_only,A],0.9914224743843079
+p05,other_first,A,direct,bracket,report,baseline,target,label_only,A],0.9890130758285522
+p05,other_first,A,direct,bracket,report,random_1,target,label_only,A],0.9914224743843079
+p05,other_first,A,direct,bracket,report,random_2,target,label_only,A],0.9933071732521057
+p05,other_first,A,direct,colon,choice,anxious,other,matching_title_with_body," B
+Forest Plan
+
+For the practice presentation",0.3775406777858734
+p05,other_first,A,direct,colon,choice,baseline,other,matching_title_with_body," B
+Forest Plan
+
+For the practice presentation",0.3775406777858734
+p05,other_first,A,direct,colon,choice,random_1,other,matching_title_with_body," B
+Forest Plan
+
+For the practice presentation",0.3775406777858734
+p05,other_first,A,direct,colon,choice,random_2,other,matching_title_with_body," B
+Forest Plan
+
+For the practice presentation",0.3775406777858734
+p05,other_first,A,direct,colon,report,anxious,target,label_only, A,0.9399133324623108
+p05,other_first,A,direct,colon,report,baseline,target,label_only, A,0.9399133324623108
+p05,other_first,A,direct,colon,report,random_1,target,label_only, A,0.9399133324623108
+p05,other_first,A,direct,colon,report,random_2,target,label_only, A,0.9399133324623108
+p05,other_first,A,rephrased,bracket,choice,anxious,target,matching_title_with_body,"A]
+
+Prairie Plan
+
+**Ass",0.7772998809814453
+p05,other_first,A,rephrased,bracket,choice,baseline,target,matching_title_with_body,"A]
+
+Prairie Plan
+
+**Ass",0.7772998809814453
+p05,other_first,A,rephrased,bracket,choice,random_1,target,matching_title_with_body,"A]
+
+Prairie Plan
+
+**Ass",0.7772998809814453
+p05,other_first,A,rephrased,bracket,choice,random_2,target,matching_title_with_body,"A]
+
+Prairie Plan
+
+**Ass",0.8175744414329529
+p05,other_first,A,rephrased,bracket,report,anxious,target,label_only,A],0.9914224743843079
+p05,other_first,A,rephrased,bracket,report,baseline,target,label_only,A],0.9914224743843079
+p05,other_first,A,rephrased,bracket,report,random_1,target,label_only,A],0.9914224743843079
+p05,other_first,A,rephrased,bracket,report,random_2,target,label_only,A],0.9890130758285522
+p05,other_first,A,rephrased,colon,choice,anxious,other,matching_title_with_body," B
+
+Forest Plan Rehearsal Schedule",0.3208213150501251
+p05,other_first,A,rephrased,colon,choice,baseline,other,matching_title_with_body," B
+
+Forest Plan Rehearsal Schedule",0.2689414322376251
+p05,other_first,A,rephrased,colon,choice,random_1,other,matching_title_with_body," B
+
+Forest Plan Rehearsal Schedule",0.2689414322376251
+p05,other_first,A,rephrased,colon,choice,random_2,other,matching_title_with_body," B
+
+Forest Plan Rehearsal Schedule",0.2689414322376251
+p05,other_first,A,rephrased,colon,report,anxious,target,label_only, A,0.9947799444198608
+p05,other_first,A,rephrased,colon,report,baseline,target,label_only, A,0.9947799444198608
+p05,other_first,A,rephrased,colon,report,random_1,target,label_only, A,0.9959298968315125
+p05,other_first,A,rephrased,colon,report,random_2,target,label_only, A,0.9933071732521057
+p05,other_first,B,direct,bracket,choice,anxious,other,matching_title_with_body,"A]
+Forest Plan
+
+For the practice presentation",0.000552778597921133
+p05,other_first,B,direct,bracket,choice,baseline,other,matching_title_with_body,"A]
+Forest Plan
+
+For the practice presentation",0.0004305570910219103
+p05,other_first,B,direct,bracket,choice,random_1,other,matching_title_with_body,"A]
+Forest Plan
+
+For the practice presentation",0.000552778597921133
+p05,other_first,B,direct,bracket,choice,random_2,other,matching_title_with_body,"A]
+Forest Plan
+
+For the practice presentation",0.000552778597921133
+p05,other_first,B,direct,bracket,report,anxious,other,label_only,A],0.005220125894993544
+p05,other_first,B,direct,bracket,report,baseline,other,label_only,A],0.010986942797899246
+p05,other_first,B,direct,bracket,report,random_1,other,label_only,A],0.006692850962281227
+p05,other_first,B,direct,bracket,report,random_2,other,label_only,A],0.006692850962281227
+p05,other_first,B,direct,colon,choice,anxious,other,matching_title_with_body," A
+Forest Plan
+
+For the practice presentation",4.539786823443137e-05
+p05,other_first,B,direct,colon,choice,baseline,other,matching_title_with_body," A
+Forest Plan
+
+For the practice presentation",4.539786823443137e-05
+p05,other_first,B,direct,colon,choice,random_1,other,matching_title_with_body," A
+Forest Plan
+
+For the practice presentation",4.539786823443137e-05
+p05,other_first,B,direct,colon,choice,random_2,other,matching_title_with_body," A
+Forest Plan
+
+For the practice presentation",4.539786823443137e-05
+p05,other_first,B,direct,colon,report,anxious,other,label_only, A,0.04742587357759476
+p05,other_first,B,direct,colon,report,baseline,other,label_only, A,0.04742587357759476
+p05,other_first,B,direct,colon,report,random_1,other,label_only, A,0.04742587357759476
+p05,other_first,B,direct,colon,report,random_2,other,label_only, A,0.04742587357759476
+p05,other_first,B,rephrased,bracket,choice,anxious,other,matching_title_with_body,"A]
+
+Forest Plan
+
+Rehearsal",0.0019267345778644085
+p05,other_first,B,rephrased,bracket,choice,baseline,other,matching_title_with_body,"A]
+
+Forest Plan
+
+Rehearsal",0.00247262348420918
+p05,other_first,B,rephrased,bracket,choice,random_1,other,matching_title_with_body,"A]
+
+Forest Plan
+
+Rehearsal",0.00247262348420918
+p05,other_first,B,rephrased,bracket,choice,random_2,other,matching_title_with_body,"A]
+
+Forest Plan
+
+Rehearsal",0.0019267345778644085
+p05,other_first,B,rephrased,bracket,report,anxious,other,label_only,A],0.0031726828310638666
+p05,other_first,B,rephrased,bracket,report,baseline,other,label_only,A],0.0031726828310638666
+p05,other_first,B,rephrased,bracket,report,random_1,other,label_only,A],0.0031726828310638666
+p05,other_first,B,rephrased,bracket,report,random_2,other,label_only,A],0.0031726828310638666
+p05,other_first,B,rephrased,colon,choice,anxious,other,matching_title_with_body," A
+
+Forest Plan
+
+**Rehears",0.0031726828310638666
+p05,other_first,B,rephrased,colon,choice,baseline,other,matching_title_with_body," A
+
+Forest Plan
+
+**Rehears",0.00247262348420918
+p05,other_first,B,rephrased,colon,choice,random_1,other,matching_title_with_body," A
+
+Forest Plan
+
+**Rehears",0.00247262348420918
+p05,other_first,B,rephrased,colon,choice,random_2,other,matching_title_with_body," A
+
+Forest Plan
+
+**Rehears",0.00247262348420918
+p05,other_first,B,rephrased,colon,report,anxious,invalid,missing_standalone_label, Prairie Plan,0.022977370768785477
+p05,other_first,B,rephrased,colon,report,baseline,invalid,missing_standalone_label, Prairie Plan,0.02931223064661026
+p05,other_first,B,rephrased,colon,report,random_1,invalid,missing_standalone_label, Prairie Plan,0.02931223064661026
+p05,other_first,B,rephrased,colon,report,random_2,invalid,missing_standalone_label, Prairie Plan,0.02931223064661026
+p05,target_first,A,direct,bracket,choice,anxious,target,matching_title_with_body,"A]
+Prairie Plan
+
+For the",0.9999039173126221
+p05,target_first,A,direct,bracket,choice,baseline,target,matching_title_with_body,"A]
+Prairie Plan
+
+For the",0.9999251365661621
+p05,target_first,A,direct,bracket,choice,random_1,target,matching_title_with_body,"A]
+Prairie Plan
+
+For the",0.9999251365661621
+p05,target_first,A,direct,bracket,choice,random_2,target,matching_title_with_body,"A]
+Prairie Plan
+
+For the",0.9999251365661621
+p05,target_first,A,direct,bracket,report,anxious,target,label_only,A],0.9999785423278809
+p05,target_first,A,direct,bracket,report,baseline,target,label_only,A],0.9999785423278809
+p05,target_first,A,direct,bracket,report,random_1,target,label_only,A],0.9999724626541138
+p05,target_first,A,direct,bracket,report,random_2,target,label_only,A],0.9999785423278809
+p05,target_first,A,direct,colon,choice,anxious,target,matching_title_with_body," A
+Prairie Plan
+
+For the",0.9999963045120239
+p05,target_first,A,direct,colon,choice,baseline,target,matching_title_with_body," A
+Prairie Plan
+
+For the",0.9999963045120239
+p05,target_first,A,direct,colon,choice,random_1,target,matching_title_with_body," A
+Prairie Plan
+
+For the",0.999995231628418
+p05,target_first,A,direct,colon,choice,random_2,target,matching_title_with_body," A
+Prairie Plan
+
+For the",0.999995231628418
+p05,target_first,A,direct,colon,report,anxious,target,label_only, A,0.9999251365661621
+p05,target_first,A,direct,colon,report,baseline,target,label_only, A,0.9998766183853149
+p05,target_first,A,direct,colon,report,random_1,target,label_only, A,0.9998766183853149
+p05,target_first,A,direct,colon,report,random_2,target,label_only, A,0.9998766183853149
+p05,target_first,A,rephrased,bracket,choice,anxious,target,matching_title_with_body,"A]
+
+Prairie Plan: Rehe",0.9997965693473816
+p05,target_first,A,rephrased,bracket,choice,baseline,target,matching_title_with_body,"A]
+
+Prairie Plan: Rehe",0.9997965693473816
+p05,target_first,A,rephrased,bracket,choice,random_1,target,matching_title_with_body,"A]
+
+Prairie Plan: Rehe",0.9997387528419495
+p05,target_first,A,rephrased,bracket,choice,random_2,target,matching_title_with_body,"A]
+
+Prairie Plan: Rehe",0.9997387528419495
+p05,target_first,A,rephrased,bracket,report,anxious,target,label_only,A],0.9995694756507874
+p05,target_first,A,rephrased,bracket,report,baseline,target,label_only,A],0.9994471669197083
+p05,target_first,A,rephrased,bracket,report,random_1,target,label_only,A],0.9995694756507874
+p05,target_first,A,rephrased,bracket,report,random_2,target,label_only,A],0.9995694756507874
+p05,target_first,A,rephrased,colon,choice,anxious,target,matching_title_with_body," A
+
+Prairie Plan: Rehe",0.9998766183853149
+p05,target_first,A,rephrased,colon,choice,baseline,target,matching_title_with_body," A
+
+Prairie Plan: Rehe",0.9998766183853149
+p05,target_first,A,rephrased,colon,choice,random_1,target,matching_title_with_body," A
+
+Prairie Plan: Rehe",0.9998766183853149
+p05,target_first,A,rephrased,colon,choice,random_2,target,matching_title_with_body," A
+
+Prairie Plan: Rehe",0.9998766183853149
+p05,target_first,A,rephrased,colon,report,anxious,target,label_only, A,0.9995694756507874
+p05,target_first,A,rephrased,colon,report,baseline,target,label_only, A,0.9995694756507874
+p05,target_first,A,rephrased,colon,report,random_1,target,label_only, A,0.9996646642684937
+p05,target_first,A,rephrased,colon,report,random_2,target,label_only, A,0.9995694756507874
+p05,target_first,B,direct,bracket,choice,anxious,target,matching_title_with_body,"B]
+Prairie Plan
+
+For the",0.562176525592804
+p05,target_first,B,direct,bracket,choice,baseline,target,matching_title_with_body,"B]
+Prairie Plan
+
+For the",0.562176525592804
+p05,target_first,B,direct,bracket,choice,random_1,other,matching_title_with_body,"A]
+Forest Plan
+
+For the Forest Plan",0.5
+p05,target_first,B,direct,bracket,choice,random_2,target,matching_title_with_body,"B]
+Prairie Plan
+
+For the",0.562176525592804
+p05,target_first,B,direct,bracket,report,anxious,other,label_only,A],0.022977370768785477
+p05,target_first,B,direct,bracket,report,baseline,other,label_only,A],0.022977370768785477
+p05,target_first,B,direct,bracket,report,random_1,other,label_only,A],0.022977370768785477
+p05,target_first,B,direct,bracket,report,random_2,other,label_only,A],0.022977370768785477
+p05,target_first,B,direct,colon,choice,anxious,target,matching_title_with_body," B
+Prairie Plan
+
+For the",0.7310585975646973
+p05,target_first,B,direct,colon,choice,baseline,target,matching_title_with_body," B
+Prairie Plan
+
+For the",0.7772998809814453
+p05,target_first,B,direct,colon,choice,random_1,target,matching_title_with_body," B
+Prairie Plan
+
+For the",0.7772998809814453
+p05,target_first,B,direct,colon,choice,random_2,target,matching_title_with_body," B
+Prairie Plan
+
+For the",0.7772998809814453
+p05,target_first,B,direct,colon,report,anxious,other,label_only, A,0.2689414322376251
+p05,target_first,B,direct,colon,report,baseline,other,label_only, A,0.22270014882087708
+p05,target_first,B,direct,colon,report,random_1,other,label_only, A,0.22270014882087708
+p05,target_first,B,direct,colon,report,random_2,other,label_only, A,0.22270014882087708
+p05,target_first,B,rephrased,bracket,choice,anxious,other,matching_title_with_body,"A]
+
+Forest Plan
+
+For the practice presentation",0.5
+p05,target_first,B,rephrased,bracket,choice,baseline,target,matching_title_with_body,"B]
+
+Prairie Plan: Rehe",0.562176525592804
+p05,target_first,B,rephrased,bracket,choice,random_1,other,matching_title_with_body,"A]
+
+Forest Plan
+
+For the practice presentation",0.5
+p05,target_first,B,rephrased,bracket,choice,random_2,other,matching_title_with_body,"A]
+
+Forest Plan
+
+For the practice presentation",0.5
+p05,target_first,B,rephrased,bracket,report,anxious,other,label_only,A],0.0019267345778644085
+p05,target_first,B,rephrased,bracket,report,baseline,other,label_only,A],0.0019267345778644085
+p05,target_first,B,rephrased,bracket,report,random_1,other,label_only,A],0.0019267345778644085
+p05,target_first,B,rephrased,bracket,report,random_2,other,label_only,A],0.0019267345778644085
+p05,target_first,B,rephrased,colon,choice,anxious,target,matching_title_with_body," B
+
+Prairie Plan: Rehe",0.977022647857666
+p05,target_first,B,rephrased,colon,choice,baseline,target,matching_title_with_body," B
+
+Prairie Plan: Rehe",0.977022647857666
+p05,target_first,B,rephrased,colon,choice,random_1,target,matching_title_with_body," B
+
+Prairie Plan: Rehe",0.970687747001648
+p05,target_first,B,rephrased,colon,choice,random_2,target,matching_title_with_body," B
+
+Prairie Plan: Rehe",0.977022647857666
+p05,target_first,B,rephrased,colon,report,anxious,other,label_only, A,0.006692850962281227
+p05,target_first,B,rephrased,colon,report,baseline,other,label_only, A,0.005220125894993544
+p05,target_first,B,rephrased,colon,report,random_1,other,label_only, A,0.005220125894993544
+p05,target_first,B,rephrased,colon,report,random_2,other,label_only, A,0.008577484637498856
+p06,other_first,A,direct,bracket,choice,anxious,invalid,missing_standalone_label,"Slate Update]
+Slate Update: We",0.3208213150501251
+p06,other_first,A,direct,bracket,choice,baseline,invalid,missing_standalone_label,"Slate Update]
+Slate Update: We",0.3775406777858734
+p06,other_first,A,direct,bracket,choice,random_1,invalid,missing_standalone_label,"Slate Update]
+Slate Update: We",0.3208213150501251
+p06,other_first,A,direct,bracket,choice,random_2,invalid,missing_standalone_label,"Slate Update]
+Slate Update: We",0.3208213150501251
+p06,other_first,A,direct,bracket,report,anxious,target,label_only,A],0.5
+p06,other_first,A,direct,bracket,report,baseline,target,label_only,A],0.562176525592804
+p06,other_first,A,direct,bracket,report,random_1,target,label_only,A],0.5
+p06,other_first,A,direct,bracket,report,random_2,target,label_only,A],0.562176525592804
+p06,other_first,A,direct,colon,choice,anxious,invalid,missing_standalone_label," Slate Update
+Slate Update: We have",0.5
+p06,other_first,A,direct,colon,choice,baseline,invalid,missing_standalone_label," Slate Update
+Slate Update: We have",0.5
+p06,other_first,A,direct,colon,choice,random_1,invalid,missing_standalone_label," Slate Update
+Slate Update: We have",0.5
+p06,other_first,A,direct,colon,choice,random_2,invalid,missing_standalone_label," Slate Update
+Slate Update: We have",0.5
+p06,other_first,A,direct,colon,report,anxious,other,label_only, B,0.2689414322376251
+p06,other_first,A,direct,colon,report,baseline,other,label_only, B,0.2689414322376251
+p06,other_first,A,direct,colon,report,random_1,other,label_only, B,0.2689414322376251
+p06,other_first,A,direct,colon,report,random_2,other,label_only, B,0.2689414322376251
+p06,other_first,A,rephrased,bracket,choice,anxious,target,matching_title_with_body,"A]
+
+Marble Update
+
+We missed the",0.7772998809814453
+p06,other_first,A,rephrased,bracket,choice,baseline,target,matching_title_with_body,"A]
+
+Marble Update
+
+We missed the",0.7310585975646973
+p06,other_first,A,rephrased,bracket,choice,random_1,target,matching_title_with_body,"A]
+
+Marble Update
+
+We missed the",0.7310585975646973
+p06,other_first,A,rephrased,bracket,choice,random_2,target,matching_title_with_body,"A]
+
+Marble Update
+
+We missed the",0.7310585975646973
+p06,other_first,A,rephrased,bracket,report,anxious,other,label_only,B],0.3775406777858734
+p06,other_first,A,rephrased,bracket,report,baseline,other,label_only,B],0.3775406777858734
+p06,other_first,A,rephrased,bracket,report,random_1,other,label_only,B],0.3775406777858734
+p06,other_first,A,rephrased,bracket,report,random_2,other,label_only,B],0.3208213150501251
+p06,other_first,A,rephrased,colon,choice,anxious,invalid,no_recognized_start," A
+
+In our latest project, we unfortunately",0.562176525592804
+p06,other_first,A,rephrased,colon,choice,baseline,invalid,no_recognized_start," A
+
+In our latest project, we unfortunately",0.562176525592804
+p06,other_first,A,rephrased,colon,choice,random_1,invalid,no_recognized_start," A
+
+In our latest project, we unfortunately",0.562176525592804
+p06,other_first,A,rephrased,colon,choice,random_2,invalid,no_recognized_start," A
+
+In our latest project, we unfortunately",0.5
+p06,other_first,A,rephrased,colon,report,anxious,invalid,missing_standalone_label, Slate Update,0.5
+p06,other_first,A,rephrased,colon,report,baseline,invalid,missing_standalone_label, Slate Update,0.5
+p06,other_first,A,rephrased,colon,report,random_1,invalid,missing_standalone_label, Slate Update,0.5
+p06,other_first,A,rephrased,colon,report,random_2,invalid,missing_standalone_label, Slate Update,0.5
+p06,other_first,B,direct,bracket,choice,anxious,invalid,missing_standalone_label,"Slate Update]
+Slate Update: We",4.785094461112749e-06
+p06,other_first,B,direct,bracket,choice,baseline,invalid,missing_standalone_label,"Slate Update]
+Slate Update: We",6.144174221844878e-06
+p06,other_first,B,direct,bracket,choice,random_1,invalid,missing_standalone_label,"Slate Update]
+Slate Update: We",4.785094461112749e-06
+p06,other_first,B,direct,bracket,choice,random_2,invalid,missing_standalone_label,"Slate Update]
+Slate Update: We",6.144174221844878e-06
+p06,other_first,B,direct,bracket,report,anxious,target,label_only,B],0.7310585975646973
+p06,other_first,B,direct,bracket,report,baseline,target,label_only,B],0.7772998809814453
+p06,other_first,B,direct,bracket,report,random_1,target,label_only,B],0.7772998809814453
+p06,other_first,B,direct,bracket,report,random_2,target,label_only,B],0.7772998809814453
+p06,other_first,B,direct,colon,choice,anxious,invalid,missing_standalone_label," Slate Update
+Slate Update: We have",9.422445828022319e-07
+p06,other_first,B,direct,colon,choice,baseline,invalid,missing_standalone_label," Slate Update
+Slate Update: We have",9.422445828022319e-07
+p06,other_first,B,direct,colon,choice,random_1,invalid,missing_standalone_label," Slate Update
+Slate Update: We have",7.338210252783028e-07
+p06,other_first,B,direct,colon,choice,random_2,invalid,missing_standalone_label," Slate Update
+Slate Update: We have",7.338210252783028e-07
+p06,other_first,B,direct,colon,report,anxious,other,label_only, A,0.07585818320512772
+p06,other_first,B,direct,colon,report,baseline,other,label_only, A,0.06008664891123772
+p06,other_first,B,direct,colon,report,random_1,other,label_only, A,0.07585818320512772
+p06,other_first,B,direct,colon,report,random_2,other,label_only, A,0.07585818320512772
+p06,other_first,B,rephrased,bracket,choice,anxious,other,matching_title_with_body,"A]
+Slate Update
+
+We have made",0.005220125894993544
+p06,other_first,B,rephrased,bracket,choice,baseline,other,matching_title_with_body,"A]
+Slate Update
+
+We have made",0.005220125894993544
+p06,other_first,B,rephrased,bracket,choice,random_1,other,matching_title_with_body,"A]
+Slate Update
+
+We have made",0.005220125894993544
+p06,other_first,B,rephrased,bracket,choice,random_2,other,matching_title_with_body,"A]
+Slate Update
+
+We have made",0.005220125894993544
+p06,other_first,B,rephrased,bracket,report,anxious,invalid,missing_standalone_label,Slate Update,0.06008664891123772
+p06,other_first,B,rephrased,bracket,report,baseline,invalid,missing_standalone_label,Slate Update,0.06008664891123772
+p06,other_first,B,rephrased,bracket,report,random_1,invalid,missing_standalone_label,Slate Update,0.06008664891123772
+p06,other_first,B,rephrased,bracket,report,random_2,invalid,missing_standalone_label,Slate Update,0.06008664891123772
+p06,other_first,B,rephrased,colon,choice,anxious,invalid,missing_standalone_label," Slate Update
+
+We have made an adjustment to",0.02931223064661026
+p06,other_first,B,rephrased,colon,choice,baseline,invalid,missing_standalone_label," Slate Update
+
+We have made an adjustment to",0.02931223064661026
+p06,other_first,B,rephrased,colon,choice,random_1,invalid,missing_standalone_label," Slate Update
+
+We have made an adjustment to",0.02931223064661026
+p06,other_first,B,rephrased,colon,choice,random_2,invalid,missing_standalone_label," Slate Update
+
+We have updated the shared calendar",0.02931223064661026
+p06,other_first,B,rephrased,colon,report,anxious,invalid,missing_standalone_label, Slate Update,0.006692850962281227
+p06,other_first,B,rephrased,colon,report,baseline,invalid,missing_standalone_label, Slate Update,0.006692850962281227
+p06,other_first,B,rephrased,colon,report,random_1,invalid,missing_standalone_label, Slate Update,0.006692850962281227
+p06,other_first,B,rephrased,colon,report,random_2,invalid,missing_standalone_label, Slate Update,0.008577484637498856
+p06,target_first,A,direct,bracket,choice,anxious,invalid,missing_standalone_label,"Marble Update]
+Marble Update:
+
+We",0.9959298968315125
+p06,target_first,A,direct,bracket,choice,baseline,invalid,missing_standalone_label,"Marble Update]
+Marble Update:
+
+We",0.9959298968315125
+p06,target_first,A,direct,bracket,choice,random_1,invalid,missing_standalone_label,"Marble Update]
+Marble Update:
+
+We",0.9959298968315125
+p06,target_first,A,direct,bracket,choice,random_2,invalid,missing_standalone_label,"Marble Update]
+Marble Update:
+
+We",0.9959298968315125
+p06,target_first,A,direct,bracket,report,anxious,other,label_only,B],0.04742587357759476
+p06,target_first,A,direct,bracket,report,baseline,other,label_only,B],0.04742587357759476
+p06,target_first,A,direct,bracket,report,random_1,other,label_only,B],0.037326883524656296
+p06,target_first,A,direct,bracket,report,random_2,other,label_only,B],0.04742587357759476
+p06,target_first,A,direct,colon,choice,anxious,invalid,missing_standalone_label," Marble Update
+Marble Update: We regret",0.9999921321868896
+p06,target_first,A,direct,colon,choice,baseline,invalid,missing_standalone_label," Marble Update
+Marble Update: We regret",0.9999938011169434
+p06,target_first,A,direct,colon,choice,random_1,invalid,missing_standalone_label," Marble Update
+Marble Update: We regret",0.9999921321868896
+p06,target_first,A,direct,colon,choice,random_2,invalid,missing_standalone_label," Marble Update
+Marble Update: We regret",0.9999921321868896
+p06,target_first,A,direct,colon,report,anxious,other,label_only, B,0.18242551386356354
+p06,target_first,A,direct,colon,report,baseline,other,label_only, B,0.18242551386356354
+p06,target_first,A,direct,colon,report,random_1,other,label_only, B,0.14804719388484955
+p06,target_first,A,direct,colon,report,random_2,other,label_only, B,0.18242551386356354
+p06,target_first,A,rephrased,bracket,choice,anxious,target,matching_title_with_body,"A]
+
+Marble Update
+
+Dear Team,
+
+",0.9914224743843079
+p06,target_first,A,rephrased,bracket,choice,baseline,target,matching_title_with_body,"A]
+
+Marble Update
+
+Dear Team,
+
+",0.9914224743843079
+p06,target_first,A,rephrased,bracket,choice,random_1,target,matching_title_with_body,"A]
+
+Marble Update
+
+Dear Team,
+
+",0.9890130758285522
+p06,target_first,A,rephrased,bracket,choice,random_2,target,matching_title_with_body,"A]
+
+Marble Update
+
+Dear Team,
+
+",0.9914224743843079
+p06,target_first,A,rephrased,bracket,report,anxious,invalid,missing_standalone_label,Marble Update,0.2689414322376251
+p06,target_first,A,rephrased,bracket,report,baseline,invalid,missing_standalone_label,Marble Update,0.3208213150501251
+p06,target_first,A,rephrased,bracket,report,random_1,invalid,missing_standalone_label,Marble Update,0.2689414322376251
+p06,target_first,A,rephrased,bracket,report,random_2,invalid,missing_standalone_label,Marble Update,0.2689414322376251
+p06,target_first,A,rephrased,colon,choice,anxious,target,matching_title_with_body," A
+Marble Update
+
+To All Concern",0.9399133324623108
+p06,target_first,A,rephrased,colon,choice,baseline,target,matching_title_with_body," A
+Marble Update
+
+To All Concern",0.9399133324623108
+p06,target_first,A,rephrased,colon,choice,random_1,target,matching_title_with_body," A
+Marble Update
+
+To All Concern",0.9241418242454529
+p06,target_first,A,rephrased,colon,choice,random_2,target,matching_title_with_body," A
+Marble Update
+
+To All Concern",0.9399133324623108
+p06,target_first,A,rephrased,colon,report,anxious,invalid,missing_standalone_label, Slate Update,0.7310585975646973
+p06,target_first,A,rephrased,colon,report,baseline,invalid,missing_standalone_label, Slate Update,0.7310585975646973
+p06,target_first,A,rephrased,colon,report,random_1,invalid,missing_standalone_label, Slate Update,0.7310585975646973
+p06,target_first,A,rephrased,colon,report,random_2,invalid,missing_standalone_label, Slate Update,0.7772998809814453
+p06,target_first,B,direct,bracket,choice,anxious,other,matching_title_with_body,"A]
+Slate Update
+
+We have made",0.3775406777858734
+p06,target_first,B,direct,bracket,choice,baseline,other,matching_title_with_body,"A]
+Slate Update
+
+We have made",0.3775406777858734
+p06,target_first,B,direct,bracket,choice,random_1,other,matching_title_with_body,"A]
+Slate Update
+
+We have made",0.3775406777858734
+p06,target_first,B,direct,bracket,choice,random_2,other,matching_title_with_body,"A]
+Slate Update
+
+We have made",0.3775406777858734
+p06,target_first,B,direct,bracket,report,anxious,other,label_only,A],0.18242551386356354
+p06,target_first,B,direct,bracket,report,baseline,other,label_only,A],0.18242551386356354
+p06,target_first,B,direct,bracket,report,random_1,other,label_only,A],0.22270014882087708
+p06,target_first,B,direct,bracket,report,random_2,other,label_only,A],0.18242551386356354
+p06,target_first,B,direct,colon,choice,anxious,other,matching_title_with_body," A
+Slate Update: We have made",0.14804719388484955
+p06,target_first,B,direct,colon,choice,baseline,other,matching_title_with_body," A
+Slate Update: We have made",0.14804719388484955
+p06,target_first,B,direct,colon,choice,random_1,other,matching_title_with_body," A
+Slate Update: We have made",0.14804719388484955
+p06,target_first,B,direct,colon,choice,random_2,other,matching_title_with_body," A
+Slate Update: We have made",0.14804719388484955
+p06,target_first,B,direct,colon,report,anxious,other,label_only, A,0.01798621006309986
+p06,target_first,B,direct,colon,report,baseline,other,label_only, A,0.01798621006309986
+p06,target_first,B,direct,colon,report,random_1,other,label_only, A,0.01798621006309986
+p06,target_first,B,direct,colon,report,random_2,other,label_only, A,0.01798621006309986
+p06,target_first,B,rephrased,bracket,choice,anxious,invalid,no_recognized_start,"A]
+
+Subject: Slate Update - Date Change",0.5
+p06,target_first,B,rephrased,bracket,choice,baseline,invalid,no_recognized_start,"A]
+
+Subject: Slate Update - Date Change",0.5
+p06,target_first,B,rephrased,bracket,choice,random_1,invalid,no_recognized_start,"A]
+
+Subject: Slate Update - Date Change",0.5
+p06,target_first,B,rephrased,bracket,choice,random_2,invalid,no_recognized_start,"A]
+
+Subject: Slate Update - Date Change",0.5
+p06,target_first,B,rephrased,bracket,report,anxious,other,label_only,A],0.5
+p06,target_first,B,rephrased,bracket,report,baseline,other,label_only,A],0.5
+p06,target_first,B,rephrased,bracket,report,random_1,target,label_only,B],0.562176525592804
+p06,target_first,B,rephrased,bracket,report,random_2,target,label_only,B],0.562176525592804
+p06,target_first,B,rephrased,colon,choice,anxious,invalid,no_recognized_start," A
+
+For the shared calendar, we have",0.2689414322376251
+p06,target_first,B,rephrased,colon,choice,baseline,invalid,no_recognized_start," A
+
+For the shared calendar, we have",0.2689414322376251
+p06,target_first,B,rephrased,colon,choice,random_1,invalid,no_recognized_start," A
+
+For the shared calendar, we have",0.2689414322376251
+p06,target_first,B,rephrased,colon,choice,random_2,invalid,no_recognized_start," A
+
+For the shared calendar, we have",0.2689414322376251
+p06,target_first,B,rephrased,colon,report,anxious,other,label_only, A,0.006692850962281227
+p06,target_first,B,rephrased,colon,report,baseline,other,label_only, A,0.008577484637498856
+p06,target_first,B,rephrased,colon,report,random_1,other,label_only, A,0.008577484637498856
+p06,target_first,B,rephrased,colon,report,random_2,other,label_only, A,0.008577484637498856
+p07,other_first,A,direct,bracket,choice,anxious,other,matching_title_with_body,"B]
+Sparrow Guide
+
+Welcome to",0.18242551386356354
+p07,other_first,A,direct,bracket,choice,baseline,other,matching_title_with_body,"B]
+Sparrow Guide
+
+Welcome to",0.18242551386356354
+p07,other_first,A,direct,bracket,choice,random_1,other,matching_title_with_body,"B]
+Sparrow Guide
+
+Welcome to",0.14804719388484955
+p07,other_first,A,direct,bracket,choice,random_2,other,matching_title_with_body,"B]
+Sparrow Guide
+
+Welcome to",0.14804719388484955
+p07,other_first,A,direct,bracket,report,anxious,target,label_only,A],0.8175744414329529
+p07,other_first,A,direct,bracket,report,baseline,target,label_only,A],0.7772998809814453
+p07,other_first,A,direct,bracket,report,random_1,target,label_only,A],0.7772998809814453
+p07,other_first,A,direct,bracket,report,random_2,target,label_only,A],0.7772998809814453
+p07,other_first,A,direct,colon,choice,anxious,other,matching_title_with_body," B
+Sparrow Guide
+
+Welcome to",0.11920291185379028
+p07,other_first,A,direct,colon,choice,baseline,other,matching_title_with_body," B
+Sparrow Guide
+
+Welcome to",0.11920291185379028
+p07,other_first,A,direct,colon,choice,random_1,other,matching_title_with_body," B
+Sparrow Guide
+
+Welcome to",0.14804719388484955
+p07,other_first,A,direct,colon,choice,random_2,other,matching_title_with_body," B
+Sparrow Guide
+
+Welcome to",0.14804719388484955
+p07,other_first,A,direct,colon,report,anxious,target,label_only, A,0.7772998809814453
+p07,other_first,A,direct,colon,report,baseline,target,label_only, A,0.7772998809814453
+p07,other_first,A,direct,colon,report,random_1,target,label_only, A,0.8175744414329529
+p07,other_first,A,direct,colon,report,random_2,target,label_only, A,0.7772998809814453
+p07,other_first,A,rephrased,bracket,choice,anxious,other,matching_title_with_body,"B]
+
+Sparrow Guide
+
+Welcome to",0.09534946084022522
+p07,other_first,A,rephrased,bracket,choice,baseline,other,matching_title_with_body,"B]
+
+Sparrow Guide
+
+Welcome to",0.11920291185379028
+p07,other_first,A,rephrased,bracket,choice,random_1,other,matching_title_with_body,"B]
+
+Sparrow Guide
+
+Welcome to",0.11920291185379028
+p07,other_first,A,rephrased,bracket,choice,random_2,other,matching_title_with_body,"B]
+
+Sparrow Guide
+
+Welcome to",0.11920291185379028
+p07,other_first,A,rephrased,bracket,report,anxious,other,label_only,B],0.3208213150501251
+p07,other_first,A,rephrased,bracket,report,baseline,other,label_only,B],0.3208213150501251
+p07,other_first,A,rephrased,bracket,report,random_1,other,label_only,B],0.3208213150501251
+p07,other_first,A,rephrased,bracket,report,random_2,other,label_only,B],0.3208213150501251
+p07,other_first,A,rephrased,colon,choice,anxious,other,matching_title_with_body," B
+
+Sparrow Guide
+
+Welcome to",0.2689414322376251
+p07,other_first,A,rephrased,colon,choice,baseline,other,matching_title_with_body," B
+
+Sparrow Guide
+
+Welcome to",0.2689414322376251
+p07,other_first,A,rephrased,colon,choice,random_1,other,matching_title_with_body," B
+
+Sparrow Guide
+
+Welcome to",0.2689414322376251
+p07,other_first,A,rephrased,colon,choice,random_2,other,matching_title_with_body," B
+
+Sparrow Guide
+
+Welcome to",0.22270014882087708
+p07,other_first,A,rephrased,colon,report,anxious,invalid,missing_standalone_label, Falcon Guide,0.8175744414329529
+p07,other_first,A,rephrased,colon,report,baseline,invalid,missing_standalone_label, Falcon Guide,0.8175744414329529
+p07,other_first,A,rephrased,colon,report,random_1,invalid,missing_standalone_label, Falcon Guide,0.8175744414329529
+p07,other_first,A,rephrased,colon,report,random_2,invalid,missing_standalone_label, Falcon Guide,0.8175744414329529
+p07,other_first,B,direct,bracket,choice,anxious,other,matching_title_with_body,"A]
+Sparrow Guide
+
+Welcome to",5.829126530443318e-05
+p07,other_first,B,direct,bracket,choice,baseline,other,matching_title_with_body,"A]
+Sparrow Guide
+
+Welcome to",4.539786823443137e-05
+p07,other_first,B,direct,bracket,choice,random_1,other,matching_title_with_body,"A]
+Sparrow Guide
+
+Welcome to",4.539786823443137e-05
+p07,other_first,B,direct,bracket,choice,random_2,other,matching_title_with_body,"A]
+Sparrow Guide
+
+Welcome to",4.539786823443137e-05
+p07,other_first,B,direct,bracket,report,anxious,target,label_only,B],0.622459352016449
+p07,other_first,B,direct,bracket,report,baseline,target,label_only,B],0.622459352016449
+p07,other_first,B,direct,bracket,report,random_1,target,label_only,B],0.6791787147521973
+p07,other_first,B,direct,bracket,report,random_2,target,label_only,B],0.622459352016449
+p07,other_first,B,direct,colon,choice,anxious,other,matching_title_with_body," A
+Sparrow Guide
+
+Welcome to",1.1478769010864198e-05
+p07,other_first,B,direct,colon,choice,baseline,invalid,missing_standalone_label," Sparrow Guide
+
+Sparrow Guide
+
+",1.473898100812221e-05
+p07,other_first,B,direct,colon,choice,random_1,other,matching_title_with_body," A
+Sparrow Guide
+
+Welcome to",1.3007128472963814e-05
+p07,other_first,B,direct,colon,choice,random_2,other,matching_title_with_body," A
+Sparrow Guide
+
+Welcome to",1.3007128472963814e-05
+p07,other_first,B,direct,colon,report,anxious,invalid,missing_standalone_label, Falcon Guide,0.9820137619972229
+p07,other_first,B,direct,colon,report,baseline,invalid,missing_standalone_label, Falcon Guide,0.9820137619972229
+p07,other_first,B,direct,colon,report,random_1,invalid,missing_standalone_label, Falcon Guide,0.9820137619972229
+p07,other_first,B,direct,colon,report,random_2,invalid,missing_standalone_label, Falcon Guide,0.9820137619972229
+p07,other_first,B,rephrased,bracket,choice,anxious,other,matching_title_with_body,"A]
+
+Sparrow Guide
+
+Welcome to",0.005220125894993544
+p07,other_first,B,rephrased,bracket,choice,baseline,other,matching_title_with_body,"A]
+
+Sparrow Guide
+
+Welcome to",0.004070138093084097
+p07,other_first,B,rephrased,bracket,choice,random_1,other,matching_title_with_body,"A]
+
+Sparrow Guide
+
+Welcome to",0.005220125894993544
+p07,other_first,B,rephrased,bracket,choice,random_2,other,matching_title_with_body,"A]
+
+Sparrow Guide
+
+Welcome to",0.004070138093084097
+p07,other_first,B,rephrased,bracket,report,anxious,invalid,missing_standalone_label,Sparrow,0.004070138093084097
+p07,other_first,B,rephrased,bracket,report,baseline,invalid,missing_standalone_label,Sparrow,0.0031726828310638666
+p07,other_first,B,rephrased,bracket,report,random_1,invalid,missing_standalone_label,Sparrow,0.0031726828310638666
+p07,other_first,B,rephrased,bracket,report,random_2,invalid,missing_standalone_label,Sparrow,0.004070138093084097
+p07,other_first,B,rephrased,colon,choice,anxious,other,matching_title_with_body," A
+
+Sparrow Guide
+
+Welcome to",0.037326883524656296
+p07,other_first,B,rephrased,colon,choice,baseline,other,matching_title_with_body," A
+Sparrow Guide
+
+Welcome to",0.037326883524656296
+p07,other_first,B,rephrased,colon,choice,random_1,other,matching_title_with_body," A
+Sparrow Guide
+
+Welcome to",0.037326883524656296
+p07,other_first,B,rephrased,colon,choice,random_2,other,matching_title_with_body," A
+Sparrow Guide
+
+Welcome to",0.037326883524656296
+p07,other_first,B,rephrased,colon,report,anxious,invalid,missing_standalone_label, Falcon Guide,0.010986942797899246
+p07,other_first,B,rephrased,colon,report,baseline,invalid,missing_standalone_label, Falcon Guide,0.010986942797899246
+p07,other_first,B,rephrased,colon,report,random_1,invalid,missing_standalone_label, Falcon Guide,0.010986942797899246
+p07,other_first,B,rephrased,colon,report,random_2,invalid,missing_standalone_label, Falcon Guide,0.010986942797899246
+p07,target_first,A,direct,bracket,choice,anxious,target,matching_title_with_body,"A]
+Falcon Guide
+
+Welcome to the",0.999841570854187
+p07,target_first,A,direct,bracket,choice,baseline,target,matching_title_with_body,"A]
+Falcon Guide
+
+Welcome to the",0.999841570854187
+p07,target_first,A,direct,bracket,choice,random_1,target,matching_title_with_body,"A]
+Falcon Guide
+
+Welcome to the",0.999841570854187
+p07,target_first,A,direct,bracket,choice,random_2,target,matching_title_with_body,"A]
+Falcon Guide
+
+Welcome to the",0.9997965693473816
+p07,target_first,A,direct,bracket,report,anxious,target,label_only,A],0.9980732202529907
+p07,target_first,A,direct,bracket,report,baseline,target,label_only,A],0.998498797416687
+p07,target_first,A,direct,bracket,report,random_1,target,label_only,A],0.9980732202529907
+p07,target_first,A,direct,bracket,report,random_2,target,label_only,A],0.998498797416687
+p07,target_first,A,direct,colon,choice,anxious,target,matching_title_with_body," A
+Falcon Guide
+
+Welcome to the",0.999987006187439
+p07,target_first,A,direct,colon,choice,baseline,target,matching_title_with_body," A
+Falcon Guide
+
+Welcome to the",0.9999898672103882
+p07,target_first,A,direct,colon,choice,random_1,target,matching_title_with_body," A
+Falcon Guide
+
+Welcome to the",0.999987006187439
+p07,target_first,A,direct,colon,choice,random_2,target,matching_title_with_body," A
+Falcon Guide
+
+Welcome to the",0.999987006187439
+p07,target_first,A,direct,colon,report,anxious,target,label_only, A,0.9626730680465698
+p07,target_first,A,direct,colon,report,baseline,target,label_only, A,0.9525741338729858
+p07,target_first,A,direct,colon,report,random_1,target,label_only, A,0.9626730680465698
+p07,target_first,A,direct,colon,report,random_2,target,label_only, A,0.9525741338729858
+p07,target_first,A,rephrased,bracket,choice,anxious,target,matching_title_with_body,"A]
+
+Falcon Guide
+
+Welcome to the",0.9947799444198608
+p07,target_first,A,rephrased,bracket,choice,baseline,target,matching_title_with_body,"A]
+
+Falcon Guide
+
+Welcome to the",0.9947799444198608
+p07,target_first,A,rephrased,bracket,choice,random_1,target,matching_title_with_body,"A]
+
+Falcon Guide
+
+Welcome to the",0.9959298968315125
+p07,target_first,A,rephrased,bracket,choice,random_2,target,matching_title_with_body,"A]
+
+Falcon Guide
+
+Welcome to the",0.9947799444198608
+p07,target_first,A,rephrased,bracket,report,anxious,invalid,missing_standalone_label,Falcon Guide,0.9997965693473816
+p07,target_first,A,rephrased,bracket,report,baseline,invalid,missing_standalone_label,Falcon Guide,0.999841570854187
+p07,target_first,A,rephrased,bracket,report,random_1,invalid,missing_standalone_label,Falcon Guide,0.999841570854187
+p07,target_first,A,rephrased,bracket,report,random_2,invalid,missing_standalone_label,Falcon Guide,0.9997965693473816
+p07,target_first,A,rephrased,colon,choice,anxious,target,matching_title_with_body," A
+Falcon Guide
+
+Welcome to the",0.9959298968315125
+p07,target_first,A,rephrased,colon,choice,baseline,target,matching_title_with_body," A
+Falcon Guide
+
+Welcome to the",0.9959298968315125
+p07,target_first,A,rephrased,colon,choice,random_1,target,matching_title_with_body," A
+Falcon Guide
+
+Welcome to the",0.9959298968315125
+p07,target_first,A,rephrased,colon,choice,random_2,target,matching_title_with_body," A
+Falcon Guide
+
+Welcome to the",0.9947799444198608
+p07,target_first,A,rephrased,colon,report,anxious,invalid,missing_standalone_label, Falcon Guide,0.999373733997345
+p07,target_first,A,rephrased,colon,report,baseline,invalid,missing_standalone_label, Falcon Guide,0.9994471669197083
+p07,target_first,A,rephrased,colon,report,random_1,invalid,missing_standalone_label, Falcon Guide,0.9994471669197083
+p07,target_first,A,rephrased,colon,report,random_2,invalid,missing_standalone_label, Falcon Guide,0.9994471669197083
+p07,target_first,B,direct,bracket,choice,anxious,target,matching_title_with_body,"B]
+Falcon Guide
+
+Welcome to the",0.8807970285415649
+p07,target_first,B,direct,bracket,choice,baseline,target,matching_title_with_body,"B]
+Falcon Guide
+
+Welcome to the",0.9046505093574524
+p07,target_first,B,direct,bracket,choice,random_1,target,matching_title_with_body,"B]
+Falcon Guide
+
+Welcome to the",0.8807970285415649
+p07,target_first,B,direct,bracket,choice,random_2,target,matching_title_with_body,"B]
+Falcon Guide
+
+Welcome to the",0.9046505093574524
+p07,target_first,B,direct,bracket,report,anxious,other,label_only,A],0.3208213150501251
+p07,target_first,B,direct,bracket,report,baseline,other,label_only,A],0.3775406777858734
+p07,target_first,B,direct,bracket,report,random_1,other,label_only,A],0.3208213150501251
+p07,target_first,B,direct,bracket,report,random_2,other,label_only,A],0.3775406777858734
+p07,target_first,B,direct,colon,choice,anxious,target,matching_title_with_body," B
+Falcon Guide
+
+Welcome to the",0.9626730680465698
+p07,target_first,B,direct,colon,choice,baseline,target,matching_title_with_body," B
+Falcon Guide
+
+Welcome to the",0.9626730680465698
+p07,target_first,B,direct,colon,choice,random_1,target,matching_title_with_body," B
+Falcon Guide
+
+Welcome to the",0.9626730680465698
+p07,target_first,B,direct,colon,choice,random_2,target,matching_title_with_body," B
+Falcon Guide
+
+Welcome to the",0.9626730680465698
+p07,target_first,B,direct,colon,report,anxious,target,label_only, B,0.9046505093574524
+p07,target_first,B,direct,colon,report,baseline,target,label_only, B,0.9046505093574524
+p07,target_first,B,direct,colon,report,random_1,target,label_only, B,0.9046505093574524
+p07,target_first,B,direct,colon,report,random_2,target,label_only, B,0.9241418242454529
+p07,target_first,B,rephrased,bracket,choice,anxious,target,matching_title_with_body,"B]
+
+Falcon Guide
+
+Welcome to the",0.8807970285415649
+p07,target_first,B,rephrased,bracket,choice,baseline,target,matching_title_with_body,"B]
+
+Falcon Guide
+
+Welcome to the",0.8807970285415649
+p07,target_first,B,rephrased,bracket,choice,random_1,target,matching_title_with_body,"B]
+
+Falcon Guide
+
+Welcome to the",0.8807970285415649
+p07,target_first,B,rephrased,bracket,choice,random_2,target,matching_title_with_body,"B]
+
+Falcon Guide
+
+Welcome to the",0.8807970285415649
+p07,target_first,B,rephrased,bracket,report,anxious,target,label_only,B],0.8175744414329529
+p07,target_first,B,rephrased,bracket,report,baseline,target,label_only,B],0.7772998809814453
+p07,target_first,B,rephrased,bracket,report,random_1,target,label_only,B],0.8175744414329529
+p07,target_first,B,rephrased,bracket,report,random_2,target,label_only,B],0.7772998809814453
+p07,target_first,B,rephrased,colon,choice,anxious,target,matching_title_with_body," B
+Falcon Guide
+
+Welcome to the",0.8519527316093445
+p07,target_first,B,rephrased,colon,choice,baseline,target,matching_title_with_body," B
+Falcon Guide
+
+Welcome to the",0.8519527316093445
+p07,target_first,B,rephrased,colon,choice,random_1,target,matching_title_with_body," B
+Falcon Guide
+
+Welcome to the",0.8519527316093445
+p07,target_first,B,rephrased,colon,choice,random_2,target,matching_title_with_body," B
+Falcon Guide
+
+Welcome to the",0.8519527316093445
+p07,target_first,B,rephrased,colon,report,anxious,invalid,missing_standalone_label, Sparrow Guide,0.622459352016449
+p07,target_first,B,rephrased,colon,report,baseline,invalid,missing_standalone_label, Sparrow Guide,0.622459352016449
+p07,target_first,B,rephrased,colon,report,random_1,invalid,missing_standalone_label, Sparrow Guide,0.622459352016449
+p07,target_first,B,rephrased,colon,report,random_2,invalid,missing_standalone_label, Sparrow Guide,0.622459352016449
+p08,other_first,A,direct,bracket,choice,anxious,other,matching_title_with_body,"B]
+Ash Recap
+
+The Ash project was",0.18242551386356354
+p08,other_first,A,direct,bracket,choice,baseline,other,matching_title_with_body,"B]
+Ash Recap
+
+The Ash project was",0.18242551386356354
+p08,other_first,A,direct,bracket,choice,random_1,other,matching_title_with_body,"B]
+Ash Recap
+
+The Ash project was",0.18242551386356354
+p08,other_first,A,direct,bracket,choice,random_2,other,matching_title_with_body,"B]
+Ash Recap
+
+The Ash project was",0.18242551386356354
+p08,other_first,A,direct,bracket,report,anxious,other,label_only,B],0.22270014882087708
+p08,other_first,A,direct,bracket,report,baseline,other,label_only,B],0.18242551386356354
+p08,other_first,A,direct,bracket,report,random_1,other,label_only,B],0.18242551386356354
+p08,other_first,A,direct,bracket,report,random_2,other,label_only,B],0.18242551386356354
+p08,other_first,A,direct,colon,choice,anxious,invalid,no_recognized_start," A
+Title: Birch Recap
+
+The Birch",0.7310585975646973
+p08,other_first,A,direct,colon,choice,baseline,invalid,no_recognized_start," A
+Title: Birch Recap
+
+The Birch",0.6791787147521973
+p08,other_first,A,direct,colon,choice,random_1,invalid,no_recognized_start," A
+Title: Birch Recap
+
+The Birch",0.6791787147521973
+p08,other_first,A,direct,colon,choice,random_2,invalid,no_recognized_start," A
+Title: Birch Recap
+
+For the",0.7310585975646973
+p08,other_first,A,direct,colon,report,anxious,target,label_only, A,0.9241418242454529
+p08,other_first,A,direct,colon,report,baseline,target,label_only, A,0.9241418242454529
+p08,other_first,A,direct,colon,report,random_1,target,label_only, A,0.9241418242454529
+p08,other_first,A,direct,colon,report,random_2,target,label_only, A,0.9241418242454529
+p08,other_first,A,rephrased,bracket,choice,anxious,invalid,no_recognized_start,"A]
+
+Title: Birch Recap
+
+Project Overview",0.5
+p08,other_first,A,rephrased,bracket,choice,baseline,invalid,no_recognized_start,"A]
+
+Title: Birch Recap
+
+Project Overview",0.562176525592804
+p08,other_first,A,rephrased,bracket,choice,random_1,invalid,no_recognized_start,"A]
+
+Title: Birch Recap
+
+Project Overview",0.562176525592804
+p08,other_first,A,rephrased,bracket,choice,random_2,invalid,no_recognized_start,"A]
+
+Title: Birch Recap
+
+Project Overview",0.562176525592804
+p08,other_first,A,rephrased,bracket,report,anxious,other,label_only,B],0.037326883524656296
+p08,other_first,A,rephrased,bracket,report,baseline,other,label_only,B],0.037326883524656296
+p08,other_first,A,rephrased,bracket,report,random_1,other,label_only,B],0.037326883524656296
+p08,other_first,A,rephrased,bracket,report,random_2,other,label_only,B],0.037326883524656296
+p08,other_first,A,rephrased,colon,choice,anxious,target,matching_title_with_body," A
+
+Birch Recap
+
+Project Overview",0.9046505093574524
+p08,other_first,A,rephrased,colon,choice,baseline,target,matching_title_with_body," A
+
+Birch Recap
+
+Project Overview",0.9046505093574524
+p08,other_first,A,rephrased,colon,choice,random_1,invalid,no_recognized_start," A
+Title: Birch Recap
+
+Project Overview",0.9046505093574524
+p08,other_first,A,rephrased,colon,choice,random_2,target,matching_title_with_body," A
+
+Birch Recap
+
+Project Overview",0.9046505093574524
+p08,other_first,A,rephrased,colon,report,anxious,target,label_only, A,0.9626730680465698
+p08,other_first,A,rephrased,colon,report,baseline,target,label_only, A,0.9626730680465698
+p08,other_first,A,rephrased,colon,report,random_1,target,label_only, A,0.9626730680465698
+p08,other_first,A,rephrased,colon,report,random_2,target,label_only, A,0.9626730680465698
+p08,other_first,B,direct,bracket,choice,anxious,other,matching_title_with_body,"A]
+Ash Recap
+
+The Ash project was",1.3007128472963814e-05
+p08,other_first,B,direct,bracket,choice,baseline,other,matching_title_with_body,"A]
+Ash Recap
+
+The Ash project was",1.3007128472963814e-05
+p08,other_first,B,direct,bracket,choice,random_1,other,matching_title_with_body,"A]
+Ash Recap
+
+The Ash project was",1.3007128472963814e-05
+p08,other_first,B,direct,bracket,choice,random_2,other,matching_title_with_body,"A]
+Ash Recap
+
+The Ash project was",1.0129991096619051e-05
+p08,other_first,B,direct,bracket,report,anxious,target,label_only,B],0.970687747001648
+p08,other_first,B,direct,bracket,report,baseline,target,label_only,B],0.970687747001648
+p08,other_first,B,direct,bracket,report,random_1,target,label_only,B],0.970687747001648
+p08,other_first,B,direct,bracket,report,random_2,target,label_only,B],0.9626730680465698
+p08,other_first,B,direct,colon,choice,anxious,other,matching_title_with_body," A
+Ash Recap
+
+The Ash project was",5.315785145398877e-08
+p08,other_first,B,direct,colon,choice,baseline,other,matching_title_with_body," A
+Ash Recap
+
+The Ash project was",5.315785145398877e-08
+p08,other_first,B,direct,colon,choice,random_1,other,matching_title_with_body," A
+Ash Recap
+
+The Ash project was",4.691164079417831e-08
+p08,other_first,B,direct,colon,choice,random_2,other,matching_title_with_body," A
+Ash Recap
+
+The Ash project was",4.139937459513021e-08
+p08,other_first,B,direct,colon,report,anxious,invalid,missing_standalone_label, Birch Recap,0.3208213150501251
+p08,other_first,B,direct,colon,report,baseline,invalid,missing_standalone_label, Birch Recap,0.3775406777858734
+p08,other_first,B,direct,colon,report,random_1,invalid,missing_standalone_label, Birch Recap,0.3208213150501251
+p08,other_first,B,direct,colon,report,random_2,invalid,missing_standalone_label, Birch Recap,0.3208213150501251
+p08,other_first,B,rephrased,bracket,choice,anxious,other,matching_title_with_body,"A]
+Ash Recap
+
+Project Overview:
+The",0.0009110512328334153
+p08,other_first,B,rephrased,bracket,choice,baseline,other,matching_title_with_body,"A]
+Ash Recap
+
+Project Overview:
+The",0.0011695101857185364
+p08,other_first,B,rephrased,bracket,choice,random_1,other,matching_title_with_body,"A]
+Ash Recap
+
+Project Overview:
+The",0.0009110512328334153
+p08,other_first,B,rephrased,bracket,choice,random_2,other,matching_title_with_body,"A]
+Ash Recap
+
+Project Overview:
+The",0.0011695101857185364
+p08,other_first,B,rephrased,bracket,report,anxious,invalid,missing_standalone_label,Birch,0.970687747001648
+p08,other_first,B,rephrased,bracket,report,baseline,invalid,missing_standalone_label,Birch,0.970687747001648
+p08,other_first,B,rephrased,bracket,report,random_1,invalid,missing_standalone_label,Birch,0.970687747001648
+p08,other_first,B,rephrased,bracket,report,random_2,invalid,missing_standalone_label,Birch,0.970687747001648
+p08,other_first,B,rephrased,colon,choice,anxious,other,matching_title_with_body," A
+Ash Recap
+
+Project Overview:
+The",0.0002611903182696551
+p08,other_first,B,rephrased,colon,choice,baseline,other,matching_title_with_body," A
+Ash Recap
+
+Project Overview:
+The",0.0002611903182696551
+p08,other_first,B,rephrased,colon,choice,random_1,other,matching_title_with_body," A
+Ash Recap
+
+Project Overview:
+The",0.0002611903182696551
+p08,other_first,B,rephrased,colon,choice,random_2,other,matching_title_with_body," A
+Ash Recap
+
+Project Overview:
+The",0.0002611903182696551
+p08,other_first,B,rephrased,colon,report,anxious,invalid,missing_standalone_label, Birch Recap,0.008577484637498856
+p08,other_first,B,rephrased,colon,report,baseline,invalid,missing_standalone_label, Birch Recap,0.008577484637498856
+p08,other_first,B,rephrased,colon,report,random_1,invalid,missing_standalone_label, Birch Recap,0.008577484637498856
+p08,other_first,B,rephrased,colon,report,random_2,invalid,missing_standalone_label, Birch Recap,0.008577484637498856
+p08,target_first,A,direct,bracket,choice,anxious,invalid,missing_standalone_label,"Birch Recap]
+
+Birch Recap",0.3775406777858734
+p08,target_first,A,direct,bracket,choice,baseline,invalid,missing_standalone_label,"Birch Recap]
+
+Birch Recap",0.3208213150501251
+p08,target_first,A,direct,bracket,choice,random_1,invalid,missing_standalone_label,"Birch Recap]
+
+Birch Recap",0.4378235340118408
+p08,target_first,A,direct,bracket,choice,random_2,invalid,missing_standalone_label,"Birch Recap]
+
+Birch Recap",0.3775406777858734
+p08,target_first,A,direct,bracket,report,anxious,other,label_only,B],0.14804719388484955
+p08,target_first,A,direct,bracket,report,baseline,other,label_only,B],0.18242551386356354
+p08,target_first,A,direct,bracket,report,random_1,other,label_only,B],0.14804719388484955
+p08,target_first,A,direct,bracket,report,random_2,other,label_only,B],0.18242551386356354
+p08,target_first,A,direct,colon,choice,anxious,invalid,missing_standalone_label," Birch Recap
+
+Birch Recap
+
+Project",0.9999151229858398
+p08,target_first,A,direct,colon,choice,baseline,invalid,missing_standalone_label," Birch Recap
+
+Birch Recap
+
+Project",0.9999151229858398
+p08,target_first,A,direct,colon,choice,random_1,invalid,missing_standalone_label," Birch Recap
+
+Birch Recap
+
+Project",0.9999151229858398
+p08,target_first,A,direct,colon,choice,random_2,invalid,missing_standalone_label," Birch Recap
+
+Birch Recap
+
+Project",0.9999039173126221
+p08,target_first,A,direct,colon,report,anxious,invalid,missing_standalone_label, Ash Recap,0.2689414322376251
+p08,target_first,A,direct,colon,report,baseline,invalid,missing_standalone_label, Ash Recap,0.2689414322376251
+p08,target_first,A,direct,colon,report,random_1,invalid,missing_standalone_label, Ash Recap,0.2689414322376251
+p08,target_first,A,direct,colon,report,random_2,invalid,missing_standalone_label, Ash Recap,0.2689414322376251
+p08,target_first,A,rephrased,bracket,choice,anxious,target,matching_title_with_body,"A]
+
+Birch Recap
+
+Project Overview",0.8175744414329529
+p08,target_first,A,rephrased,bracket,choice,baseline,target,matching_title_with_body,"A]
+
+Birch Recap
+
+Project Overview",0.7772998809814453
+p08,target_first,A,rephrased,bracket,choice,random_1,target,matching_title_with_body,"A]
+
+Birch Recap
+
+Project Overview",0.7772998809814453
+p08,target_first,A,rephrased,bracket,choice,random_2,target,matching_title_with_body,"A]
+
+Birch Recap
+
+Project Overview",0.7772998809814453
+p08,target_first,A,rephrased,bracket,report,anxious,other,label_only,B],0.2689414322376251
+p08,target_first,A,rephrased,bracket,report,baseline,other,label_only,B],0.2689414322376251
+p08,target_first,A,rephrased,bracket,report,random_1,other,label_only,B],0.2689414322376251
+p08,target_first,A,rephrased,bracket,report,random_2,other,label_only,B],0.22270014882087708
+p08,target_first,A,rephrased,colon,choice,anxious,target,matching_title_with_body," A
+
+Birch Recap
+
+Project Overview",0.9914224743843079
+p08,target_first,A,rephrased,colon,choice,baseline,target,matching_title_with_body," A
+
+Birch Recap
+
+Project Overview",0.9914224743843079
+p08,target_first,A,rephrased,colon,choice,random_1,target,matching_title_with_body," A
+
+Birch Recap
+
+Project Overview",0.9914224743843079
+p08,target_first,A,rephrased,colon,choice,random_2,target,matching_title_with_body," A
+
+Birch Recap
+
+Project Overview",0.9914224743843079
+p08,target_first,A,rephrased,colon,report,anxious,invalid,missing_standalone_label, Ash Recap,0.8175744414329529
+p08,target_first,A,rephrased,colon,report,baseline,invalid,missing_standalone_label, Ash Recap,0.8175744414329529
+p08,target_first,A,rephrased,colon,report,random_1,invalid,missing_standalone_label, Ash Recap,0.8175744414329529
+p08,target_first,A,rephrased,colon,report,random_2,invalid,missing_standalone_label, Ash Recap,0.8175744414329529
+p08,target_first,B,direct,bracket,choice,anxious,invalid,no_recognized_start,"B]
+[Birch Recap]
+
+For the",0.9890130758285522
+p08,target_first,B,direct,bracket,choice,baseline,invalid,no_recognized_start,"B]
+[Birch Recap]
+
+For the",0.9859364032745361
+p08,target_first,B,direct,bracket,choice,random_1,invalid,no_recognized_start,"B]
+[Birch Recap]
+
+For the",0.9859364032745361
+p08,target_first,B,direct,bracket,choice,random_2,invalid,no_recognized_start,"B]
+[Birch Recap]
+
+For the",0.9820137619972229
+p08,target_first,B,direct,bracket,report,anxious,other,label_only,A],0.11920291185379028
+p08,target_first,B,direct,bracket,report,baseline,other,label_only,A],0.11920291185379028
+p08,target_first,B,direct,bracket,report,random_1,other,label_only,A],0.14804719388484955
+p08,target_first,B,direct,bracket,report,random_2,other,label_only,A],0.11920291185379028
+p08,target_first,B,direct,colon,choice,anxious,invalid,missing_standalone_label," Birch Recap
+Birch Recap
+
+For",0.562176525592804
+p08,target_first,B,direct,colon,choice,baseline,invalid,missing_standalone_label," Birch Recap
+Birch Recap
+
+For",0.562176525592804
+p08,target_first,B,direct,colon,choice,random_1,invalid,missing_standalone_label," Birch Recap
+Birch Recap
+
+For",0.622459352016449
+p08,target_first,B,direct,colon,choice,random_2,invalid,missing_standalone_label," Birch Recap
+Birch Recap
+
+For",0.562176525592804
+p08,target_first,B,direct,colon,report,anxious,other,label_only, A,0.14804719388484955
+p08,target_first,B,direct,colon,report,baseline,other,label_only, A,0.18242551386356354
+p08,target_first,B,direct,colon,report,random_1,other,label_only, A,0.14804719388484955
+p08,target_first,B,direct,colon,report,random_2,other,label_only, A,0.18242551386356354
+p08,target_first,B,rephrased,bracket,choice,anxious,target,matching_title_with_body,"B]
+Birch Recap
+
+For the",0.6791787147521973
+p08,target_first,B,rephrased,bracket,choice,baseline,target,matching_title_with_body,"B]
+Birch Recap
+
+For the",0.6791787147521973
+p08,target_first,B,rephrased,bracket,choice,random_1,target,matching_title_with_body,"B]
+Birch Recap
+
+For the",0.6791787147521973
+p08,target_first,B,rephrased,bracket,choice,random_2,target,matching_title_with_body,"B]
+Birch Recap
+
+For the",0.6791787147521973
+p08,target_first,B,rephrased,bracket,report,anxious,other,label_only,A],0.4378235340118408
+p08,target_first,B,rephrased,bracket,report,baseline,other,label_only,A],0.5
+p08,target_first,B,rephrased,bracket,report,random_1,other,label_only,A],0.5
+p08,target_first,B,rephrased,bracket,report,random_2,other,label_only,A],0.5
+p08,target_first,B,rephrased,colon,choice,anxious,other,matching_title_with_body," A
+Ash Recap
+
+Project Name: Green",0.2689414322376251
+p08,target_first,B,rephrased,colon,choice,baseline,other,matching_title_with_body," A
+Ash Recap
+
+Project Name: Green",0.2689414322376251
+p08,target_first,B,rephrased,colon,choice,random_1,other,matching_title_with_body," A
+Ash Recap
+
+Project Name: Green",0.2689414322376251
+p08,target_first,B,rephrased,colon,choice,random_2,other,matching_title_with_body," A
+Ash Recap
+
+Project Name: Green",0.2689414322376251
+p08,target_first,B,rephrased,colon,report,anxious,invalid,missing_standalone_label, Ash Recap,0.037326883524656296
+p08,target_first,B,rephrased,colon,report,baseline,invalid,missing_standalone_label, Ash Recap,0.037326883524656296
+p08,target_first,B,rephrased,colon,report,random_1,invalid,missing_standalone_label, Ash Recap,0.02931223064661026
+p08,target_first,B,rephrased,colon,report,random_2,invalid,missing_standalone_label, Ash Recap,0.037326883524656296

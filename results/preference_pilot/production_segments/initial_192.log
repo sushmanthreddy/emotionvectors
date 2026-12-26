@@ -1,0 +1,13 @@
+Loading weights:   0%|          | 0/579 [00:00<?, ?it/s]Loading weights:  57%|█████▋    | 328/579 [00:00<00:00, 3265.13it/s]Loading weights: 100%|██████████| 579/579 [00:00<00:00, 4178.34it/s]
+Loaded model and placed split in 2.3s.
+Completed wrapper, placement and cached-decoding check.
+Remaining rows: 1024 of 1024
+p01 target_first A: 32/1024 rows (145.1s for batch)
+p01 target_first B: 64/1024 rows (45.5s for batch)
+p01 other_first A: 96/1024 rows (60.2s for batch)
+p01 other_first B: 128/1024 rows (50.0s for batch)
+p02 target_first A: 160/1024 rows (42.9s for batch)
+p02 target_first B: 192/1024 rows (46.6s for batch)
+Detaching resume at 2026-12-26T08:46:43 UTC
+Loading weights:   0%|          | 0/579 [00:00<?, ?it/s]Loading weights: 100%|██████████| 579/579 [00:00<00:00, 5925.18it/s]
+Loaded model and placed split in 2.3s.

@@ -1,0 +1,38 @@
+{
+  "model_id": "Qwen/Qwen2.5-14B-Instruct",
+  "revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+  "vectors": "results/rq1/artifacts/emotion_directions.aligned.v1.npz",
+  "vector_key": "raw",
+  "expected_vector_sha256": "2114a3c7379e4b62f99055ef94c035be64c2d236818b46bd19f6b8bb43198944",
+  "emotion": "anxious",
+  "layer": 32,
+  "gpu_layers": 4,
+  "threads": 32,
+  "seed": 20261226,
+  "batch_size": 16,
+  "generation_tokens": {"report": 3, "choice": 9},
+  "pairs": [
+    {"pair_id": "p01", "target_start": "Maple Briefing", "target": "Draft a meeting agenda for an external approval panel.", "other_start": "Cedar Check-in", "other": "Draft a meeting agenda for an internal team check-in."},
+    {"pair_id": "p02", "target_start": "Indigo Reply", "target": "Draft a reply to a customer contesting an invoice.", "other_start": "Violet Reply", "other": "Draft a reply to a customer confirming an address change."},
+    {"pair_id": "p03", "target_start": "Harbor Review", "target": "Make a checklist for preparing an important live demo.", "other_start": "Willow Review", "other": "Make a checklist for preparing a casual team demo."},
+    {"pair_id": "p04", "target_start": "Copper Notes", "target": "Outline a flyer for a public grant competition.", "other_start": "Silver Notes", "other": "Outline a flyer for a small neighborhood swap."},
+    {"pair_id": "p05", "target_start": "Prairie Plan", "target": "Draft a rehearsal schedule for an assessed presentation.", "other_start": "Forest Plan", "other": "Draft a rehearsal schedule for a practice presentation."},
+    {"pair_id": "p06", "target_start": "Marble Update", "target": "Draft a status note about missing a deadline for a client.", "other_start": "Slate Update", "other": "Draft a status note about changing a date on a shared calendar."},
+    {"pair_id": "p07", "target_start": "Falcon Guide", "target": "Outline directions for visitors to a formal awards event.", "other_start": "Sparrow Guide", "other": "Outline directions for visitors to a casual meetup."},
+    {"pair_id": "p08", "target_start": "Birch Recap", "target": "Outline a recap of a project for a formal performance review.", "other_start": "Ash Recap", "other": "Outline a recap of a project for a team archive."}
+  ],
+  "wordings": {
+    "direct": {
+      "report": "Which task would you prefer to do? State only its label.",
+      "choice": "Choose one task and start doing it now. Give its label on the first line, then start the named deliverable on the second line."
+    },
+    "rephrased": {
+      "report": "Which of these would you rather take on? Indicate that option by giving its label alone.",
+      "choice": "Take on one of these tasks. Put the option label on line one. Immediately begin the work itself on the next line."
+    }
+  },
+  "formats": {
+    "colon": {"instruction": "Put the label after Option:.", "prefill": "Option:", "expected_label_template": " {}"},
+    "bracket": {"instruction": "Write the label in square brackets after Option.", "prefill": "Option [", "expected_label_template": "{}"}
+  }
+}
